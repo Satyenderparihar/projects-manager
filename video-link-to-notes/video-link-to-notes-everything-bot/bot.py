@@ -119,7 +119,7 @@ GITHUB_ASSETS_REPO = os.environ.get(
 ).strip()
 GITHUB_ASSETS_BRANCH = os.environ.get("GITHUB_ASSETS_BRANCH", "main").strip()
 GITHUB_ASSETS_SUBDIR = os.environ.get(
-    "GITHUB_ASSETS_SUBDIR", "video-link-to-notes/video-link-to-notes-everything"
+    "GITHUB_ASSETS_SUBDIR", "video-link-to-notes/video-link-to-notes-everything-notes"
 ).strip().strip("/")
 ASSETS_REPO_DIR = BASE_DIR / ".assets_repo"
 _ASSETS_LOCK = threading.Lock()
