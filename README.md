@@ -24,7 +24,7 @@ projects-manager/
 └── video-link-to-notes/
     ├── video-link-to-notes-everything-bot/
     ├── video-link-to-notes-everything-skill/
-    └── video-link-to-notes-everything/
+    └── video-link-to-notes-everything-notes/
 ```
 
 ## Security

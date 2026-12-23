@@ -4,7 +4,7 @@ on:
   push:
     branches: [ main ]
     paths:
-      - 'video-link-to-notes/video-link-to-notes-everything/**'
+      - 'video-link-to-notes/video-link-to-notes-everything-notes/**'
   workflow_dispatch:
 
 permissions:
@@ -23,7 +23,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           sparse-checkout: |
-            video-link-to-notes/video-link-to-notes-everything
+            video-link-to-notes/video-link-to-notes-everything-notes
           sparse-checkout-cone-mode: true
           fetch-depth: 1
 
@@ -276,7 +276,7 @@ jobs:
                           return f"[▶️ Watch]({url.replace('|', '%7C')})"
               return "—"
 
-          root = pathlib.Path("video-link-to-notes/video-link-to-notes-everything")
+          root = pathlib.Path("video-link-to-notes/video-link-to-notes-everything-notes")
           root.mkdir(parents=True, exist_ok=True)
           for cdir in DEDICATED_CREATORS:
               (root / cdir).mkdir(parents=True, exist_ok=True)
@@ -299,8 +299,8 @@ jobs:
                   for m in dest.glob("*.md"):
                       mt = m.read_text(encoding="utf-8", errors="ignore")
                       mt = mt.replace(
-                          f"/video-link-to-notes/video-link-to-notes-everything/{p.name}/",
-                          f"/video-link-to-notes/video-link-to-notes-everything/{cdir}/{p.name}/",
+                          f"/video-link-to-notes/video-link-to-notes-everything-notes/{p.name}/",
+                          f"/video-link-to-notes/video-link-to-notes-everything-notes/{cdir}/{p.name}/",
                       )
                       m.write_text(mt, encoding="utf-8")
 
@@ -335,7 +335,7 @@ jobs:
               if cdir == "Prompts":
                   clines.extend([
                       "",
-                      "> 📚 **Curated Prompt Library (`57 MD` · `Interactive HTML` · `3 DOCX` · `12 PDF Books`):** [🌐 Browse Blog Library](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything/Prompts/Library/) · [🌊 Live Interactive Prompts Viewer](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything/Prompts/Library/Google_Flow/Interactive_Prompts_Viewer.html) · [📂 GitHub Library Index](Library/README.md) · [📕 12 PDF Prompt Books](https://github.com/Satyenderparihar/projects-manager/releases/tag/prompts-pdfs)",
+                      "> 📚 **Curated Prompt Library (`57 MD` · `Interactive HTML` · `3 DOCX` · `12 PDF Books`):** [🌐 Browse Blog Library](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Prompts/Library/) · [🌊 Live Interactive Prompts Viewer](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Prompts/Library/Google_Flow/Interactive_Prompts_Viewer.html) · [📂 GitHub Library Index](Library/README.md) · [📕 12 PDF Prompt Books](https://github.com/Satyenderparihar/projects-manager/releases/tag/prompts-pdfs)",
                   ])
               clines.extend([
                   "",
@@ -345,7 +345,7 @@ jobs:
               if parsed:
                   for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed):
                       num = len(parsed) - idx
-                      blog_u = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything/{cdir}/{fslug}/"
+                      blog_u = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/{cdir}/{fslug}/"
                       clines.append(
                           f"| {num} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [🌐 Blog]({blog_u}) · [📄 MD]({fslug}/{md_name}) |"
                       )
@@ -392,7 +392,7 @@ jobs:
           ]
           for cdir, cfg in DEDICATED_CREATORS.items():
               cnt = creator_counts.get(cdir, 0)
-              blog_c = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything/{cdir}/"
+              blog_c = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/{cdir}/"
               master_lines.append(
                   f"| 📁 `{cdir}/` | {cfg['channel_link']} | {cfg['handle']} | `{cnt}` | [🌐 Blog]({blog_c}) · [📄 Index]({cdir}/README.md) |"
               )
@@ -406,7 +406,7 @@ jobs:
           ])
           if parsed_other:
               for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed_other, 1):
-                  blog_o = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything/{fslug}/"
+                  blog_o = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/{fslug}/"
                   master_lines.append(
                       f"| {idx} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [🌐 Blog]({blog_o}) · [📄 MD]({fslug}/{md_name}) |"
                   )
@@ -420,7 +420,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video-link-to-notes/video-link-to-notes-everything
+          git add video-link-to-notes/video-link-to-notes-everything-notes
           if git diff --cached --quiet; then
             echo "Already organized and up to date."
             exit 0

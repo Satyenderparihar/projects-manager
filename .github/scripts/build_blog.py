@@ -10,7 +10,7 @@ from datetime import datetime
 
 REPO_SLUG = "Satyenderparihar/projects-manager"
 PAGES_BASE = "/projects-manager"
-NOTES_SUBDIR = "video-link-to-notes/video-link-to-notes-everything"
+NOTES_SUBDIR = "video-link-to-notes/video-link-to-notes-everything-notes"
 
 DEDICATED_META = {
     "Dipeshkyd": {
