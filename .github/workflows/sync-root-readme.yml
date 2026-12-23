@@ -1,0 +1,104 @@
+name: Sync Root README
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-projects-manager-root-readme
+  cancel-in-progress: true
+
+jobs:
+  sync-root-readme:
+    if: "!startsWith(github.event.head_commit.message, 'chore(readme):')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync root README.md via GitHub API (zero clone)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          BRANCH: main
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, urllib.request, urllib.error
+
+          repo = os.environ["REPO"]
+          branch = os.environ["BRANCH"]
+          token = os.environ["GH_TOKEN"]
+
+          DESCS = {
+              "video-link-to-notes": "`@videolinktonoteseverything_bot` source code + `SKILL.md` + published video notes, screenshots & GitHub Pages blog",
+              "instagram-reels-notifier": "Instagram Reels Telegram Notifier bot (secrets moved to env vars) + `instagram-agent-skill/`",
+              "youtube-tools-extractor": "YouTube channels websites & AI tools scraper agent (renamed from `Websites-Scrapers`)",
+          }
+
+          def api(path, method="GET", data=None):
+              url = f"https://api.github.com{path}"
+              body = json.dumps(data).encode("utf-8") if data is not None else None
+              req = urllib.request.Request(
+                  url, data=body, method=method,
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Accept": "application/vnd.github+json",
+                      "Content-Type": "application/json",
+                  },
+              )
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return json.loads(r.read().decode("utf-8"))
+
+          items = api(f"/repos/{repo}/contents?ref={branch}")
+          dirs = sorted(x["name"] for x in items if isinstance(x, dict) and x.get("type") == "dir" and not x["name"].startswith("."))
+
+          lines = [
+              "# projects-manager",
+              "",
+              f"Auto-synced repository for managing projects, Telegram bots, notes, and automation scripts (**{len(dirs)} project folder{'s' if len(dirs) != 1 else ''}**). Any folder added, renamed, or deleted updates this README automatically.",
+              "",
+              "## Projects",
+              "",
+              "| # | Folder | Description |",
+              "| :-: | :--- | :--- |",
+          ]
+          for i, d in enumerate(dirs, 1):
+              desc = DESCS.get(d, f"`{d}` project folder")
+              lines.append(f"| {i} | [`{d}/`]({d}/) | {desc} |")
+
+          lines.extend(["", "## Structure", "", "```text", "projects-manager/"])
+          for idx, d in enumerate(dirs):
+              sub_items = api(f"/repos/{repo}/contents/{d}?ref={branch}")
+              subs = sorted(x["name"] for x in sub_items if isinstance(x, dict) and x.get("type") == "dir" and not x["name"].startswith("."))
+              prefix = "└──" if idx == len(dirs) - 1 else "├──"
+              lines.append(f"{prefix} {d}/")
+              if len(subs) <= 6:
+                  for sidx, sd in enumerate(subs):
+                      sp = "    " if idx == len(dirs) - 1 else "│   "
+                      sb = "└──" if sidx == len(subs) - 1 else "├──"
+                      lines.append(f"{sp}{sb} {sd}/")
+          lines.extend([
+              "```",
+              "",
+              "## Security",
+              "",
+              "- Never commit `.env` files, API keys, bot tokens, session files, or credentials.",
+              "- Use `.env.example` with placeholder values if a project needs configuration documentation.",
+              "",
+          ])
+
+          new_text = "\n".join(lines)
+          cur = api(f"/repos/{repo}/contents/README.md?ref={branch}")
+          old_text = base64.b64decode(cur.get("content", "")).decode("utf-8", errors="ignore")
+          if old_text == new_text:
+              print("Root README.md already up to date.")
+          else:
+              api(f"/repos/{repo}/contents/README.md", "PUT", {
+                  "message": "chore(readme): sync root README.md",
+                  "content": base64.b64encode(new_text.encode("utf-8")).decode("ascii"),
+                  "sha": cur.get("sha"),
+                  "branch": branch,
+              })
+              print(f"Updated root README.md with {len(dirs)} folders!")
+          PY
