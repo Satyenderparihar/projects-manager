@@ -1,0 +1,60 @@
+# =======================================================================================================================
+# INSTAGRAM CREATORS DIRECTORY (CATEGORIZED BY NICHE)
+# Columns: Username | Full Name | Category | Profile Link
+# =======================================================================================================================
+
+# -----------------------------------------------------------------------------------------------------------------------
+# 🤖 1. AI & MACHINE LEARNING
+# -----------------------------------------------------------------------------------------------------------------------
+chatgpt                          |  ChatGPT                          |  AI & Machine Learning    |  https://www.instagram.com/chatgpt/
+openai                           |  OpenAI                           |  AI & Machine Learning    |  https://www.instagram.com/openai/
+googlegemini                     |  Google Gemini                    |  AI & Machine Learning    |  https://www.instagram.com/googlegemini/
+trakin.ai                        |  Arun Prabhudesai                 |  AI & Machine Learning    |  https://www.instagram.com/trakin.ai/
+nandinishukla.ai                 |  Nandini Shukla                   |  AI & Machine Learning    |  https://www.instagram.com/nandinishukla.ai/
+ai.ritikaa                       |  Ritika                           |  AI & Machine Learning    |  https://www.instagram.com/ai.ritikaa/
+aikanksha                        |  Akanksha Mhaske                  |  AI & Machine Learning    |  https://www.instagram.com/aikanksha/
+divya.bajajai                    |  Divya Bajaj                      |  AI & Machine Learning    |  https://www.instagram.com/divya.bajajai/
+shubhai.tech                     |  Shubham Yadav                    |  AI & Machine Learning    |  https://www.instagram.com/shubhai.tech/
+satyamtechinsights               |  Satyam AI                        |  AI & Machine Learning    |  https://www.instagram.com/satyamtechinsights/
+skillpay.ai                      |  Barkha Agrawal                   |  AI & Machine Learning    |  https://www.instagram.com/skillpay.ai/
+
+# -----------------------------------------------------------------------------------------------------------------------
+# 💻 2. CODING & PROGRAMMING
+# -----------------------------------------------------------------------------------------------------------------------
+codewithharry                    |  Haris Ali Khan                   |  Coding & Programming     |  https://www.instagram.com/codewithharry/
+officialcodewithharry            |  CodeWithHarry                    |  Coding & Programming     |  https://www.instagram.com/officialcodewithharry/
+hiteshchoudharyofficial          |  Hitesh Choudhary                 |  Coding & Programming     |  https://www.instagram.com/hiteshchoudharyofficial/
+shradha__khapra                  |  Shradha Khapra                   |  Coding & Programming     |  https://www.instagram.com/shradha__khapra/
+saumya1singh                     |  Saumya Singh                     |  Coding & Programming     |  https://www.instagram.com/saumya1singh/
+codeandcomplexity                |  Code & Complexity                |  Coding & Programming     |  https://www.instagram.com/codeandcomplexity/
+desidevstudio                    |  Desi Dev studio 🚀                |  Coding & Programming     |  https://www.instagram.com/desidevstudio/
+suffcode                         |  Suffcode Fab                     |  Coding & Programming     |  https://www.instagram.com/suffcode/
+aru_code                         |  Arya Bandhu                      |  Coding & Programming     |  https://www.instagram.com/aru_code/
+
+# -----------------------------------------------------------------------------------------------------------------------
+# 📱 3. TECH, GADGETS & DIGITAL TOOLS
+# -----------------------------------------------------------------------------------------------------------------------
+mrgeekguy                        |  Yash Sethi                       |  Tech & Gadgets           |  https://www.instagram.com/mrgeekguy/
+techmasla                        |  Animesh Mogha                    |  Tech & Gadgets           |  https://www.instagram.com/techmasla/
+techwithpragya                   |  Pragya Arora👩🏻💻                  |  Tech & Gadgets           |  https://www.instagram.com/techwithpragya/
+beyondtahir                      |  Muhammad Tahir                   |  Tech & Gadgets           |  https://www.instagram.com/beyondtahir/
+satyamchoudharry                 |  Satyam Choudhary                 |  Tech & Gadgets           |  https://www.instagram.com/satyamchoudharry/
+thehimanichaudhary               |  Himani Chowdhary                 |  Tech & Gadgets           |  https://www.instagram.com/thehimanichaudhary/
+roshanvadassery                  |  Roshan Vadassery                 |  Tech & Gadgets           |  https://www.instagram.com/roshanvadassery/
+danish_zaheer4                   |  Danish Zaheer                    |  Tech & Gadgets           |  https://www.instagram.com/danish_zaheer4/
+dipeshkyd                        |  Dipesh Kr Yadav                  |  Tech & Gadgets           |  https://www.instagram.com/dipeshkyd/
+
+# -----------------------------------------------------------------------------------------------------------------------
+# 📈 4. TRADING & FINANCE
+# -----------------------------------------------------------------------------------------------------------------------
+cryptowalaindia                  |  Abrar Khan (Crypto)              |  Trading & Finance        |  https://www.instagram.com/cryptowalaindia/
+mentorfatiima                    |  Mentor Fatima                    |  Trading & Finance        |  https://www.instagram.com/mentorfatiima/
+tradingtalkss                    |  Saniya Inamdar                   |  Trading & Finance        |  https://www.instagram.com/tradingtalkss/
+liquiditywithsy                  |  Sahil                            |  Trading & Finance        |  https://www.instagram.com/liquiditywithsy/
+akhandpandit                     |  Akhand Swaroop Pandit            |  Trading & Finance        |  https://www.instagram.com/akhandpandit/
+
+# -----------------------------------------------------------------------------------------------------------------------
+# 🚀 5. GROWTH & CONTENT CREATION
+# -----------------------------------------------------------------------------------------------------------------------
+damini.creator                   |  Damini Tripathi                  |  Growth & Content Creation |  https://www.instagram.com/damini.creator/
+onlygrowthtalks                  |  Ritu Dadhwal                     |  Growth & Content Creation |  https://www.instagram.com/onlygrowthtalks/

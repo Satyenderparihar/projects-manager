@@ -1,0 +1,22 @@
+{
+  "name": "instagram-reels-notifier",
+  "version": "1.0.0",
+  "description": "24/7 Cloud & Local Instagram Reel Tracker and Telegram Bot Notifier",
+  "main": "bot_daemon.js",
+  "scripts": {
+    "start": "node bot_daemon.js",
+    "tracker": "node tracker.js",
+    "postinstall": "node bin/setup_binaries.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "instagram",
+    "reels",
+    "telegram-bot",
+    "tracker"
+  ],
+  "author": "Satyenderparihar",
+  "license": "ISC"
+}

@@ -1,0 +1,20 @@
+# Local config with sensitive tokens (keep local only)
+config.json
+__pycache__/
+*.pyc
+.env
+*.pid
+*.log
+crash_log.txt
+daemon.pid
+downloads/
+bin/yt-dlp
+node_modules/
+
+# Runtime data & user state
+heartbeat.txt
+tempmail_sessions.json
+reminders.json
+expenses.json
+wakeup_settings.json
+todos.json
