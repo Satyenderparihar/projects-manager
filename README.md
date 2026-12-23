@@ -6,7 +6,7 @@ Public repository for managing my projects, Telegram bots, and automation script
 
 | Folder | Description | Status |
 | --- | --- | --- |
-| [`video-link-to-notes/`](video-link-to-notes/) | `@videolinktonoteseverything_bot` source code + published video notes, screenshots & GitHub Pages blog | Active |
+| [`video-link-to-notes/`](video-link-to-notes/) | `@videolinktonoteseverything_bot` source code + `SKILL.md` + published video notes, screenshots & GitHub Pages blog | Active |
 
 ## Structure
 
@@ -23,6 +23,7 @@ projects-manager/
 │       └── sync-video-notes-readme.yml
 └── video-link-to-notes/
     ├── video-link-to-notes-everything-bot/
+    ├── video-link-to-notes-everything-skill/
     └── video-link-to-notes-everything/
 ```
 
