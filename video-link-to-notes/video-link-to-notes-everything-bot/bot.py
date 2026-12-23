@@ -2912,7 +2912,7 @@ class VideoNotesBot:
                     return
                 with self.watch_lock:
                     st = load_watched_state()
-                lines = ["📡 *YouTube Channel Auto-Watcher*", f"⏱️ Check Interval: every `{YT_WATCH_INTERVAL_SECONDS // 60} min`", ""]
+                lines = ["📡 *YouTube Channel Auto-Watcher*", "⏱️ Schedule: daily at `9:00 PM (21:00)`", ""]
                 for cid, cfg in WATCHED_YT_CHANNELS.items():
                     ch_st = (st.get("channels") or {}).get(cid, {})
                     seen_n = len(ch_st.get("seen_ids") or [])
@@ -3293,11 +3293,17 @@ class VideoNotesBot:
                 return
             time.sleep(1)
         while self.running:
-            self._check_watched_channels_once(manual=False)
-            for _ in range(YT_WATCH_INTERVAL_SECONDS):
+            now = datetime.now()
+            target = now.replace(hour=21, minute=0, second=0, microsecond=0)
+            if now >= target:
+                target += timedelta(days=1)
+            wait_secs = int((target - now).total_seconds())
+            for _ in range(wait_secs):
                 if not self.running:
-                    break
+                    return
                 time.sleep(1)
+            if self.running:
+                self._check_watched_channels_once(manual=False)
 
     def _code_backup_loop(self) -> None:
         """Realtime watcher: push safe bot folder + SKILL.md changes to GitHub every 12s."""
