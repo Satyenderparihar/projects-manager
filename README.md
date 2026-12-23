@@ -23,11 +23,12 @@ projects-manager/
 │       ├── deploy-video-notes-pages.yml
 │       └── sync-video-notes-readme.yml
 ├── instagram-reels-notifier/
+│   ├── instagram-reels-notifier-bot/
 │   └── instagram-agent-skill/
 └── video-link-to-notes/
     ├── video-link-to-notes-everything-bot/
-    ├── video-link-to-notes-everything-skill/
-    └── video-link-to-notes-everything-notes/
+    ├── video-link-to-notes-everything-notes/
+    └── video-link-to-notes-everything-skill/
 ```
 
 ## Security
