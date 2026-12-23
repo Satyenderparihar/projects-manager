@@ -7,7 +7,7 @@ Public repository for managing my projects, Telegram bots, and automation script
 | Folder | Description | Status |
 | --- | --- | --- |
 | [`video-link-to-notes/`](video-link-to-notes/) | `@videolinktonoteseverything_bot` source code + `SKILL.md` + published video notes, screenshots & GitHub Pages blog | Active |
-| [`instagram-reels-notifier/`](instagram-reels-notifier/) | Instagram Reels Telegram Notifier bot (Node.js/Python, secrets moved to env vars) | Migrated |
+| [`instagram-reels-notifier/`](instagram-reels-notifier/) | Instagram Reels Telegram Notifier bot (Node.js/Python, secrets moved to env vars) + `instagram-agent-skill/` | Migrated |
 
 ## Structure
 
@@ -23,6 +23,7 @@ projects-manager/
 │       ├── deploy-video-notes-pages.yml
 │       └── sync-video-notes-readme.yml
 ├── instagram-reels-notifier/
+│   └── instagram-agent-skill/
 └── video-link-to-notes/
     ├── video-link-to-notes-everything-bot/
     ├── video-link-to-notes-everything-skill/
