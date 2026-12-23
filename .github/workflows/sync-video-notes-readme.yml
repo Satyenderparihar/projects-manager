@@ -1,0 +1,430 @@
+﻿name: Sync Video Notes README
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'video-link-to-notes/video-link-to-notes-everything/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-video-notes-readme
+  cancel-in-progress: true
+
+jobs:
+  sync-readme:
+    if: "!startsWith(github.event.head_commit.message, 'chore(readme):')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sparse checkout video-link-to-notes-everything
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            video-link-to-notes/video-link-to-notes-everything
+          sparse-checkout-cone-mode: true
+          fetch-depth: 1
+
+      - name: Organize Dedicated Creator Folders & Rebuild Chronological READMEs
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, shutil
+          from datetime import datetime
+
+          DEDICATED_CREATORS = {
+              "Dipeshkyd": {
+                  "title": "🎬 Dipeshkyd — AI Automation & Documentary Series",
+                  "channel_link": "[Dipeshkyd](https://www.youtube.com/@Dipeshkyd)",
+                  "handle": "`@Dipeshkyd`",
+                  "keywords": ("dipeshkyd",),
+              },
+              "Bypass_Earning": {
+                  "title": "💰 Bypass Earning — Ads & App Automation Series",
+                  "channel_link": "[Bypass Earning](https://www.youtube.com/@BypassEranig-f3k)",
+                  "handle": "`@BypassEranig-f3k`",
+                  "keywords": ("bypass earning", "bypass_earning", "bypasseranig", "bypass eranig"),
+              },
+              "DZ_Automation": {
+                  "title": "🤖 DZ Automation — AI Video & Documentary Systems",
+                  "channel_link": "[DZ Automation](https://www.youtube.com/@DZAutomation1)",
+                  "handle": "`@DZAutomation1`",
+                  "keywords": ("dz automation", "dz_automation", "dzautomation1", "ucidrkvhhnvuuzwwjlin0rsq"),
+              },
+              "File_Transfer": {
+                  "title": "📁 File Transfer — Wireless & Auto-Sync Guides",
+                  "channel_link": "📁 File Transfer",
+                  "handle": "`Multi-Creator`",
+                  "keywords": ("syncthing", "file transfer", "file_transfer", "localsend", "snapdrop", "pairdrop", "kde connect", "kdeconnect", "quick share", "nearby share", "send anywhere", "warpinator"),
+              },
+              "Prompts": {
+                  "title": "✨ Prompts — AI Video, Image & Flow Command Libraries",
+                  "channel_link": "✨ Prompt Library",
+                  "handle": "`Multi-Creator`",
+                  "keywords": ("docs.google.com/document", "viral_shop_reveal", "flow_video_commands", "prompt_pack", "prompt_library", "prompts_guide", "mj_techmind"),
+              },
+              "Audio_Edits": {
+                  "title": "🎙️ Audio Edits — Voice Cloning, Dubbing & AI Audio Tools",
+                  "channel_link": "🎙️ Audio Edits",
+                  "handle": "`Multi-Creator`",
+                  "keywords": ("audio_edits", "audio edits", "voicestudio", "voice_cloning", "voice cloning", "elevenlabs", "video_dubbing", "audio_edit", "tts_voice", "voiceover"),
+              },
+          }
+
+          def detect_creator_dir(slug: str, md_text: str) -> str:
+              head = "\n".join(md_text.splitlines()[:45]).lower()
+              slug_low = slug.lower()
+              for folder_name, cfg in DEDICATED_CREATORS.items():
+                  if any(kw in slug_low or kw in head for kw in cfg["keywords"]):
+                      return folder_name
+              return ""
+
+          def extract_upload_date(md_text: str) -> tuple[str, str]:
+              for ln in md_text.splitlines()[:45]:
+                  if "upload date" not in ln.lower() and "uploaded" not in ln.lower():
+                      continue
+                  clean = ln.replace("`", " ")
+                  m_iso = re.search(r"\b(20\d{2})[-/](\d{1,2})[-/](\d{1,2})\b", clean)
+                  if m_iso:
+                      try:
+                          dt = datetime(int(m_iso.group(1)), int(m_iso.group(2)), int(m_iso.group(3)))
+                          return dt.strftime("%Y-%m-%d"), dt.strftime("%d %b %Y")
+                      except ValueError:
+                          pass
+                  m_num = re.search(r"\b(20\d{2})(\d{2})(\d{2})\b", clean)
+                  if m_num:
+                      try:
+                          dt = datetime(int(m_num.group(1)), int(m_num.group(2)), int(m_num.group(3)))
+                          return dt.strftime("%Y-%m-%d"), dt.strftime("%d %b %Y")
+                      except ValueError:
+                          pass
+                  m_dmy = re.search(r"\b(\d{1,2})\s+([A-Za-z]{3,9})\s+(20\d{2})\b", clean)
+                  if m_dmy:
+                      raw_d = f"{m_dmy.group(1)} {m_dmy.group(2)} {m_dmy.group(3)}"
+                      for fmt in ("%d %B %Y", "%d %b %Y"):
+                          try:
+                              dt = datetime.strptime(raw_d, fmt)
+                              return dt.strftime("%Y-%m-%d"), dt.strftime("%d %b %Y")
+                          except ValueError:
+                              pass
+                  m_mdy = re.search(r"\b([A-Za-z]{3,9})\s+(\d{1,2}),?\s+(20\d{2})\b", clean)
+                  if m_mdy:
+                      raw_d = f"{m_mdy.group(1)} {m_mdy.group(2)} {m_mdy.group(3)}"
+                      for fmt in ("%B %d %Y", "%b %d %Y"):
+                          try:
+                              dt = datetime.strptime(raw_d, fmt)
+                              return dt.strftime("%Y-%m-%d"), dt.strftime("%d %b %Y")
+                          except ValueError:
+                              pass
+              return "9999-99-99", "—"
+
+          def split_channel_and_creator(md_text: str) -> tuple[str, str]:
+              raw = ""
+              for ln in md_text.splitlines()[:45]:
+                  m_tbl = re.match(
+                      r"^\|\s*\*?\*?[^|]*(?:Creator|Channel)[^|]*\*?\*?\s*\|\s*(.+?)\s*\|",
+                      ln,
+                      re.I,
+                  )
+                  if m_tbl:
+                      val = m_tbl.group(1).strip()
+                      if val and val != ":---":
+                          raw = val
+                          break
+                  m_ln = re.match(
+                      r"^(?:[>-]\s*)+\*?\*?[^:\n]*(?:Creator|Channel)\*?\*?\s*:?\s*\*?\*?\s*:?\s*(.+)$",
+                      ln.strip(),
+                      re.I,
+                  )
+                  if m_ln:
+                      val = m_ln.group(1).strip().strip("*").strip()
+                      if val:
+                          raw = val
+                          break
+              if not raw:
+                  return "—", "—"
+
+              s = raw.replace("\\|", "|").strip()
+              channel = s
+              creator = "—"
+
+              m_full = re.fullmatch(r"\[([^\]]+)\]\((https?://[^)]+)\)", s)
+              if m_full:
+                  label, url = m_full.group(1).strip(), m_full.group(2).strip()
+                  m_h = re.search(r"\((@[A-Za-z0-9._-]+)\)", label)
+                  if m_h:
+                      handle = m_h.group(1)
+                      ch_name = re.sub(r"\s*\(@[A-Za-z0-9._-]+\)\s*", "", label).strip() or handle
+                      channel = f"[{ch_name}]({url})"
+                      creator = f"`{handle}`"
+                  else:
+                      channel = s
+                      creator = f"`@{url.rstrip('/').split('/')[-1].lstrip('@')}`" if "@" in url or "instagram.com" in url else "—"
+              else:
+                  m_paren = re.search(
+                      r"\(\s*(?:\[(`?@[A-Za-z0-9._-]+`?)\]\((https?://[^)]+)\)|(`?@[A-Za-z0-9._-]+`?))\s*\)",
+                      s,
+                  )
+                  if m_paren:
+                      if m_paren.group(2):
+                          h_txt = m_paren.group(1).strip("`")
+                          creator = f"[`{h_txt}`]({m_paren.group(2)})"
+                      else:
+                          h_txt = m_paren.group(3).strip("`")
+                          creator = f"`{h_txt}`"
+                      channel = (s[: m_paren.start()] + s[m_paren.end() :]).strip(" -•")
+                  else:
+                      m_lead = re.match(r"^(`?@[A-Za-z0-9._-]+`?)\s*\(([^)]+)\)", s)
+                      if m_lead:
+                          creator = f"`{m_lead.group(1).strip('`')}`"
+                          channel = m_lead.group(2).strip().strip("*").strip()
+                      else:
+                          m_any = re.search(r"(@[A-Za-z0-9._-]+)", s)
+                          if m_any:
+                              handle = m_any.group(1)
+                              creator = f"`{handle}`"
+                              m_hurl = re.search(r"\[[^\]]*" + re.escape(handle) + r"[^\]]*\]\((https?://[^)]+)\)", s)
+                              pre_url = m_hurl.group(1) if m_hurl else ""
+                              cleaned = re.sub(r"\[[^\]]*" + re.escape(handle) + r"[^\]]*\]\([^)]+\)", "", s)
+                              cleaned = cleaned.replace(handle, "")
+                              cleaned = re.sub(r"\*?\([^)]*(?:watermark|instagram\s+reel|youtube\s+short)[^)]*\)\*?", "", cleaned, flags=re.I)
+                              cleaned = re.sub(r"\*+", "", cleaned).strip(" ()`•—-")
+                              channel = cleaned or handle.lstrip("@")
+                              if pre_url:
+                                  clean_lbl = channel.replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
+                                  return f"[{clean_lbl}]({pre_url})", creator.replace("|", "\\|")
+
+              channel = (channel or "—").strip().strip("`") if channel.startswith("`") and channel.endswith("`") else (channel or "—").strip()
+
+              if not re.search(r"\[[^\]]+\]\(https?://[^)]+\)", channel):
+                  ch_url = ""
+                  m_cr_url = re.search(r"\((https?://[^)]+)\)", creator)
+                  if m_cr_url:
+                      ch_url = m_cr_url.group(1)
+                      creator = re.sub(r"\[(`?@[A-Za-z0-9._-]+`?)\]\([^)]+\)", r"\1", creator)
+                  if not ch_url:
+                      header_text = "\n".join(md_text.splitlines()[:50])
+                      m_handle = re.search(r"@([A-Za-z0-9._-]+)", creator)
+                      handle = m_handle.group(1) if m_handle else ""
+                      if handle:
+                          low_hdr = header_text.lower()
+                          if "instagram.com" in low_hdr:
+                              ch_url = f"https://www.instagram.com/{handle}/"
+                          elif "youtube.com" in low_hdr or "youtu.be" in low_hdr:
+                              ch_url = f"https://www.youtube.com/@{handle}"
+                          elif "x.com" in low_hdr or "twitter.com" in low_hdr:
+                              ch_url = f"https://x.com/{handle}"
+                          elif "tiktok.com" in low_hdr:
+                              ch_url = f"https://www.tiktok.com/@{handle}"
+                  if not ch_url:
+                      header_text = "\n".join(md_text.splitlines()[:60])
+                      m_prof = re.search(
+                          r"https?://(?:www\.)?(?:youtube\.com/(?:@[A-Za-z0-9._-]+|channel/[A-Za-z0-9_-]+)|instagram\.com/[A-Za-z0-9._-]+/?|x\.com/[A-Za-z0-9_]+|tiktok\.com/@[A-Za-z0-9._-]+)",
+                          header_text,
+                      )
+                      if m_prof and not any(x in m_prof.group(0).lower() for x in ("/reel/", "/p/", "/tv/", "/watch")):
+                          ch_url = m_prof.group(0)
+                  if ch_url and channel != "—":
+                      clean_label = channel.replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
+                      channel = f"[{clean_label}]({ch_url})"
+                      return channel, creator.replace("|", "\\|")
+
+              return channel.replace("|", "\\|"), creator.replace("|", "\\|")
+
+          def extract_platform_and_duration(md_text: str) -> str:
+              head = "\n".join(md_text.splitlines()[:45])
+              low = head.lower()
+              if "youtube.com" in low or "youtu.be" in low:
+                  plat = "📺 YouTube"
+              elif "instagram.com/reel" in low or "instagram reel" in low:
+                  plat = "📱 IG Reel"
+              elif "instagram.com" in low:
+                  plat = "📷 Instagram"
+              elif "x.com/" in low or "twitter.com/" in low:
+                  plat = "𝕏 Post"
+              elif "tiktok.com" in low:
+                  plat = "🎵 TikTok"
+              elif "facebook.com" in low or "fb.watch" in low:
+                  plat = "📘 Facebook"
+              elif "drive.google.com" in low:
+                  plat = "📁 Drive"
+              else:
+                  plat = "🎬 Video"
+
+              dur = ""
+              for ln in head.splitlines():
+                  if "duration" in ln.lower():
+                      m_d = re.search(r"\b(\d{1,2}:\d{2}(?::\d{2})?)\b", ln)
+                      if m_d:
+                          dur = m_d.group(1)
+                          break
+              return f"{plat} · `{dur}`" if dur else plat
+
+          def extract_video_link(md_text: str) -> str:
+              for ln in md_text.splitlines()[:45]:
+                  low = ln.lower()
+                  if "source file" in low or "open formatted guide on github" in low:
+                      continue
+                  if any(k in low for k in ("source url", "source video", "watch video", "video url", "watch url", "original video", "youtube url", "reel url")):
+                      m_md = re.search(r"\((https?://[^)\s]+)\)", ln)
+                      url = m_md.group(1).strip() if m_md else ""
+                      if not url:
+                          m_raw = re.search(r"(https?://[^\s|)>]+)", ln)
+                          url = m_raw.group(1).strip() if m_raw else ""
+                      if url:
+                          return f"[▶️ Watch]({url.replace('|', '%7C')})"
+              return "—"
+
+          root = pathlib.Path("video-link-to-notes/video-link-to-notes-everything")
+          root.mkdir(parents=True, exist_ok=True)
+          for cdir in DEDICATED_CREATORS:
+              (root / cdir).mkdir(parents=True, exist_ok=True)
+
+          # Auto-move any stray top-level dedicated creator folder into its Creator folder
+          reserved = set(DEDICATED_CREATORS.keys())
+          for p in sorted(list(root.iterdir())):
+              if not p.is_dir() or p.name in reserved or p.name.startswith("."):
+                  continue
+              mds = sorted(p.glob("*.md"))
+              if not mds:
+                  continue
+              txt = mds[0].read_text(encoding="utf-8", errors="ignore")
+              cdir = detect_creator_dir(p.name, txt)
+              if cdir:
+                  dest = root / cdir / p.name
+                  if dest.exists():
+                      shutil.rmtree(dest)
+                  shutil.move(str(p), str(dest))
+                  for m in dest.glob("*.md"):
+                      mt = m.read_text(encoding="utf-8", errors="ignore")
+                      mt = mt.replace(
+                          f"/video-link-to-notes/video-link-to-notes-everything/{p.name}/",
+                          f"/video-link-to-notes/video-link-to-notes-everything/{cdir}/{p.name}/",
+                      )
+                      m.write_text(mt, encoding="utf-8")
+
+          creator_counts = {}
+          for cdir, cfg in DEDICATED_CREATORS.items():
+              croot = root / cdir
+              parsed = []
+              for p in sorted(croot.iterdir()):
+                  if not p.is_dir() or p.name == "Library" or p.name.startswith("."):
+                      continue
+                  mds = sorted(p.glob("*.md"))
+                  if not mds:
+                      continue
+                  md_file = mds[0]
+                  md_text = md_file.read_text(encoding="utf-8", errors="ignore")
+                  iso_dt, disp_dt = extract_upload_date(md_text)
+                  ch, cr = split_channel_and_creator(md_text)
+                  plat_dur = extract_platform_and_duration(md_text)
+                  vid_link = extract_video_link(md_text)
+                  parsed.append((iso_dt, p.name, disp_dt, plat_dur, vid_link, ch, cr, md_file.name))
+
+              parsed.sort(key=lambda x: (x[0], x[1]), reverse=True)
+              creator_counts[cdir] = len(parsed)
+
+              clines = [
+                  "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
+                  "",
+                  f"# {cfg['title']}",
+                  "",
+                  f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)",
+              ]
+              if cdir == "Prompts":
+                  clines.extend([
+                      "",
+                      "> 📚 **Curated Prompt Library (`57 MD` · `Interactive HTML` · `3 DOCX` · `12 PDF Books`):** [🌐 Browse Blog Library](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything/Prompts/Library/) · [🌊 Live Interactive Prompts Viewer](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything/Prompts/Library/Google_Flow/Interactive_Prompts_Viewer.html) · [📂 GitHub Library Index](Library/README.md) · [📕 12 PDF Prompt Books](https://github.com/Satyenderparihar/projects-manager/releases/tag/prompts-pdfs)",
+                  ])
+              clines.extend([
+                  "",
+                  "| # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |",
+                  "| :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |",
+              ])
+              if parsed:
+                  for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed):
+                      num = len(parsed) - idx
+                      blog_u = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything/{cdir}/{fslug}/"
+                      clines.append(
+                          f"| {num} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [🌐 Blog]({blog_u}) · [📄 MD]({fslug}/{md_name}) |"
+                      )
+              else:
+                  clines.append(
+                      f"| — | — | — | — | — | {cfg['channel_link']} | {cfg['handle']} | *No guides yet* |"
+                  )
+              clines.append("")
+              (croot / "README.md").write_text("\n".join(clines), encoding="utf-8")
+
+          parsed_other = []
+          for p in sorted(root.iterdir()):
+              if not p.is_dir() or p.name in reserved or p.name.startswith("."):
+                  continue
+              mds = sorted(p.glob("*.md"))
+              if not mds:
+                  continue
+              md_file = mds[0]
+              md_text = md_file.read_text(encoding="utf-8", errors="ignore")
+              iso_dt, disp_dt = extract_upload_date(md_text)
+              ch, cr = split_channel_and_creator(md_text)
+              plat_dur = extract_platform_and_duration(md_text)
+              vid_link = extract_video_link(md_text)
+              parsed_other.append((iso_dt, p.name, disp_dt, plat_dur, vid_link, ch, cr, md_file.name))
+
+          parsed_other.sort(key=lambda x: (x[0], x[1]), reverse=True)
+          ded_total = sum(creator_counts.values())
+          total = ded_total + len(parsed_other)
+          counts_summary = " · ".join(
+              f"**{cdir}:** `{creator_counts.get(cdir, 0)}`" for cdir in DEDICATED_CREATORS
+          )
+
+          master_lines = [
+              "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
+              "",
+              "# 📚 Video Notes Guides — Master Index",
+              "",
+              f"All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `{total}` · {counts_summary} · **Others:** `{len(parsed_other)}`",
+              "",
+              "## 🎬 Dedicated Creator Folders",
+              "",
+              "| Creator Folder | Channel | Creator | Videos | Open Folder |",
+              "| :--- | :--- | :--- | :---: | :--- |",
+          ]
+          for cdir, cfg in DEDICATED_CREATORS.items():
+              cnt = creator_counts.get(cdir, 0)
+              blog_c = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything/{cdir}/"
+              master_lines.append(
+                  f"| 📁 `{cdir}/` | {cfg['channel_link']} | {cfg['handle']} | `{cnt}` | [🌐 Blog]({blog_c}) · [📄 Index]({cdir}/README.md) |"
+              )
+
+          master_lines.extend([
+              "",
+              "## 📱 Other Creators & Tech Guides",
+              "",
+              "| # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |",
+              "| :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |",
+          ])
+          if parsed_other:
+              for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed_other, 1):
+                  blog_o = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything/{fslug}/"
+                  master_lines.append(
+                      f"| {idx} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [🌐 Blog]({blog_o}) · [📄 MD]({fslug}/{md_name}) |"
+                  )
+          else:
+              master_lines.append("| — | — | — | — | — | — | — | *No other guides yet* |")
+          master_lines.append("")
+          (root / "README.md").write_text("\n".join(master_lines), encoding="utf-8")
+          PY
+
+      - name: Commit & push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add video-link-to-notes/video-link-to-notes-everything
+          if git diff --cached --quiet; then
+            echo "Already organized and up to date."
+            exit 0
+          fi
+          git commit -m "chore(readme): sort by upload date latest->oldest and sync creator folders"
+          git pull --rebase origin main
+          git push

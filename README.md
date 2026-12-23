@@ -1,25 +1,29 @@
 # projects-manager
 
-Private repository for managing my projects, Telegram bots, and automation scripts.
+Public repository for managing my projects, Telegram bots, and automation scripts.
 
 ## Projects
 
 | Folder | Description | Status |
 | --- | --- | --- |
-| _Coming soon_ | Add each bot/script in its own subfolder | — |
+| [`video-link-to-notes/`](video-link-to-notes/) | `@videolinktonoteseverything_bot` source code + published video notes, screenshots & GitHub Pages blog | Active |
 
 ## Structure
 
-Each bot or automation project lives in its own top-level folder, for example:
+Each project lives in its own top-level folder, for example:
 
 ```text
 projects-manager/
 ├── README.md
 ├── .gitignore
-├── bot-one/
-│   └── ...
-└── script-two/
-    └── ...
+├── .github/
+│   ├── scripts/build_blog.py
+│   └── workflows/
+│       ├── deploy-video-notes-pages.yml
+│       └── sync-video-notes-readme.yml
+└── video-link-to-notes/
+    ├── video-link-to-notes-everything-bot/
+    └── video-link-to-notes-everything/
 ```
 
 ## Security
