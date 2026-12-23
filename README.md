@@ -1,6 +1,6 @@
-# automation-bots
+# projects-manager
 
-Private repository for my Telegram bots, automation scripts, and related projects.
+Private repository for managing my projects, Telegram bots, and automation scripts.
 
 ## Projects
 
@@ -13,7 +13,7 @@ Private repository for my Telegram bots, automation scripts, and related project
 Each bot or automation project lives in its own top-level folder, for example:
 
 ```text
-automation-bots/
+projects-manager/
 ├── README.md
 ├── .gitignore
 ├── bot-one/
