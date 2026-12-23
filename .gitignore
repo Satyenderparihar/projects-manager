@@ -1,0 +1,64 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+credentials*.json
+secrets*.json
+token*.json
+config.local.*
+
+# Telegram / bot sessions & runtime state
+*.session
+*.session-journal
+*.sqlite
+*.sqlite3
+*.db
+*_state.json
+
+# Logs & PID files
+*.log
+logs/
+*.pid
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Node.js / pnpm
+node_modules/
+.pnpm-store/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.next/
+out/
+
+# Temporary & cache files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+tmp/
+cache/
+.cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
