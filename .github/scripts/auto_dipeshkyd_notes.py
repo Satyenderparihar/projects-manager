@@ -23,7 +23,7 @@ import urllib.request
 import uuid
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -44,7 +44,7 @@ GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 
 
 def log(msg: str) -> None:
-    print(f"[{datetime.utcnow().strftime('%H:%M:%S UTC')}] {msg}", flush=True)
+    print(f"[{datetime.now(timezone.utc).strftime('%H:%M:%S UTC')}] {msg}", flush=True)
 
 
 def set_github_output(name: str, value: str) -> None:
@@ -255,7 +255,7 @@ def generate_guide_with_gemini(
     shot_list = "\n".join(f"- `![{p.stem}]({raw_base}/{p.name})`" for p in shot_files)
 
     raw_date = str(info.get("upload_date") or "")
-    upload_iso = f"{raw_date[:4]}-{raw_date[4:6]}-{raw_date[6:8]}" if len(raw_date) == 8 else datetime.utcnow().strftime("%Y-%m-%d")
+    upload_iso = f"{raw_date[:4]}-{raw_date[4:6]}-{raw_date[6:8]}" if len(raw_date) == 8 else datetime.now(timezone.utc).strftime("%Y-%m-%d")
     vid = info.get("id", "")
 
     prompt = f"""Follow these SKILL.md rules strictly to produce a gold-standard, zero-skip Markdown guide in clear Devanagari Hindi (keeping technical terms, tool names, commands, URLs, and symbols in English):
@@ -289,7 +289,7 @@ def generate_guide_with_gemini(
 
 IMPORTANT OUTPUT RULES:
 1. Return ONLY valid Markdown (no outer ```markdown fence).
-2. Include top metadata table with Channel `[Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (\`@Dipeshkyd\`)`, Upload Date `{upload_iso}`, Source URL, Duration, Resolution, and `full_transcript.txt`.
+2. Include top metadata table with Channel `[Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`)`, Upload Date `{upload_iso}`, Source URL, Duration, Resolution, and `full_transcript.txt`.
 3. Include: ⚡ 1-Minute Quick Summary (TL;DR), ⏱️ Timestamp Index with `?t=` links, 🧰 Overview & Tools Table + Mermaid `flowchart LR` diagram, 📖 Step-by-Step Guide (embedding ALL screenshot URLs above inline at matching steps + explaining spoken content & on-screen steps in clear Devanagari Hindi with technical words in English), ⌨️ Quick Command/Prompt Cheat Sheet, 📋 Actionable Setup Checklist, ⚠️ Common Mistakes & Pro Tips, 🔑 Glossary, ❓ FAQ, and 💰 Cost Breakdown table.
 """
 
