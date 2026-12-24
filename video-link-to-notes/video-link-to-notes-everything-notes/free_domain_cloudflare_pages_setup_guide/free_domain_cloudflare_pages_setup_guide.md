@@ -31,7 +31,8 @@
 | 5 | [🐙 Step 3: GitHub Pages (`*.github.io`) Setup](#-step-3-github-pages-githubio-पर-free-website-कैसे-बनाएं) | GitHub repo से 1 minute में free site |
 | 6 | [🎓 Step 4: Free Real Custom Domain (Student Pack)](#-step-4-free-real-custom-domain-कैसे-लें-github-student-developer-pack) | Namecheap `.me` & Name.com `.dev`/`.app`/`.live` (1 साल free) |
 | 7 | [🔗 Step 5: Custom Domain Connect करो](#-step-5-apna-custom-domain-cloudflare-pages-से-कैसे-जोड़ें) | DNS / CNAME setup + Free SSL |
-| 8 | [⚠️ Mistakes, Checklist, Glossary, FAQ & Cost](#️-common-mistakes--pro-tips) | Safe tips, step tracker, Q&A, Free vs Paid table |
+| 8 | [💎 Step 6: `.dev` Domain कैसे लें?](#-step-6-dev-domain-कैसे-लें-free--paid--mandatory-https-rule) | Free (Student Pack) · Paid (Cloudflare / Porkbun / Namecheap) · HSTS/HTTPS rule |
+| 9 | [⚠️ Mistakes, Checklist, Glossary, FAQ & Cost](#️-common-mistakes--pro-tips) | Safe tips, step tracker, Q&A, Free vs Paid table |
 
 ---
 
@@ -183,6 +184,37 @@ npx wrangler pages deploy ./my-site \
 
 ---
 
+## 💎 Step 6: `.dev` Domain कैसे लें? (Free + Paid + Mandatory HTTPS Rule)
+
+> [!IMPORTANT]
+> **`.dev` Domain का Mandatory HTTPS (HSTS Preload) Rule:**
+> पूरा `.dev` TLD (managed by **Google Registry**) सभी major browsers (Chrome, Firefox, Safari, Edge) की **HSTS preload list** में hardcoded है। इसका मतलब है कि **`http://` पर `.dev` website कभी नहीं खुलेगी** — आपके hosting पर **SSL/TLS (`https://`) active होना अनिवार्य** है। Checkout के समय registrar एक mandatory HTTPS notice भी दिखाता है। (Cloudflare Pages, Vercel, Netlify और GitHub Pages सभी **free automatic SSL** देते हैं!)
+
+### 🆓 तरीका 1: Free `.dev` Domain (1 Year — Students के लिए)
+1. 🎓 [education.github.com/pack](https://education.github.com/pack) पर Student status verify करें।
+2. 🎁 Pack में **Name.com** offer खोलें और available extensions (`.dev`, `.app`, `.live`, `.studio`, `.software`) में अपना नाम search करें।
+3. ✅ Checkout में `$0` coupon apply करें → domain 1 साल के लिए **100% free** मिल जाएगा (auto-renew off रखना न भूलें)।
+4. 🔗 Nameservers / CNAME को Cloudflare Pages (`yourname.pages.dev`) पर point करें → Free SSL automatically मिल जाएगा।
+
+### 💵 तरीका 2: Paid `.dev` Domain (Best 3 Registrars — Non-Students / Permanent)
+
+| Registrar | Best For | Pricing Model | WHOIS Privacy | Nameserver Flexibility | Link |
+| :--- | :--- | :--- | :---: | :--- | :--- |
+| **Cloudflare Registrar** | 🏆 **Best Overall** (zero markup, fast DNS, auto SSL) | **At-cost wholesale** (~\$12–\$15/yr, no renewal spike) | ✅ Free | Cloudflare DNS required (Pages के साथ perfect) | [cloudflare.com/registrar](https://www.cloudflare.com/products/registrar/) |
+| **Porkbun** | Transparent renewal + friendly support | Competitive flat pricing | ✅ Free | कहीं भी point कर सकते हैं (CF / Vercel / Netlify / VPS) | [porkbun.com](https://porkbun.com/) |
+| **Namecheap** | First-year promo discounts + email/hosting bundles | Year-1 discount (renewal price पहले check करें) | ✅ Free | कहीं भी point कर सकते हैं | [namecheap.com](https://www.namecheap.com/domains/registration/gtld/dev/) |
+
+### 🛒 Step-by-Step: `.dev` Domain खरीदकर Live करना (5 Minutes)
+1. 🔎 **Search & Checkout:** [Cloudflare Registrar](https://www.cloudflare.com/products/registrar/) (`Domain Registration → Register Domains`) या **Porkbun / Namecheap** पर जाएं → अपना नाम `.dev` के साथ search करें (e.g., `meraapp.dev`) → available हो तो **Purchase** पर क्लिक करें।
+2. ✅ **HTTPS Notice Accept करें:** Google Registry का mandatory HTTPS/SSL warning box tick करें।
+3. 💳 **Payment Complete करें:** Card / international payment से 1 साल की registration करें (auto-renew चाहें तो on/off सेट करें)।
+4. 🧭 **Hosting / DNS Configure करें:**
+   - **Cloudflare Registrar से खरीदा हो:** DNS पहले से Cloudflare में है — सीधे **Workers & Pages → अपना project → Custom domains → `meraapp.dev`** डालें!
+   - **Porkbun / Namecheap से खरीदा हो:** Nameservers को Cloudflare पर point करें **या** hosting provider (Cloudflare Pages / Vercel / Netlify) के दिए `CNAME` record को DNS में add करें।
+5. 🔒 **Force HTTPS On रखें:** Cloudflare Dashboard → **SSL/TLS → Edge Certificates → Always Use HTTPS = ON** चेक करें। 2–10 मिनट में `https://meraapp.dev` live हो जाएगी!
+
+---
+
 ## ⚠️ Common Mistakes & Pro Tips
 
 > [!WARNING]
@@ -200,6 +232,8 @@ npx wrangler pages deploy ./my-site \
 - [ ] **Workers & Pages → Create → Pages** में folder upload करें या GitHub repo connect करें
 - [ ] Live URL `https://<your-project>.pages.dev` browser में खोलकर test करें
 - [ ] *(Optional — Students)* [GitHub Student Developer Pack](https://education.github.com/pack) से 1-year free `.me` / `.dev` claim करें
+- [ ] *(Optional — Permanent `.dev`)* Cloudflare Registrar / Porkbun / Namecheap से `.dev` खरीदें और HTTPS notice accept करें
+- [ ] `.dev` domain जोड़ते समय **Always Use HTTPS = ON** (SSL/TLS) verify करें
 - [ ] *(Optional)* Custom domain को **Custom domains** tab से connect करें और auto-renew reminder सेट करें
 
 ---
@@ -231,6 +265,12 @@ npx wrangler pages deploy ./my-site \
 
 **Q5. क्या Cloudflare Pages और GitHub Pages दोनों में से कौन बेहतर है?**
 Static speed, unlimited bandwidth, private repo deploy, और API Functions (`100K/day`) के लिए **Cloudflare Pages** बेहतर है; Markdown notes/docs blogging के लिए **GitHub Pages** भी शानदार है।
+
+**Q6. `.dev` domain खरीदने के बाद site नहीं खुल रही / browser error आ रहा है — क्यों?**
+क्योंकि `.dev` **HSTS preloaded** है और केवल **`https://`** पर चलता है। Hosting पर **SSL/TLS certificate active** करें और **Always Use HTTPS** ON करें।
+
+**Q7. `.dev` domain के लिए सबसे सस्ता और reliable registrar कौन सा है?**
+Permanent use के लिए **Cloudflare Registrar** (wholesale at-cost, zero markup, free WHOIS privacy & SSL) या **Porkbun** (transparent renewal, flexible nameservers)। Students के लिए **Name.com** via **GitHub Student Pack** (1 year free)।
 
 ---
 
