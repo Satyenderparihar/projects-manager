@@ -1,0 +1,70 @@
+name: Auto Dipeshkyd YouTube Notes (Cloud 9 PM IST)
+
+on:
+  schedule:
+    # 15:30 UTC = 9:00 PM IST every day (runs cleanly even when PC & phone are off)
+    - cron: '30 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: auto-dipeshkyd-notes
+  cancel-in-progress: false
+
+jobs:
+  check-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sparse checkout notes, skill & automation script
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            video-link-to-notes/video-link-to-notes-everything-notes
+            video-link-to-notes/video-link-to-notes-everything-skill
+            .github/scripts
+          sparse-checkout-cone-mode: true
+          fetch-depth: 1
+
+      - name: Set up Python 3.12 & FFmpeg
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install yt-dlp, youtube-transcript-api & ffmpeg
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q yt-dlp youtube-transcript-api
+
+      - name: Check @Dipeshkyd & generate notes for new uploads
+        id: run_auto
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 .github/scripts/auto_dipeshkyd_notes.py
+
+      - name: Commit & push new guides to GitHub
+        if: steps.run_auto.outputs.published == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd
+          if git diff --cached --quiet; then
+            echo "No new guide files staged."
+            exit 0
+          fi
+          git commit -m "feat(dipeshkyd): auto-publish daily YouTube video notes"
+          git pull --rebase origin main
+          git push
+
+      - name: Trigger README sync & GitHub Pages Blog deploy
+        if: steps.run_auto.outputs.published == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run sync-video-notes-readme.yml --repo "${{ github.repository }}"
+          sleep 20
+          gh workflow run deploy-video-notes-pages.yml --repo "${{ github.repository }}"
