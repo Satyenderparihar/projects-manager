@@ -38,10 +38,10 @@ DEDICATED_META = {
         "desc": "Google Flow, shop reveal & AI video/automation prompt packs",
         "badge": "✨ Prompt Library",
     },
-    "Audio_Edits": {
-        "title": "🎙️ Audio Edits — Voice Cloning, Dubbing & AI Audio Tools",
-        "desc": "Voice cloning, TTS, dubbing & ElevenLabs free alternatives",
-        "badge": "🎙️ Audio Tools",
+    "Voice_Studio": {
+        "title": "🎙️ Voice Studio — Voice Cloning, Dubbing & AI Audio Tools",
+        "desc": "VoiceStudio, VoxCPM, voice cloning, TTS, dubbing & ElevenLabs free alternatives",
+        "badge": "🎙️ Voice Studio",
     },
 }
 

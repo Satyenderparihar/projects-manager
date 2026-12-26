@@ -64,11 +64,11 @@ jobs:
                   "handle": "`Multi-Creator`",
                   "keywords": ("docs.google.com/document", "viral_shop_reveal", "flow_video_commands", "prompt_pack", "prompt_library", "prompts_guide", "mj_techmind"),
               },
-              "Audio_Edits": {
-                  "title": "🎙️ Audio Edits — Voice Cloning, Dubbing & AI Audio Tools",
-                  "channel_link": "🎙️ Audio Edits",
+              "Voice_Studio": {
+                  "title": "🎙️ Voice Studio — Voice Cloning, Dubbing & AI Audio Tools",
+                  "channel_link": "🎙️ Voice Studio",
                   "handle": "`Multi-Creator`",
-                  "keywords": ("audio_edits", "audio edits", "voicestudio", "voice_cloning", "voice cloning", "elevenlabs", "video_dubbing", "audio_edit", "tts_voice", "voiceover"),
+                  "keywords": ("voice_studio", "voice studio", "voicestudio", "voxcpm", "audio_edits", "audio edits", "voice_cloning", "voice cloning", "elevenlabs", "video_dubbing", "audio_edit", "tts_voice", "voiceover"),
               },
           }
 

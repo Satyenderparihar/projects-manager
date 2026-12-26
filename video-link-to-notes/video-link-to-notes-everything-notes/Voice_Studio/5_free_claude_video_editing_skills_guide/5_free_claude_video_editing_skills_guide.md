@@ -1,6 +1,6 @@
 # 🎬 5 Free Claude Video Editing Skills (Editors Ye Chhupa Rahe Hain!) — Complete Zero-Skip Guide
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/5_free_claude_video_editing_skills_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/5_free_claude_video_editing_skills_guide.md)
 
 
 | Field | Details |
@@ -8,7 +8,7 @@
 | **Video Title** | Editors ye paanch Claude skills tumse chhupa rahe hain (5 Free Claude Video Editing Skills) |
 | **Creator / Watermark** | [`@LEARN.WITHMEAI`](https://www.instagram.com/learn.withmeai/) (Instagram Reel) |
 | **Source File** | Local Reel — `VID_20261220_115338_455.mp4` (`720×1280`, 30 fps, H.264 / AAC stereo) |
-| **🎬 Source Video** | [▶️ Watch Inline on Blog (Zero Download)](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/#video) |
+| **🎬 Source Video** | [▶️ Watch Inline on Blog (Zero Download)](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/#video) |
 | **Duration** | `00:49` (49.13 seconds) |
 | **Resolution** | `720×1280` (9:16 Vertical Short) |
 | **Upload Date** | `2026-12-20` |
@@ -85,10 +85,10 @@ flowchart LR
 - 💡 **क्या मतलब है:** आजकल manual timeline editing के बजाय लोग **Claude Code** में open-source `SKILL.md` skills install करके plain English/Hinglish prompts से video edit और produce कर रहे हैं। यह video ऐसे ही 5 सबसे popular free/open-source video skills का fast breakdown देता है।
 
 
-![Hook — Editors ye paanch Claude skills tumse chhupa rahe](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/screenshots/scene_01_hook.jpg)
+![Hook — Editors ye paanch Claude skills tumse chhupa rahe](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/screenshots/scene_01_hook.jpg)
 
 
-![5 Skills Overview Card — Free + Bookmark](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/screenshots/scene_02_5skills_overview.jpg)
+![5 Skills Overview Card — Free + Bookmark](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/screenshots/scene_02_5skills_overview.jpg)
 
 
 ---
@@ -140,10 +140,10 @@ Make my video look like this reel:
 > **Platform & Key Notes:** Official README के अनुसार `ghost-editor` मुख्य रूप से **Apple Silicon Mac** के लिए बना है (Windows 10/11 community port Git Bash से है, v0.3.0 के बाद verify नहीं हुआ; Linux untested है)। लगभग **4 GB disk** और **Claude Code paid plan** चाहिए। B-roll check के लिए **free Gemini API key** optional है (बिना इसके check skip हो जाता है)। ElevenLabs key सिर्फ explainer narrator mode के लिए चाहिए।
 
 
-![01 Ghost Editor — 19 Styles & Pipeline](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/screenshots/scene_03_ghost_editor_styles.jpg)
+![01 Ghost Editor — 19 Styles & Pipeline](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/screenshots/scene_03_ghost_editor_styles.jpg)
 
 
-![01 Ghost Editor — 2:57 Raw Take to 0:30 Reel Ready](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/screenshots/scene_04_ghost_editor_result.jpg)
+![01 Ghost Editor — 2:57 Raw Take to 0:30 Reel Ready](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/screenshots/scene_04_ghost_editor_result.jpg)
 
 
 ---
@@ -201,10 +201,10 @@ python3 $S/render.py talk.mp4 \
 > **100% Offline & Zero API Keys:** Speech-to-text captions (`caption.py --transcribe` या `silence.py --transcribe`) के लिए optional local engine जैसे `pip install faster-whisper` लगा सकते हैं — audio कभी machine से बाहर नहीं जाता। बाकी सारे 40+ tools बिना किसी extra Python package के सिर्फ **Python 3.10+ + FFmpeg** से चलते हैं!
 
 
-![02 FFmpeg Skill — 41 Video Tools & Verification](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/screenshots/scene_05_ffmpeg_skill_tools.jpg)
+![02 FFmpeg Skill — 41 Video Tools & Verification](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/screenshots/scene_05_ffmpeg_skill_tools.jpg)
 
 
-![02 FFmpeg Skill — API Key Toggle Off (100% Local)](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/screenshots/scene_06_ffmpeg_no_api_key.jpg)
+![02 FFmpeg Skill — API Key Toggle Off (100% Local)](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/screenshots/scene_06_ffmpeg_no_api_key.jpg)
 
 
 ---
@@ -259,7 +259,7 @@ databases.
 > **Important Limits (from live README):** अभी **vertical 9:16** output supported नहीं है (सिर्फ `1280×720` landscape), और built-in language presets **English / Chinese** हैं। साथ ही full 3–5 min film बनने में parallel agents की वजह से **1–3 hours** और ~2–3 GB disk space लग सकता है।
 
 
-![03 Anything2Explainer — RAG & Knowledge Base Explainer](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/screenshots/scene_07_anything2explainer.jpg)
+![03 Anything2Explainer — RAG & Knowledge Base Explainer](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/screenshots/scene_07_anything2explainer.jpg)
 
 
 ---
@@ -305,7 +305,7 @@ bash install.sh
 > **5-Dimension Scoring Formula:** Claude हर candidate clip को **Hook Strength (30%)**, **Standalone Coherence (25%)**, **Emotional Intensity (20%)**, **Value Density (15%)**, और **Payoff Quality (10%)** पर 0–100 score देता है। Minimum threshold **60** है। Windows users को **WSL 2** में install करना होगा।
 
 
-![04 Claude Shorts — Transcribe, Detect, Render Pipeline](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/screenshots/scene_08_claude_shorts.jpg)
+![04 Claude Shorts — Transcribe, Detect, Render Pipeline](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/screenshots/scene_08_claude_shorts.jpg)
 
 
 ---
@@ -375,10 +375,10 @@ computing.
 > **Node.js Version Requirement:** OpenMontage README के अनुसार **Node.js 22.x (22.23.4+), 24.x (24.22.1+), या 26.x (26.12.1+)** patched release चाहिए। Existing environments में security notice के तहत `pip>=26.2.2` और `certifi>=2026.10.19` upgrade करने की सलाह दी गई है।
 
 
-![05 Open Montage — 100+ Tools & 8-Stage Pipeline](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/screenshots/scene_09_open_montage_tools.jpg)
+![05 Open Montage — 100+ Tools & 8-Stage Pipeline](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/screenshots/scene_09_open_montage_tools.jpg)
 
 
-![05 Open Montage — SC 01 to SC 04 + Full Prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/screenshots/scene_10_open_montage_scenes.jpg)
+![05 Open Montage — SC 01 to SC 04 + Full Prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/screenshots/scene_10_open_montage_scenes.jpg)
 
 
 ---
@@ -392,10 +392,10 @@ computing.
 - 💡 **Bonus:** आपको comment करने या DM का इंतज़ार करने की ज़रूरत नहीं — ऊपर सभी **5 verified official GitHub links** और install commands पहले से दिए जा चुके हैं!
 
 
-![All 5 Skills Checked — Manual Editing Strikethrough](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/screenshots/scene_11_all_5_skills_done.jpg)
+![All 5 Skills Checked — Manual Editing Strikethrough](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/screenshots/scene_11_all_5_skills_done.jpg)
 
 
-![Outro Card — Claude Logo & Comment EDIT CTA](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/5_free_claude_video_editing_skills_guide/screenshots/scene_12_outro_cta.jpg)
+![Outro Card — Claude Logo & Comment EDIT CTA](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/5_free_claude_video_editing_skills_guide/screenshots/scene_12_outro_cta.jpg)
 
 
 ---

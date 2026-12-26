@@ -1,13 +1,13 @@
 # 🎙️ Free Open-Source ElevenLabs Alternative — VoxCPM2 (`OpenBMB/VoxCPM`) Complete Guide
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Blog & Inline Player:** [Open Blog View](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/voxcpm2_free_elevenlabs_alternative_guide/) • 📄 **Best View (GitHub MD):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/voxcpm2_free_elevenlabs_alternative_guide/voxcpm2_free_elevenlabs_alternative_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Blog & Inline Player:** [Open Blog View](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voxcpm2_free_elevenlabs_alternative_guide/) • 📄 **Best View (GitHub MD):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voxcpm2_free_elevenlabs_alternative_guide/voxcpm2_free_elevenlabs_alternative_guide.md)
 
 
 | Metadata | Details |
 | :--- | :--- |
 | **📺 Video Title** | Free Open-Source ElevenLabs Alternative — VoxCPM2 (`OpenBMB/VoxCPM`) |
 | **👤 Creator / Channel** | [Aneesh Maury (`@aneesh.js`)](https://www.instagram.com/aneesh.js/) |
-| **📁 Category** | `Audio_Edits` |
+| **📁 Category** | `Voice_Studio` |
 | **⏱️ Duration** | `00:25` (`24.91` seconds) |
 | **🖥️ Source Resolution** | `720 × 1280` (`30 fps`, Vertical IG Reel) |
 | **📅 Upload Date** | `2026-12-18` |
@@ -82,10 +82,10 @@ flowchart LR
   - ElevenLabs के paid limits की जगह **OpenBMB** का यह open-source project (`VoxCPM2`) आपको अपने computer या free HuggingFace Space पर unlimited speech generation और voice cloning की सुविधा देता है।
 
 
-![11 Lab Alternative Intro Hook](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_01_11lab_alternative_hook.jpg)
+![11 Lab Alternative Intro Hook](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_01_11lab_alternative_hook.jpg)
 
 
-![GitHub Repo OpenBMB VoxCPM](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_02_github_openbmb_voxcpm.jpg)
+![GitHub Repo OpenBMB VoxCPM](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_02_github_openbmb_voxcpm.jpg)
 
 
 ---
@@ -100,7 +100,7 @@ flowchart LR
   - यह repo GitHub Trending पर **#1 Repository of the Day** रह चुका है और इसके weights (`VoxCPM2`, `VoxCPM1.5`, `VoxCPM-0.5B`) HuggingFace व ModelScope दोनों पर खुले हैं।
 
 
-![VoxCPM GitHub Trending Badge](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_03_voxcpm_github_trending_badge.jpg)
+![VoxCPM GitHub Trending Badge](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_03_voxcpm_github_trending_badge.jpg)
 
 
 ---
@@ -115,7 +115,7 @@ flowchart LR
   - **🎛️ Controllable Cloning & 🎙️ Ultimate Cloning:** एक छोटे reference audio से किसी भी आवाज़ को emotion, pace और expression के साथ clone करें।
 
 
-![VoxCPM2 Highlights and 30 Languages](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_04_voxcpm2_highlights_30_langs.jpg)
+![VoxCPM2 Highlights and 30 Languages](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_04_voxcpm2_highlights_30_langs.jpg)
 
 
 ---
@@ -128,7 +128,7 @@ flowchart LR
   - **`On-Device Inference (llama.cpp-omni)`**: बिना Python के C++ engine से सीधे **`VoxCPM2 GGUF`** weights (`BaseLM F16/Q8_0` + `Acoustic F16`) को CPU, Metal (macOS), CUDA, या Vulkan पर चलाने के steps दिखते हैं (`Q8_0` half download size लेता है और quality लगभग वही रहती है)।
 
 
-![On-Device Inference via llama.cpp-omni](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_05_on_device_llama_cpp_omni.jpg)
+![On-Device Inference via llama.cpp-omni](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_05_on_device_llama_cpp_omni.jpg)
 
 
 ---
@@ -143,10 +143,10 @@ flowchart LR
   - **📑 Contents Menu:** `Quick Start → Installation, Python API, CLI Usage, Web Demo, Production Deployment, On-Device Inference`।
 
 
-![48kHz High-Quality Audio & Streaming](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_06_48khz_audio_context_aware.jpg)
+![48kHz High-Quality Audio & Streaming](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_06_48khz_audio_context_aware.jpg)
 
 
-![VoxCPM Quick Start Contents](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Audio_Edits/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_07_quick_start_contents.jpg)
+![VoxCPM Quick Start Contents](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voxcpm2_free_elevenlabs_alternative_guide/screenshots/scene_07_quick_start_contents.jpg)
 
 
 ---
