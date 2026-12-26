@@ -10,6 +10,7 @@
 | ⭐ **GitHub Stars & License** | `135,736 ⭐` · App License: **`AGPL-3.0`** |
 | 📅 **Upload Date** | `2026-12-26` |
 | 🔗 **Source URL** | [https://github.com/debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) |
+| 📦 **Archived Mirror (`all-repos`)** | [Satyenderparihar/all-repos/VoiceStudio](https://github.com/Satyenderparihar/all-repos/tree/main/VoiceStudio) (`5,530` files archived) |
 | 📝 **Full Repo Docs** | [full_repo_docs.txt](full_repo_docs.txt) |
 | ⚡ **Difficulty & Setup Time** | Beginner (1-Click App / APK) → Advanced (Docker / Source) · ~5–15 minutes |
 | 🏷️ **Tags** | `#Voice_Studio` `#VoiceStudio` `#VoxCPM2` `#OmniVoice` `#ElevenLabsAlternative` `#VoiceCloning` `#VideoDubbing` `#AndroidAPK` `#OpenSource` |

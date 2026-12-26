@@ -29,7 +29,7 @@ import uuid
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Callable, Optional
 
@@ -121,6 +121,9 @@ GITHUB_ASSETS_BRANCH = os.environ.get("GITHUB_ASSETS_BRANCH", "main").strip()
 GITHUB_ASSETS_SUBDIR = os.environ.get(
     "GITHUB_ASSETS_SUBDIR", "video-link-to-notes/video-link-to-notes-everything-notes"
 ).strip().strip("/")
+GITHUB_ARCHIVE_REPO = os.environ.get(
+    "GITHUB_ARCHIVE_REPO", "Satyenderparihar/all-repos"
+).strip()
 ASSETS_REPO_DIR = BASE_DIR / ".assets_repo"
 _ASSETS_LOCK = threading.Lock()
 RETENTION_DAYS = max(1, int(os.environ.get("RETENTION_DAYS", "15")))
@@ -661,7 +664,8 @@ Follow EVERY instruction of the skill below with ZERO skips — produce the exac
 === IMPORTANT EXECUTION RULES (GOLD-STANDARD QUALITY) ===
 1. Create the dedicated folder `yt_guide_<VIDEO_ID_OR_SLUG>/` INSIDE `{OUTPUT_ROOT}` (do not save outside `{OUTPUT_ROOT}`).
    - If Source type is `local_file`, read the source video strictly in place (NEVER modify, move, rename, overwrite, or delete the original file). If no platform upload date exists, use the date from filename/mtime (`YYYY-MM-DD`).
-2. **Complete Audio + Visual Understanding (Zero-Skip) — OR Google Docs Prompt Link:**
+2. **Complete Audio + Visual Understanding (Zero-Skip) — OR Google Docs Prompt Link / GitHub Repo Link:**
+   - **If Video source is a single GitHub repository link (`https://github.com/<owner>/<repo>` or `.git`)**: Skip `yt-dlp`/`ffmpeg` video download. Inspect the repository via `gh api repos/<owner>/<repo>`, `gh api repos/<owner>/<repo>/readme`, and `gh api repos/<owner>/<repo>/releases/latest` (capturing all install commands, Android `.apk`/desktop release download links, dependencies, features, and official screenshots under `docs/` or `screenshots/`), save full raw docs as `full_repo_docs.txt` alongside `<slug>_guide.md` (category e.g. `Voice_Studio` when audio/voice/VoxCPM/VoiceStudio), and the bot will also archive/clone it into `{GITHUB_ARCHIVE_REPO}`.
    - **If Video source is a Google Docs link (`https://docs.google.com/document/d/<DOC_ID>/...`)**: Skip `yt-dlp`/`ffmpeg` and fetch the full document verbatim via `curl -sL "https://docs.google.com/document/d/<DOC_ID>/export?format=txt"`. Do NOT summarize or omit any prompt/command: include EVERY category and EVERY prompt/command verbatim, add clear Devanagari Hindi step-by-step usage instructions (technical words in English), include a Mermaid workflow diagram, Searchable Tags, Upload Date (today's date in `YYYY-MM-DD`), clickable `Source URL`, and save raw doc text as `full_transcript.txt` (or `full_prompt_doc.txt`) plus `<slug>_guide.md`.
    - For short/medium videos (≤ ~10 min), download the best quality video to `{TMPDIR}` and read it with `read_file` (`VideoOptions`: `ContentLayers=["frames", "audio"]`, appropriate `FPS` like `0.5`) so you catch EVERY spoken sentence AND every on-screen card/command/URL.
    - For YouTube videos (especially > 10 min), fetch subtitles FIRST via `youtube-transcript-api` v1.x (`YouTubeTranscriptApi().fetch(video_id, languages=['hi','en'])`, fallback `get_transcript(...)`) or `yt-dlp --write-auto-sub --write-sub`, capture key chapter/moment screenshots via `ffmpeg`, and inspect EVERY screenshot with `read_file` (do not feed huge >10 min video files into `read_file` VideoOptions).
@@ -670,9 +674,10 @@ Follow EVERY instruction of the skill below with ZERO skips — produce the exac
    - Capture EVERY key card, slide, step, diagram, code/terminal screen, and summary/cheat-sheet frame right AFTER typing/transition animations finish (never blurry/incomplete mid-animation frames!).
    - Save as lossless PNGs in `{OUTPUT_ROOT}/yt_guide_<VIDEO_ID_OR_SLUG>/screenshots/scene_XX_<short_slug>.png`.
    - Inspect EVERY extracted screenshot with `read_file` to verify sharpness and extract exact on-screen text/URLs/commands.
-4. **Live Web & GitHub Repo Verification (Zero Incomplete Commands):**
+4. **Live Web & GitHub Repo Verification (Zero Incomplete Commands) + Auto-Archive to `{GITHUB_ARCHIVE_REPO}`:**
    - If the video mentions ANY GitHub repo, CLI, skill, tool, or website — especially when an install command is missing, shortened, or cut off — verify it LIVE using `gh api repos/<owner>/<repo>` (stars, license, description) and fetch its official README install/usage section (or use `search_web` for non-GitHub tools).
    - Clearly note whenever the video's command differs from the latest official README (and include both when helpful).
+   - Every external GitHub repo URL found in the guide (`https://github.com/<owner>/<repo>`) is also automatically cloned/archived into `{GITHUB_ARCHIVE_REPO}` so it stays preserved permanently.
 5. **Exact `.md` Guide Blueprint (match `10_secret_github_repos_for_claude_guide.md` quality):**
    - Header Metadata (Video Title, Creator/Channel with clickable profile link, Duration, Resolution, Upload Date in `YYYY-MM-DD` format from yt-dlp `upload_date`, clickable Source URL, `full_transcript.txt` link, Difficulty & Setup Time, `#Tags`)
    - `⚡ 1-Minute Quick Summary (TL;DR)` (3–4 punchy bullets)
@@ -1885,6 +1890,96 @@ def _inject_video_watch_link(md_text: str, video_url: str) -> str:
     return f"> **🎬 Source Video:** {link_label}\n\n" + md_text
 
 
+GITHUB_NON_REPO_OWNERS = {
+    "about",
+    "apps",
+    "collections",
+    "enterprise",
+    "events",
+    "explore",
+    "features",
+    "issues",
+    "join",
+    "login",
+    "marketplace",
+    "orgs",
+    "pricing",
+    "pulls",
+    "search",
+    "security",
+    "settings",
+    "site",
+    "sponsors",
+    "topics",
+    "trending",
+}
+GITHUB_REPO_URL_RE = re.compile(
+    r"https?://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+?)(?:\.git)?(?=[/?#\s),!?;:\]`'\"<>]|$)",
+    re.IGNORECASE,
+)
+
+
+def extract_external_github_repos(text: str) -> list[str]:
+    """Extract unique external owner/repo slugs from GitHub URLs (excluding own repos)."""
+    repos: list[str] = []
+    seen: set[str] = set()
+    for m in GITHUB_REPO_URL_RE.finditer(text or ""):
+        owner, repo = m.group(1), m.group(2).rstrip(".,")
+        if repo.lower().endswith(".git"):
+            repo = repo[:-4]
+        if not repo or owner.lower() in GITHUB_NON_REPO_OWNERS or owner.lower() == "satyenderparihar":
+            continue
+        if repo.lower() in {"issues", "pulls", "releases", "wiki", "actions", "blob", "tree"}:
+            continue
+        slug = f"{owner}/{repo}"
+        key = slug.lower()
+        if key not in seen:
+            seen.add(key)
+            repos.append(slug)
+    return repos
+
+
+def archive_github_repos_async(repos: list[str]) -> list[str]:
+    """Dispatch archive-external-repo.yml on GITHUB_ARCHIVE_REPO in background (zero blocking)."""
+    clean_repos = [r for r in repos if "/" in r and not r.lower().startswith("satyenderparihar/")]
+    if not clean_repos or not GITHUB_ARCHIVE_REPO or not shutil.which("gh"):
+        return []
+
+    mirror_urls = [
+        f"https://github.com/{GITHUB_ARCHIVE_REPO}/tree/main/{r.split('/', 1)[1]}"
+        for r in clean_repos
+    ]
+
+    def _run() -> None:
+        gh_bin = shutil.which("gh") or "gh"
+        for owner_repo in clean_repos:
+            try:
+                p = subprocess.run(
+                    [
+                        gh_bin,
+                        "workflow",
+                        "run",
+                        "archive-external-repo.yml",
+                        "--repo",
+                        GITHUB_ARCHIVE_REPO,
+                        "-f",
+                        f"repo_url=https://github.com/{owner_repo}.git",
+                    ],
+                    capture_output=True,
+                    text=True,
+                    timeout=30,
+                )
+                if p.returncode == 0:
+                    log(f"Archived dispatch OK: {owner_repo} -> {GITHUB_ARCHIVE_REPO}")
+                else:
+                    log(f"Archive dispatch warning ({owner_repo}): {p.stderr[:200]}")
+            except Exception as e:
+                log(f"Archive dispatch error ({owner_repo}): {e}")
+
+    threading.Thread(target=_run, name="archive-ext-repos", daemon=True).start()
+    return mirror_urls
+
+
 def build_self_contained_md(
     md_path: Path,
     guide_dir: Path,
@@ -1919,6 +2014,29 @@ def build_self_contained_md(
     raw_base = f"https://raw.githubusercontent.com/{GITHUB_ASSETS_REPO}/{GITHUB_ASSETS_BRANCH}/{prefix}/screenshots"
     web_url = f"https://github.com/{GITHUB_ASSETS_REPO}/blob/{GITHUB_ASSETS_BRANCH}/{prefix}/{safe_md}"
     blog_url = _github_pages_guide_url(prefix)
+
+    # Auto-clone/archive any external GitHub repos mentioned in this guide to GITHUB_ARCHIVE_REPO
+    ext_repos = extract_external_github_repos(content)
+    if ext_repos:
+        archive_github_repos_async(ext_repos)
+        if "## 📦 Archived GitHub Mirrors" not in content and "all-repos/tree/main/" not in content:
+            mirror_lines = [
+                "",
+                "---",
+                "",
+                f"## 📦 Archived GitHub Mirrors (`{GITHUB_ARCHIVE_REPO}`)",
+                "",
+            ]
+            for owner_repo in ext_repos:
+                folder_n = owner_repo.split("/", 1)[1]
+                mirror_lines.append(
+                    f"- [`{owner_repo}`](https://github.com/{owner_repo}) → 📦 [Archived Clone in `all-repos/{folder_n}`](https://github.com/{GITHUB_ARCHIVE_REPO}/tree/main/{folder_n})"
+                )
+            content = content.rstrip() + "\n" + "\n".join(mirror_lines) + "\n"
+            try:
+                md_path.write_text(content, encoding="utf-8")
+            except Exception:
+                pass
 
     video_archive_url: Optional[str] = None
     if source_video and source_video.exists() and GITHUB_ASSETS_REPO:

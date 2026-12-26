@@ -243,6 +243,37 @@ def verify_github_repos(description: str) -> str:
     return "\n".join(notes)
 
 
+def extract_external_github_repos(text: str) -> list[str]:
+    skip_owners = {"satyenderparihar", "topics", "features", "sponsors", "apps", "orgs", "settings", "marketplace"}
+    repos: list[str] = []
+    seen: set[str] = set()
+    for m in re.finditer(r"https?://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+?)(?:\.git)?(?=[/?#\s),!?;:\]`'\"<>]|$)", text or "", re.I):
+        o, r = m.group(1), m.group(2).rstrip(".,")
+        if r.lower().endswith(".git"):
+            r = r[:-4]
+        if not r or o.lower() in skip_owners:
+            continue
+        slug = f"{o}/{r}"
+        if slug.lower() not in seen:
+            seen.add(slug.lower())
+            repos.append(slug)
+    return repos
+
+
+def archive_external_repos(repos: list[str]) -> None:
+    archive_repo = os.environ.get("GITHUB_ARCHIVE_REPO", "Satyenderparihar/all-repos").strip()
+    if not repos or not archive_repo:
+        return
+    for owner_repo in repos:
+        try:
+            subprocess.run(
+                ["gh", "workflow", "run", "archive-external-repo.yml", "--repo", archive_repo, "-f", f"repo_url=https://github.com/{owner_repo}.git"],
+                capture_output=True, text=True, timeout=20,
+            )
+        except Exception as e:
+            log(f"Archive dispatch skipped ({owner_repo}): {e}")
+
+
 def generate_guide_with_gemini(
     info: dict[str, Any],
     transcript_text: str,
@@ -381,6 +412,9 @@ def main() -> int:
         shots = extract_screenshots(vurl, int(info.get("duration") or 0), info.get("chapters") or [], guide_dir / "screenshots")
         gh_info = verify_github_repos(info.get("description") or "")
         md_content = generate_guide_with_gemini(info, transcript_text, shots, slug, gh_info)
+        ext_repos = extract_external_github_repos(md_content + "\n" + (info.get("description") or ""))
+        if ext_repos:
+            archive_external_repos(ext_repos)
         md_path = guide_dir / f"{slug}.md"
         md_path.write_text(md_content, encoding="utf-8")
 
