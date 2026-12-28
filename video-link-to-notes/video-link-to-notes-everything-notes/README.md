@@ -2,7 +2,7 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `41` · **Dipeshkyd:** `15` · **Bypass_Earning:** `3` · **DZ_Automation:** `1` · **File_Transfer:** `2` · **Prompts:** `1` · **Voice_Studio:** `6` · **Others:** `13`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `42` · **Dipeshkyd:** `15` · **Bypass_Earning:** `3` · **DZ_Automation:** `1` · **File_Transfer:** `3` · **Prompts:** `1` · **Voice_Studio:** `6` · **Others:** `13`
 
 ## 🎬 Dedicated Creator Folders
 
@@ -11,7 +11,7 @@ All guides published by **Genius Trading Wallah** via [@videolinktonoteseverythi
 | 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `15` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/) · [📄 Index](Dipeshkyd/README.md) |
 | 📁 `Bypass_Earning/` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | `3` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/) · [📄 Index](Bypass_Earning/README.md) |
 | 📁 `DZ_Automation/` | [DZ Automation](https://www.youtube.com/@DZAutomation1) | `@DZAutomation1` | `1` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/) · [📄 Index](DZ_Automation/README.md) |
-| 📁 `File_Transfer/` | 📁 File Transfer | `Multi-Creator` | `2` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/) · [📄 Index](File_Transfer/README.md) |
+| 📁 `File_Transfer/` | 📁 File Transfer | `Multi-Creator` | `3` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/) · [📄 Index](File_Transfer/README.md) |
 | 📁 `Prompts/` | ✨ Prompt Library | `Multi-Creator` | `1` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Prompts/) · [📄 Index](Prompts/README.md) |
 | 📁 `Voice_Studio/` | 🎙️ Voice Studio | `Multi-Creator` | `6` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/) · [📄 Index](Voice_Studio/README.md) |
 
