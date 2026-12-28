@@ -1988,7 +1988,7 @@ def archive_github_repos_async(repos: list[str], context_text: str = "") -> list
 
     def _run() -> None:
         gh_bin = shutil.which("gh") or "gh"
-        for owner_repo, cat in resolved:
+        for idx, (owner_repo, cat) in enumerate(resolved):
             try:
                 p = subprocess.run(
                     [
@@ -2009,6 +2009,15 @@ def archive_github_repos_async(repos: list[str], context_text: str = "") -> list
                 )
                 if p.returncode == 0:
                     log(f"Archived dispatch OK: {owner_repo} -> {GITHUB_ARCHIVE_REPO}/{cat}")
+                    if idx + 1 < len(resolved):
+                        # Prevent GitHub concurrency queue cancellation when 2+ repos run in one video
+                        time.sleep(5)
+                        rid = subprocess.run(
+                            [gh_bin, "run", "list", "--workflow=archive-external-repo.yml", "--repo", GITHUB_ARCHIVE_REPO, "-L", "1", "--json", "databaseId", "--jq", ".[0].databaseId"],
+                            capture_output=True, text=True, timeout=15
+                        ).stdout.strip()
+                        if rid.isdigit():
+                            subprocess.run([gh_bin, "run", "watch", rid, "--repo", GITHUB_ARCHIVE_REPO], capture_output=True, text=True, timeout=180)
                 else:
                     log(f"Archive dispatch warning ({owner_repo}): {p.stderr[:200]}")
             except Exception as e:
