@@ -1151,6 +1151,7 @@ DEDICATED_CREATORS: dict[str, dict[str, Any]] = {
             "voice_studio",
             "voice studio",
             "voicestudio",
+            "voicebox",
             "voxcpm",
             "audio_edits",
             "audio edits",
@@ -1939,20 +1940,55 @@ def extract_external_github_repos(text: str) -> list[str]:
     return repos
 
 
-def archive_github_repos_async(repos: list[str]) -> list[str]:
+ARCHIVE_REPO_CATEGORIES: dict[str, tuple[str, ...]] = {
+    "Voice_Studio": (
+        "voicestudio", "voicebox", "voxcpm", "tts", "voice-clon", "voice_clon",
+        "voice cloning", "dubbing", "kokoro", "chatterbox", "omnivoice", "whisper",
+        "parakeet", "speech", "audio", "podcast", "audiobook", "elevenlabs", "voice",
+    ),
+    "AI_Agents_MCP": (
+        "mcp", "colab-mcp", "agent", "claude", "codex", "antigravity", "opencode",
+        "subagent", "swarm", "langchain", "crewai", "autogen", "llm", "rag",
+    ),
+    "Video_AI_Animation": (
+        "remotion", "video", "ffmpeg", "shorts", "reels", "animation", "2d", "3d",
+        "hyperframes", "subtitle", "caption", "yt-dlp", "manim", "documentary",
+    ),
+    "Image_Design_UI": (
+        "image", "poster", "thumbnail", "comfyui", "flux", "stable-diffusion",
+        "nano-banana", "canvas", "tailwind", "shadcn", "ui", "design", "svg",
+    ),
+    "Automation_Tools": (
+        "automation", "playwright", "puppeteer", "selenium", "browser", "scraper",
+        "syncthing", "localsend", "proxy", "shizuku", "bot", "telegram", "whatsapp",
+    ),
+}
+
+
+def detect_archive_category(owner_repo: str, context_text: str = "") -> str:
+    """Resolve organized category folder inside Satyenderparihar/all-repos."""
+    hay = f"{owner_repo} {context_text[:2500]}".lower()
+    for cat, kws in ARCHIVE_REPO_CATEGORIES.items():
+        if any(kw in hay for kw in kws):
+            return cat
+    return "Other_Repos"
+
+
+def archive_github_repos_async(repos: list[str], context_text: str = "") -> list[str]:
     """Dispatch archive-external-repo.yml on GITHUB_ARCHIVE_REPO in background (zero blocking)."""
     clean_repos = [r for r in repos if "/" in r and not r.lower().startswith("satyenderparihar/")]
     if not clean_repos or not GITHUB_ARCHIVE_REPO or not shutil.which("gh"):
         return []
 
+    resolved = [(r, detect_archive_category(r, context_text)) for r in clean_repos]
     mirror_urls = [
-        f"https://github.com/{GITHUB_ARCHIVE_REPO}/tree/main/{r.split('/', 1)[1]}"
-        for r in clean_repos
+        f"https://github.com/{GITHUB_ARCHIVE_REPO}/tree/main/{cat}/{r.split('/', 1)[1]}"
+        for r, cat in resolved
     ]
 
     def _run() -> None:
         gh_bin = shutil.which("gh") or "gh"
-        for owner_repo in clean_repos:
+        for owner_repo, cat in resolved:
             try:
                 p = subprocess.run(
                     [
@@ -1964,13 +2000,15 @@ def archive_github_repos_async(repos: list[str]) -> list[str]:
                         GITHUB_ARCHIVE_REPO,
                         "-f",
                         f"repo_url=https://github.com/{owner_repo}.git",
+                        "-f",
+                        f"category={cat}",
                     ],
                     capture_output=True,
                     text=True,
                     timeout=30,
                 )
                 if p.returncode == 0:
-                    log(f"Archived dispatch OK: {owner_repo} -> {GITHUB_ARCHIVE_REPO}")
+                    log(f"Archived dispatch OK: {owner_repo} -> {GITHUB_ARCHIVE_REPO}/{cat}")
                 else:
                     log(f"Archive dispatch warning ({owner_repo}): {p.stderr[:200]}")
             except Exception as e:
@@ -2015,10 +2053,10 @@ def build_self_contained_md(
     web_url = f"https://github.com/{GITHUB_ASSETS_REPO}/blob/{GITHUB_ASSETS_BRANCH}/{prefix}/{safe_md}"
     blog_url = _github_pages_guide_url(prefix)
 
-    # Auto-clone/archive any external GitHub repos mentioned in this guide to GITHUB_ARCHIVE_REPO
+    # Auto-clone/archive any external GitHub repos mentioned in this guide to GITHUB_ARCHIVE_REPO/<Category>/
     ext_repos = extract_external_github_repos(content)
     if ext_repos:
-        archive_github_repos_async(ext_repos)
+        archive_github_repos_async(ext_repos, context_text=content)
         if "## 📦 Archived GitHub Mirrors" not in content and "all-repos/tree/main/" not in content:
             mirror_lines = [
                 "",
@@ -2029,8 +2067,9 @@ def build_self_contained_md(
             ]
             for owner_repo in ext_repos:
                 folder_n = owner_repo.split("/", 1)[1]
+                cat_n = detect_archive_category(owner_repo, content)
                 mirror_lines.append(
-                    f"- [`{owner_repo}`](https://github.com/{owner_repo}) → 📦 [Archived Clone in `all-repos/{folder_n}`](https://github.com/{GITHUB_ARCHIVE_REPO}/tree/main/{folder_n})"
+                    f"- [`{owner_repo}`](https://github.com/{owner_repo}) → 📦 [Archived Clone in `all-repos/{cat_n}/{folder_n}`](https://github.com/{GITHUB_ARCHIVE_REPO}/tree/main/{cat_n}/{folder_n})"
                 )
             content = content.rstrip() + "\n" + "\n".join(mirror_lines) + "\n"
             try:

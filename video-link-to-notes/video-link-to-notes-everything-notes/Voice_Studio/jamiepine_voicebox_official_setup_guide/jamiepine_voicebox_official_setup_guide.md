@@ -10,7 +10,7 @@
 | ⭐ **GitHub Stars & License** | `63,892 ⭐` · Source License: **`MIT`** *(Bundled GPL binaries notice; model weights vary)* |
 | 📅 **Upload Date** | `2026-12-28` |
 | 🔗 **Source URL** | [https://github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox) |
-| 📦 **Pure Cloned Repo (`all-repos`)** | [Satyenderparihar/all-repos/voicebox](https://github.com/Satyenderparihar/all-repos/tree/main/voicebox) |
+| 📦 **Pure Cloned Repo (`all-repos`)** | [Satyenderparihar/all-repos/Voice_Studio/voicebox](https://github.com/Satyenderparihar/all-repos/tree/main/Voice_Studio/voicebox) |
 | 📝 **Full Repo Docs** | [full_repo_docs.txt](full_repo_docs.txt) |
 | ⚡ **Difficulty & Setup Time** | Beginner (Installer) → Developer (`just dev` / Docker / MCP) · ~10–15 minutes |
 | 🏷️ **Tags** | `#Voice_Studio` `#Voicebox` `#ElevenLabsAlternative` `#WisprFlowAlternative` `#VoiceCloning` `#Qwen3TTS` `#Chatterbox` `#Kokoro` `#MCP` `#Tauri` |
