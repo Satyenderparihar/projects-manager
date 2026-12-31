@@ -822,11 +822,12 @@ def render_prompts_library(src_root: pathlib.Path, site_root: pathlib.Path) -> s
 
 
 def render_dipeshkyd_resource_hub(src_root: pathlib.Path, site_root: pathlib.Path) -> str:
-    """Copy Dipeshkyd/dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools assets, build HTML pages for every .md doc, and return pinned top Blog HTML."""
-    kit_src = src_root / "Dipeshkyd" / "dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools"
+    """Copy Dipeshkyd/01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools assets, build HTML pages for every .md doc, and return pinned top Blog HTML."""
+    hub_dir = "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools"
+    kit_src = src_root / "Dipeshkyd" / hub_dir
     if not kit_src.exists():
         return ""
-    kit_dst = site_root / NOTES_SUBDIR / "Dipeshkyd" / "dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools"
+    kit_dst = site_root / NOTES_SUBDIR / "Dipeshkyd" / hub_dir
     if kit_dst.exists():
         shutil.rmtree(kit_dst)
     shutil.copytree(kit_src, kit_dst)
@@ -841,15 +842,15 @@ def render_dipeshkyd_resource_hub(src_root: pathlib.Path, site_root: pathlib.Pat
         title = extract_title(md_raw, md_p.stem)
         out_html_dir = kit_dst / rel_no_ext
         out_html_dir.mkdir(parents=True, exist_ok=True)
-        gh_url = f"https://github.com/{REPO_SLUG}/blob/main/{NOTES_SUBDIR}/Dipeshkyd/dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/{rel.as_posix()}"
-        parent_href = f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/"
+        gh_url = f"https://github.com/{REPO_SLUG}/blob/main/{NOTES_SUBDIR}/Dipeshkyd/{hub_dir}/{rel.as_posix()}"
+        parent_href = f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/{hub_dir}/"
         md_json = json.dumps(md_raw).replace("</", "<\\/")
         page_html = f"""<!doctype html>
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{html.escape(title)} — Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub</title>
+  <title>{html.escape(title)} — Dipeshkyd Hub</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/styles/github-dark.min.css" />
   <style>{COMMON_CSS}</style>
   {THEME_JS}
@@ -859,14 +860,14 @@ def render_dipeshkyd_resource_hub(src_root: pathlib.Path, site_root: pathlib.Pat
     <div class="topbar-inner">
       <a class="brand" href="{PAGES_BASE}/">🚀 Genius Trading Wallah</a>
       <div class="nav-actions">
-        <a class="btn" href="{parent_href}">⬅️ Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub</a>
+        <a class="btn" href="{parent_href}">⬅️ Dipeshkyd Resource Hub</a>
         <a class="btn" href="{html.escape(gh_url)}" target="_blank" rel="noopener">📄 GitHub MD</a>
         <button class="btn" type="button" onclick="toggleTheme()">🌓 Theme</button>
       </div>
     </div>
   </header>
   <main class="wrap">
-    <div class="crumb"><a href="{PAGES_BASE}/">Home</a> / <a href="{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/">Dipeshkyd</a> / <a href="{parent_href}">Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub</a> / <span>{html.escape(md_p.stem)}</span></div>
+    <div class="crumb"><a href="{PAGES_BASE}/">Home</a> / <a href="{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/">Dipeshkyd</a> / <a href="{parent_href}">01 Resource Hub</a> / <span>{html.escape(md_p.stem)}</span></div>
     <article class="article" id="content">Loading resource doc...</article>
   </main>
   <script id="md-source" type="application/json">{md_json}</script>
@@ -893,31 +894,31 @@ def render_dipeshkyd_resource_hub(src_root: pathlib.Path, site_root: pathlib.Pat
             "disp_dt": "t.me/dipeshkyd",
             "dur": "",
             "category": "Dipeshkyd",
-            "rel_subpath": f"Dipeshkyd/dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/{rel_no_ext}",
-            "href": f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/{rel_no_ext}/",
+            "rel_subpath": f"Dipeshkyd/{hub_dir}/{rel_no_ext}",
+            "href": f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/{hub_dir}/{rel_no_ext}/",
             "gh_url": gh_url,
             "thumb": "",
             "has_mp4": False,
             "has_yt": False,
         })
 
-    kit_home = f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/"
-    raw_json_url = f"https://github.com/{REPO_SLUG}/blob/main/{NOTES_SUBDIR}/Dipeshkyd/dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/raw_all_posts.json"
+    kit_home = f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/{hub_dir}/"
+    raw_json_url = f"https://github.com/{REPO_SLUG}/blob/main/{NOTES_SUBDIR}/Dipeshkyd/{hub_dir}/raw_all_posts.json"
     render_index_page(
         kit_dst / "index.html",
-        "⚡ Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub — Complete t.me/dipeshkyd Resource Hub",
+        "⚡ Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub",
         f"All 104 public posts & 78 links from @dipeshkyd ({len(kit_items)} categorized guides + raw JSON archive).",
         "",
         kit_items,
         back_href=f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/",
     )
     return f"""
-<h2 class="section-title">📌 Pinned Top Hub — ⚡ Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub (t.me/dipeshkyd · 104 Posts · 78 Links)</h2>
+<h2 class="section-title">📌 01 · Pinned Top Hub — ⚡ Dipeshkyd Editing, Audio, SFX, Courses &amp; AI Tools (`t.me/dipeshkyd`)</h2>
 <div class="grid">
   <div class="card">
     <div class="card-body">
       <div class="card-meta"><span class="pill live">⚡ {len(kit_items)} Docs</span><span>Zero Skipped</span></div>
-      <a class="card-title" href="{kit_home}">Browse Full Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub Hub</a>
+      <a class="card-title" href="{kit_home}">Browse Full Dipeshkyd Resource Hub</a>
       <p style="margin:0;font-size:13px;color:var(--muted)">Editing Packs, 16 Courses, Digital Books, Skill Dev Pack, Fonts, Music, AI Tools &amp; Telegram Media Links.</p>
       <div class="card-links"><a class="btn primary" href="{kit_home}">📂 Open Resource Hub</a></div>
     </div>
@@ -955,14 +956,18 @@ def main() -> None:
     folder_items: dict[str, list[dict]] = {k: [] for k in DEDICATED_META}
     other_items: list[dict] = []
 
+    notes_sub = {"Dipeshkyd": "02_dipeshkyd_video_notes"}
+    skip_dirs = {"Library", "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools"}
     for cdir in DEDICATED_META:
         cpath = src_root / cdir
+        if cdir in notes_sub:
+            cpath = cpath / notes_sub[cdir]
         if not cpath.exists():
             continue
         for gdir in sorted(cpath.iterdir()):
-            if not gdir.is_dir() or gdir.name in ("Library", "dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools") or not list(gdir.glob("*.md")):
+            if not gdir.is_dir() or gdir.name in skip_dirs or not list(gdir.glob("*.md")):
                 continue
-            rel = f"{cdir}/{gdir.name}"
+            rel = f"{cdir}/{notes_sub[cdir]}/{gdir.name}" if cdir in notes_sub else f"{cdir}/{gdir.name}"
             out_g = site_root / NOTES_SUBDIR / rel
             item = render_guide_page(gdir, out_g, rel, cdir, gdir.name in available_mp4s)
             folder_items[cdir].append(item)
@@ -1001,6 +1006,15 @@ def main() -> None:
             folder_items[cdir],
             back_href=f"{PAGES_BASE}/",
         )
+        if cdir in notes_sub:
+            render_index_page(
+                site_root / NOTES_SUBDIR / cdir / notes_sub[cdir] / "index.html",
+                f"{meta['title']} — Video Notes",
+                f"All video note guides inside {cdir}/{notes_sub[cdir]}/.",
+                "",
+                folder_items[cdir],
+                back_href=f"{PAGES_BASE}/{NOTES_SUBDIR}/{cdir}/",
+            )
         folder_cards.append(f"""
 <div class="card">
   <div class="card-body">

@@ -1237,9 +1237,18 @@ def _extract_upload_date(md_text: str) -> tuple[str, str]:
     return "9999-99-99", "—"
 
 
+CREATOR_NOTES_SUBDIR: dict[str, str] = {
+    "Dipeshkyd": "02_dipeshkyd_video_notes",
+}
+CREATOR_RESOURCE_HUB: dict[str, str] = {
+    "Dipeshkyd": "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools",
+}
+
+
 def _assets_repo_prefix(topic_slug: str, creator_dir: str = "") -> str:
     safe_slug = re.sub(r"[^A-Za-z0-9._-]", "_", topic_slug)
-    parts = [p for p in (GITHUB_ASSETS_SUBDIR, creator_dir, safe_slug) if p]
+    nsub = CREATOR_NOTES_SUBDIR.get(creator_dir, "") if creator_dir else ""
+    parts = [p for p in (GITHUB_ASSETS_SUBDIR, creator_dir, nsub, safe_slug) if p]
     return "/".join(parts)
 
 
@@ -1481,21 +1490,30 @@ def _build_creator_readme_text(
         f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)",
     ]
     if creator_dir == "Dipeshkyd":
-        kit_blog = _github_pages_guide_url(f"{GITHUB_ASSETS_SUBDIR}/Dipeshkyd/dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools" if GITHUB_ASSETS_SUBDIR else "Dipeshkyd/dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools")
+        hub = CREATOR_RESOURCE_HUB[creator_dir]
+        nsub = CREATOR_NOTES_SUBDIR[creator_dir]
+        kit_blog = _github_pages_guide_url(f"{GITHUB_ASSETS_SUBDIR}/Dipeshkyd/{hub}" if GITHUB_ASSETS_SUBDIR else f"Dipeshkyd/{hub}")
         lines.extend([
             "",
+            "## 📂 Clean Folder Layout",
+            "",
+            "| # | Folder | What's Inside |",
+            "| :-: | :--- | :--- |",
+            f"| 01 | [`{hub}/`]({hub}/) | ⚡ **Editing Assets, SFX, Music, 16 Courses, Books, Fonts, AI Tools & Raw Posts (`t.me/dipeshkyd`)** |",
+            f"| 02 | [`{nsub}/`]({nsub}/) | 🎬 **All `{len(parsed)}` Video Notes Guides (auto-saved here from Bot & Cloud)** |",
+            "",
             "> ## 📌 Pinned Top Hub — ⚡ Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub (`t.me/dipeshkyd` · 104 Posts · 78 Links)",
-            f"> [🌐 Browse Blog Hub]({kit_blog}) · [📂 Full Resource Index](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/README.md) · [📜 Raw Archive](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/raw_all_posts.md)",
+            f"> [🌐 Browse Blog Hub]({kit_blog}) · [📂 Full Resource Index]({hub}/README.md) · [📜 Raw Archive]({hub}/raw_all_posts.md)",
             ">",
             "> | # | Category | Direct Link |",
             "> | :-: | :--- | :--- |",
-            "> | 01 | 🎬 Video Editing Assets, Thumbnails & SFX (`Editing Pack`) | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/01_video-editing-assets-and-sfx.md) |",
-            "> | 02 | 🎓 16 Courses, Digital Books & Skill Development Pack | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/02_courses-and-skill-development.md) |",
-            "> | 03 | 🔤 Fonts & WordPress Themes (Envato Elements) | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/03_fonts-and-themes.md) |",
-            "> | 04 | 🎵 Background Music (YouTube Links) | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/04_background-music-youtube.md) |",
-            "> | 05 | 🤖 AI Tools, Pika Labs & Useful Websites | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/05_ai-tools-and-brand-stack.md) |",
-            "> | 06 | 📦 Apps, Invites & ProInviteLinks | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/06_apps-invites-and-misc.md) |",
-            "> | 07 | 📎 Direct Telegram Media Redirect Links (`.mov`/`.zip`/albums) | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/07_telegram-media-direct-links.md) |",
+            f"> | 01 | 🎬 Video Editing Assets, Thumbnails & SFX (`Editing Pack`) | [Open]({hub}/01_video-editing-assets-and-sfx.md) |",
+            f"> | 02 | 🎓 16 Courses, Digital Books & Skill Development Pack | [Open]({hub}/02_courses-and-skill-development.md) |",
+            f"> | 03 | 🔤 Fonts & WordPress Themes (Envato Elements) | [Open]({hub}/03_fonts-and-themes.md) |",
+            f"> | 04 | 🎵 Background Music (YouTube Links) | [Open]({hub}/04_background-music-youtube.md) |",
+            f"> | 05 | 🤖 AI Tools, Pika Labs & Useful Websites | [Open]({hub}/05_ai-tools-and-brand-stack.md) |",
+            f"> | 06 | 📦 Apps, Invites & ProInviteLinks | [Open]({hub}/06_apps-invites-and-misc.md) |",
+            f"> | 07 | 📎 Direct Telegram Media Redirect Links (`.mov`/`.zip`/albums) | [Open]({hub}/07_telegram-media-direct-links.md) |",
         ])
     if creator_dir == "Prompts":
         lib_blog = _github_pages_guide_url(f"{GITHUB_ASSETS_SUBDIR}/Prompts/Library" if GITHUB_ASSETS_SUBDIR else "Prompts/Library")
@@ -1510,13 +1528,15 @@ def _build_creator_readme_text(
         "| :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |",
     ])
     if parsed:
+        nsub_link = CREATOR_NOTES_SUBDIR.get(creator_dir, "")
         for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed):
             num = len(parsed) - idx
             blog_u = _github_pages_guide_url(_assets_repo_prefix(fslug, creator_dir))
+            md_rel = f"{nsub_link}/{fslug}/{md_name}" if nsub_link else f"{fslug}/{md_name}"
             guide_cell = (
-                f"[🌐 Blog]({blog_u}) · [📄 MD]({fslug}/{md_name})"
+                f"[🌐 Blog]({blog_u}) · [📄 MD]({md_rel})"
                 if blog_u
-                else f"[{md_name}]({fslug}/{md_name})"
+                else f"[{md_name}]({md_rel})"
             )
             lines.append(
                 f"| {num} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | {guide_cell} |"
@@ -1687,13 +1707,16 @@ def fast_publish_bundle_to_github(
                 creator_counts: dict[str, int] = {}
                 for cdir in DEDICATED_CREATORS:
                     c_sub = f"{base_sub}/{cdir}" if base_sub else cdir
+                    nsub = CREATOR_NOTES_SUBDIR.get(cdir, "")
+                    scan_sub = f"{c_sub}/{nsub}" if nsub else c_sub
+                    skip_names = {"Library", "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools", "02_dipeshkyd_video_notes"}
                     c_folders = {
-                        d for d in _list_dirs(c_sub)
-                        if d not in ("Library", "dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools") and not d.startswith(".")
+                        d for d in _list_dirs(scan_sub)
+                        if d not in skip_names and not d.startswith(".")
                     }
                     if creator_dir == cdir:
                         c_folders.add(safe_slug)
-                    c_entries = [(s, f"{s}.md", _fetch_md_text(c_sub, s, cdir)) for s in sorted(c_folders)]
+                    c_entries = [(s, f"{s}.md", _fetch_md_text(scan_sub, s, cdir)) for s in sorted(c_folders)]
                     creator_counts[cdir] = len(c_entries)
                     if c_entries or creator_dir == cdir:
                         c_text = _build_creator_readme_text(cdir, c_entries)

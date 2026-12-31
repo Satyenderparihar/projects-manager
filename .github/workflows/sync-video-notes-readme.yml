@@ -287,7 +287,25 @@ jobs:
           for cdir in DEDICATED_CREATORS:
               (root / cdir).mkdir(parents=True, exist_ok=True)
 
-          # Auto-move any stray top-level dedicated creator folder into its Creator folder
+          # Subfolder layout for Dipeshkyd so resource hub stays #1 at top & all video notes live together
+          CREATOR_NOTES_SUBDIR = {
+              "Dipeshkyd": "02_dipeshkyd_video_notes",
+          }
+          CREATOR_RESOURCE_HUB = {
+              "Dipeshkyd": "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools",
+          }
+
+          def _rewrite_guide_urls(folder_path: pathlib.Path, old_rel: str, new_rel: str) -> None:
+              for m in folder_path.glob("*.md"):
+                  mt = m.read_text(encoding="utf-8", errors="ignore")
+                  updated = mt.replace(
+                      f"/video-link-to-notes/video-link-to-notes-everything-notes/{old_rel}/",
+                      f"/video-link-to-notes/video-link-to-notes-everything-notes/{new_rel}/",
+                  )
+                  if updated != mt:
+                      m.write_text(updated, encoding="utf-8")
+
+          # Auto-move any stray top-level dedicated creator folder into its Creator folder (or notes subdir)
           reserved = set(DEDICATED_CREATORS.keys())
           for p in sorted(list(root.iterdir())):
               if not p.is_dir() or p.name in reserved or p.name.startswith("."):
@@ -298,24 +316,45 @@ jobs:
               txt = mds[0].read_text(encoding="utf-8", errors="ignore")
               cdir = detect_creator_dir(p.name, txt)
               if cdir:
-                  dest = root / cdir / p.name
+                  nsub = CREATOR_NOTES_SUBDIR.get(cdir, "")
+                  dest_parent = (root / cdir / nsub) if nsub else (root / cdir)
+                  dest_parent.mkdir(parents=True, exist_ok=True)
+                  dest = dest_parent / p.name
                   if dest.exists():
                       shutil.rmtree(dest)
                   shutil.move(str(p), str(dest))
-                  for m in dest.glob("*.md"):
-                      mt = m.read_text(encoding="utf-8", errors="ignore")
-                      mt = mt.replace(
-                          f"/video-link-to-notes/video-link-to-notes-everything-notes/{p.name}/",
-                          f"/video-link-to-notes/video-link-to-notes-everything-notes/{cdir}/{p.name}/",
-                      )
-                      m.write_text(mt, encoding="utf-8")
+                  new_rel = f"{cdir}/{nsub}/{p.name}" if nsub else f"{cdir}/{p.name}"
+                  _rewrite_guide_urls(dest, p.name, new_rel)
+
+          # Auto-move any stray video folder placed directly inside Dipeshkyd/ into 02_dipeshkyd_video_notes/
+          for cdir, nsub in CREATOR_NOTES_SUBDIR.items():
+              croot = root / cdir
+              dest_parent = croot / nsub
+              dest_parent.mkdir(parents=True, exist_ok=True)
+              keep = {nsub, "Library"}
+              if cdir in CREATOR_RESOURCE_HUB:
+                  keep.add(CREATOR_RESOURCE_HUB[cdir])
+              for p in sorted(list(croot.iterdir())):
+                  if not p.is_dir() or p.name in keep or p.name.startswith("."):
+                      continue
+                  if not list(p.glob("*.md")):
+                      continue
+                  dest = dest_parent / p.name
+                  if dest.exists():
+                      shutil.rmtree(dest)
+                  shutil.move(str(p), str(dest))
+                  _rewrite_guide_urls(dest, f"{cdir}/{p.name}", f"{cdir}/{nsub}/{p.name}")
 
           creator_counts = {}
           for cdir, cfg in DEDICATED_CREATORS.items():
               croot = root / cdir
+              nsub = CREATOR_NOTES_SUBDIR.get(cdir, "")
+              scan_root = (croot / nsub) if nsub else croot
+              scan_root.mkdir(parents=True, exist_ok=True)
+              skip_names = {"Library", "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools", "02_dipeshkyd_video_notes"}
               parsed = []
-              for p in sorted(croot.iterdir()):
-                  if not p.is_dir() or p.name in ("Library", "dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools") or p.name.startswith("."):
+              for p in sorted(scan_root.iterdir()):
+                  if not p.is_dir() or p.name in skip_names or p.name.startswith("."):
                       continue
                   mds = sorted(p.glob("*.md"))
                   if not mds:
@@ -339,45 +378,81 @@ jobs:
                   f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)",
               ]
               if cdir == "Dipeshkyd":
-                  kit_blog = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/"
+                  hub = CREATOR_RESOURCE_HUB[cdir]
+                  kit_blog = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/{hub}/"
                   clines.extend([
                       "",
+                      "## 📂 Clean Folder Layout",
+                      "",
+                      "| # | Folder | What's Inside |",
+                      "| :-: | :--- | :--- |",
+                      f"| 01 | [`{hub}/`]({hub}/) | ⚡ **Editing Assets, SFX, Music, 16 Courses, Books, Fonts, AI Tools & Raw Posts (`t.me/dipeshkyd`)** |",
+                      f"| 02 | [`{nsub}/`]({nsub}/) | 🎬 **All `{len(parsed)}` Video Notes Guides (auto-saved here from Bot & Cloud)** |",
+                      "",
                       "> ## 📌 Pinned Top Hub — ⚡ Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub (`t.me/dipeshkyd` · 104 Posts · 78 Links)",
-                      f"> [🌐 Browse Blog Hub]({kit_blog}) · [📂 Full Resource Index](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/README.md) · [📜 Raw Archive](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/raw_all_posts.md)",
+                      f"> [🌐 Browse Blog Hub]({kit_blog}) · [📂 Full Resource Index]({hub}/README.md) · [📜 Raw Archive]({hub}/raw_all_posts.md)",
                       ">",
                       "> | # | Category | Direct Link |",
                       "> | :-: | :--- | :--- |",
-                      "> | 01 | 🎬 Video Editing Assets, Thumbnails & SFX (`Editing Pack`) | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/01_video-editing-assets-and-sfx.md) |",
-                      "> | 02 | 🎓 16 Courses, Digital Books & Skill Development Pack | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/02_courses-and-skill-development.md) |",
-                      "> | 03 | 🔤 Fonts & WordPress Themes (Envato Elements) | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/03_fonts-and-themes.md) |",
-                      "> | 04 | 🎵 Background Music (YouTube Links) | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/04_background-music-youtube.md) |",
-                      "> | 05 | 🤖 AI Tools, Pika Labs & Useful Websites | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/05_ai-tools-and-brand-stack.md) |",
-                      "> | 06 | 📦 Apps, Invites & ProInviteLinks | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/06_apps-invites-and-misc.md) |",
-                      "> | 07 | 📎 Direct Telegram Media Redirect Links (`.mov`/`.zip`/albums) | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/07_telegram-media-direct-links.md) |",
+                      f"> | 01 | 🎬 Video Editing Assets, Thumbnails & SFX (`Editing Pack`) | [Open]({hub}/01_video-editing-assets-and-sfx.md) |",
+                      f"> | 02 | 🎓 16 Courses, Digital Books & Skill Development Pack | [Open]({hub}/02_courses-and-skill-development.md) |",
+                      f"> | 03 | 🔤 Fonts & WordPress Themes (Envato Elements) | [Open]({hub}/03_fonts-and-themes.md) |",
+                      f"> | 04 | 🎵 Background Music (YouTube Links) | [Open]({hub}/04_background-music-youtube.md) |",
+                      f"> | 05 | 🤖 AI Tools, Pika Labs & Useful Websites | [Open]({hub}/05_ai-tools-and-brand-stack.md) |",
+                      f"> | 06 | 📦 Apps, Invites & ProInviteLinks | [Open]({hub}/06_apps-invites-and-misc.md) |",
+                      f"> | 07 | 📎 Direct Telegram Media Redirect Links (`.mov`/`.zip`/albums) | [Open]({hub}/07_telegram-media-direct-links.md) |",
                   ])
               if cdir == "Prompts":
                   clines.extend([
                       "",
                       "> 📚 **Curated Prompt Library (`57 MD` · `Interactive HTML` · `3 DOCX` · `12 PDF Books`):** [🌐 Browse Blog Library](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Prompts/Library/) · [🌊 Live Interactive Prompts Viewer](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Prompts/Library/Google_Flow/Interactive_Prompts_Viewer.html) · [📂 GitHub Library Index](Library/README.md) · [📕 12 PDF Prompt Books](https://github.com/Satyenderparihar/projects-manager/releases/tag/prompts-pdfs)",
                   ])
-              clines.extend([
+              table_lines = [
                   "",
                   "| # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |",
                   "| :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |",
-              ])
+              ]
               if parsed:
                   for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed):
                       num = len(parsed) - idx
-                      blog_u = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/{cdir}/{fslug}/"
-                      clines.append(
-                          f"| {num} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [🌐 Blog]({blog_u}) · [📄 MD]({fslug}/{md_name}) |"
+                      rel_prefix = f"{cdir}/{nsub}/{fslug}" if nsub else f"{cdir}/{fslug}"
+                      md_rel = f"{nsub}/{fslug}/{md_name}" if nsub else f"{fslug}/{md_name}"
+                      blog_u = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/{rel_prefix}/"
+                      table_lines.append(
+                          f"| {num} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [🌐 Blog]({blog_u}) · [📄 MD]({md_rel}) |"
                       )
               else:
-                  clines.append(
+                  table_lines.append(
                       f"| — | — | — | — | — | {cfg['channel_link']} | {cfg['handle']} | *No guides yet* |"
                   )
-              clines.append("")
+              table_lines.append("")
+              clines.extend(table_lines)
               (croot / "README.md").write_text("\n".join(clines), encoding="utf-8")
+
+              if nsub:
+                  nlines = [
+                      "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
+                      "",
+                      f"# 🎬 {cfg['channel_link']} — All Video Notes",
+                      "",
+                      f"**Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest · [⬅️ Back to {cdir} Hub](../README.md) · [⚡ Open Resource Hub](../{CREATOR_RESOURCE_HUB[cdir]}/README.md)",
+                      "",
+                      "| # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |",
+                      "| :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |",
+                  ]
+                  if parsed:
+                      for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed):
+                          num = len(parsed) - idx
+                          blog_u = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/{cdir}/{nsub}/{fslug}/"
+                          nlines.append(
+                              f"| {num} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [🌐 Blog]({blog_u}) · [📄 MD]({fslug}/{md_name}) |"
+                          )
+                  else:
+                      nlines.append(
+                          f"| — | — | — | — | — | {cfg['channel_link']} | {cfg['handle']} | *No guides yet* |"
+                      )
+                  nlines.append("")
+                  (scan_root / "README.md").write_text("\n".join(nlines), encoding="utf-8")
 
           parsed_other = []
           for p in sorted(root.iterdir()):
