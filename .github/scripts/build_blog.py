@@ -821,6 +821,130 @@ def render_prompts_library(src_root: pathlib.Path, site_root: pathlib.Path) -> s
 </div>"""
 
 
+def render_dipeshkyd_resource_hub(src_root: pathlib.Path, site_root: pathlib.Path) -> str:
+    """Copy Dipeshkyd/deep-x-kit assets, build HTML pages for every .md doc, and return pinned top Blog HTML."""
+    kit_src = src_root / "Dipeshkyd" / "deep-x-kit"
+    if not kit_src.exists():
+        return ""
+    kit_dst = site_root / NOTES_SUBDIR / "Dipeshkyd" / "deep-x-kit"
+    if kit_dst.exists():
+        shutil.rmtree(kit_dst)
+    shutil.copytree(kit_src, kit_dst)
+
+    kit_items: list[dict] = []
+    for md_p in sorted(kit_src.glob("*.md")):
+        if md_p.name == "README.md":
+            continue
+        rel = md_p.relative_to(kit_src)
+        rel_no_ext = md_p.stem
+        md_raw = md_p.read_text(encoding="utf-8", errors="ignore")
+        title = extract_title(md_raw, md_p.stem)
+        out_html_dir = kit_dst / rel_no_ext
+        out_html_dir.mkdir(parents=True, exist_ok=True)
+        gh_url = f"https://github.com/{REPO_SLUG}/blob/main/{NOTES_SUBDIR}/Dipeshkyd/deep-x-kit/{rel.as_posix()}"
+        parent_href = f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/deep-x-kit/"
+        md_json = json.dumps(md_raw).replace("</", "<\\/")
+        page_html = f"""<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{html.escape(title)} — Deep X Kit</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/styles/github-dark.min.css" />
+  <style>{COMMON_CSS}</style>
+  {THEME_JS}
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="{PAGES_BASE}/">🚀 Genius Trading Wallah</a>
+      <div class="nav-actions">
+        <a class="btn" href="{parent_href}">⬅️ Deep X Kit</a>
+        <a class="btn" href="{html.escape(gh_url)}" target="_blank" rel="noopener">📄 GitHub MD</a>
+        <button class="btn" type="button" onclick="toggleTheme()">🌓 Theme</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="crumb"><a href="{PAGES_BASE}/">Home</a> / <a href="{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/">Dipeshkyd</a> / <a href="{parent_href}">Deep X Kit</a> / <span>{html.escape(md_p.stem)}</span></div>
+    <article class="article" id="content">Loading resource doc...</article>
+  </main>
+  <script id="md-source" type="application/json">{md_json}</script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/lib/highlight.min.js"></script>
+  <script>
+    (function() {{
+      const mdText = JSON.parse(document.getElementById('md-source').textContent);
+      marked.setOptions({{ breaks: false, gfm: true }});
+      const container = document.getElementById('content');
+      container.innerHTML = marked.parse(mdText);
+      container.querySelectorAll('pre code').forEach(block => {{
+        if (window.hljs) hljs.highlightElement(block);
+      }});
+    }})();
+  </script>
+</body>
+</html>"""
+        (out_html_dir / "index.html").write_text(page_html, encoding="utf-8")
+        kit_items.append({
+            "slug": md_p.stem,
+            "title": title,
+            "iso_dt": "2025-12-01",
+            "disp_dt": "t.me/dipeshkyd",
+            "dur": "",
+            "category": "Dipeshkyd",
+            "rel_subpath": f"Dipeshkyd/deep-x-kit/{rel_no_ext}",
+            "href": f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/deep-x-kit/{rel_no_ext}/",
+            "gh_url": gh_url,
+            "thumb": "",
+            "has_mp4": False,
+            "has_yt": False,
+        })
+
+    kit_home = f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/deep-x-kit/"
+    raw_json_url = f"https://github.com/{REPO_SLUG}/blob/main/{NOTES_SUBDIR}/Dipeshkyd/deep-x-kit/raw_all_posts.json"
+    render_index_page(
+        kit_dst / "index.html",
+        "⚡ Deep X Kit — Complete t.me/dipeshkyd Resource Hub",
+        f"All 104 public posts & 78 links from @dipeshkyd ({len(kit_items)} categorized guides + raw JSON archive).",
+        "",
+        kit_items,
+        back_href=f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/",
+    )
+    return f"""
+<h2 class="section-title">📌 Pinned Top Hub — ⚡ Deep X Kit (t.me/dipeshkyd · 104 Posts · 78 Links)</h2>
+<div class="grid">
+  <div class="card">
+    <div class="card-body">
+      <div class="card-meta"><span class="pill live">⚡ {len(kit_items)} Docs</span><span>Zero Skipped</span></div>
+      <a class="card-title" href="{kit_home}">Browse Full Deep X Kit Hub</a>
+      <p style="margin:0;font-size:13px;color:var(--muted)">Editing Packs, 16 Courses, Digital Books, Skill Dev Pack, Fonts, Music, AI Tools &amp; Telegram Media Links.</p>
+      <div class="card-links"><a class="btn primary" href="{kit_home}">📂 Open Resource Hub</a></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <div class="card-meta"><span class="pill live">🎬 Assets &amp; 🎓 Courses</span><span>Quick Jump</span></div>
+      <a class="card-title" href="{kit_home}01_video-editing-assets-and-sfx/">Editing Pack, Thumbnails &amp; SFX</a>
+      <div class="card-links">
+        <a class="btn" href="{kit_home}02_courses-and-skill-development/">🎓 Courses &amp; Books</a>
+        <a class="btn" href="{kit_home}05_ai-tools-and-brand-stack/">🤖 AI Tools</a>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <div class="card-meta"><span class="pill live">📜 Raw Archive</span><span>#1 → #371</span></div>
+      <a class="card-title" href="{kit_home}raw_all_posts/">All 104 Public Posts + JSON</a>
+      <div class="card-links">
+        <a class="btn" href="{kit_home}07_telegram-media-direct-links/">📎 Media Links</a>
+        <a class="btn" href="{raw_json_url}" target="_blank" rel="noopener">💾 JSON</a>
+      </div>
+    </div>
+  </div>
+</div>"""
+
+
 def main() -> None:
     src_root = pathlib.Path(NOTES_SUBDIR)
     site_root = pathlib.Path("_site")
@@ -836,7 +960,7 @@ def main() -> None:
         if not cpath.exists():
             continue
         for gdir in sorted(cpath.iterdir()):
-            if not gdir.is_dir() or gdir.name == "Library" or not list(gdir.glob("*.md")):
+            if not gdir.is_dir() or gdir.name in ("Library", "deep-x-kit") or not list(gdir.glob("*.md")):
                 continue
             rel = f"{cdir}/{gdir.name}"
             out_g = site_root / NOTES_SUBDIR / rel
@@ -858,16 +982,22 @@ def main() -> None:
         lst.sort(key=lambda x: (x["iso_dt"], x["slug"]), reverse=True)
 
     prompts_extra_html = render_prompts_library(src_root, site_root)
+    dipeshkyd_extra_html = render_dipeshkyd_resource_hub(src_root, site_root)
 
     # Dedicated folder pages
     folder_cards = []
     for cdir, meta in DEDICATED_META.items():
         cnt = len(folder_items[cdir])
+        extra_html = (
+            prompts_extra_html
+            if cdir == "Prompts"
+            else (dipeshkyd_extra_html if cdir == "Dipeshkyd" else "")
+        )
         render_index_page(
             site_root / NOTES_SUBDIR / cdir / "index.html",
             meta["title"],
             meta["desc"],
-            prompts_extra_html if cdir == "Prompts" else "",
+            extra_html,
             folder_items[cdir],
             back_href=f"{PAGES_BASE}/",
         )

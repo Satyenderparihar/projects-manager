@@ -1480,6 +1480,23 @@ def _build_creator_readme_text(
         "",
         f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)",
     ]
+    if creator_dir == "Dipeshkyd":
+        kit_blog = _github_pages_guide_url(f"{GITHUB_ASSETS_SUBDIR}/Dipeshkyd/deep-x-kit" if GITHUB_ASSETS_SUBDIR else "Dipeshkyd/deep-x-kit")
+        lines.extend([
+            "",
+            "> ## 📌 Pinned Top Hub — ⚡ Deep X Kit (`t.me/dipeshkyd` · 104 Posts · 78 Links)",
+            f"> [🌐 Browse Blog Hub]({kit_blog}) · [📂 Full Kit Index](deep-x-kit/README.md) · [📜 Raw Archive](deep-x-kit/raw_all_posts.md)",
+            ">",
+            "> | # | Category | Direct Link |",
+            "> | :-: | :--- | :--- |",
+            "> | 01 | 🎬 Video Editing Assets, Thumbnails & SFX (`Editing Pack`) | [Open](deep-x-kit/01_video-editing-assets-and-sfx.md) |",
+            "> | 02 | 🎓 16 Courses, Digital Books & Skill Development Pack | [Open](deep-x-kit/02_courses-and-skill-development.md) |",
+            "> | 03 | 🔤 Fonts & WordPress Themes (Envato Elements) | [Open](deep-x-kit/03_fonts-and-themes.md) |",
+            "> | 04 | 🎵 Background Music (YouTube Links) | [Open](deep-x-kit/04_background-music-youtube.md) |",
+            "> | 05 | 🤖 AI Tools, Pika Labs & Useful Websites | [Open](deep-x-kit/05_ai-tools-and-brand-stack.md) |",
+            "> | 06 | 📦 Apps, Invites & ProInviteLinks | [Open](deep-x-kit/06_apps-invites-and-misc.md) |",
+            "> | 07 | 📎 Direct Telegram Media Redirect Links (`.mov`/`.zip`/albums) | [Open](deep-x-kit/07_telegram-media-direct-links.md) |",
+        ])
     if creator_dir == "Prompts":
         lib_blog = _github_pages_guide_url(f"{GITHUB_ASSETS_SUBDIR}/Prompts/Library" if GITHUB_ASSETS_SUBDIR else "Prompts/Library")
         viewer_url = f"{lib_blog}Google_Flow/Interactive_Prompts_Viewer.html" if lib_blog else "Library/Google_Flow/Interactive_Prompts_Viewer.html"
@@ -1672,7 +1689,7 @@ def fast_publish_bundle_to_github(
                     c_sub = f"{base_sub}/{cdir}" if base_sub else cdir
                     c_folders = {
                         d for d in _list_dirs(c_sub)
-                        if d != "Library" and not d.startswith(".")
+                        if d not in ("Library", "deep-x-kit") and not d.startswith(".")
                     }
                     if creator_dir == cdir:
                         c_folders.add(safe_slug)

@@ -4,6 +4,19 @@
 
 Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `15` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)
 
+> ## 📌 Pinned Top Hub — ⚡ Deep X Kit (`t.me/dipeshkyd` · 104 Posts · 78 Links)
+> [🌐 Browse Blog Hub](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/deep-x-kit/) · [📂 Full Kit Index](deep-x-kit/README.md) · [📜 Raw Archive](deep-x-kit/raw_all_posts.md)
+>
+> | # | Category | Direct Link |
+> | :-: | :--- | :--- |
+> | 01 | 🎬 Video Editing Assets, Thumbnails & SFX (`Editing Pack`) | [Open](deep-x-kit/01_video-editing-assets-and-sfx.md) |
+> | 02 | 🎓 16 Courses, Digital Books & Skill Development Pack | [Open](deep-x-kit/02_courses-and-skill-development.md) |
+> | 03 | 🔤 Fonts & WordPress Themes (Envato Elements) | [Open](deep-x-kit/03_fonts-and-themes.md) |
+> | 04 | 🎵 Background Music (YouTube Links) | [Open](deep-x-kit/04_background-music-youtube.md) |
+> | 05 | 🤖 AI Tools, Pika Labs & Useful Websites | [Open](deep-x-kit/05_ai-tools-and-brand-stack.md) |
+> | 06 | 📦 Apps, Invites & ProInviteLinks | [Open](deep-x-kit/06_apps-invites-and-misc.md) |
+> | 07 | 📎 Direct Telegram Media Redirect Links (`.mov`/`.zip`/albums) | [Open](deep-x-kit/07_telegram-media-direct-links.md) |
+
 | # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |
 | :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |
 | 15 | `cloud_gpu_colab_mcp_antigravity_guide` | `22 Dec 2026` | 📺 YouTube · `7:48` | [▶️ Watch](https://youtu.be/PG7EgRX1B-M) | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/cloud_gpu_colab_mcp_antigravity_guide/) · [📄 MD](cloud_gpu_colab_mcp_antigravity_guide/cloud_gpu_colab_mcp_antigravity_guide.md) |
