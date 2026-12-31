@@ -1,6 +1,6 @@
 # 🎬 Video Editing Assets, Thumbnails & SFX Packs
 
-[⬅️ Back to Deep X Kit Index](README.md)
+[⬅️ Back to YouTube Editing, Audio, SFX, Courses & AI Tools Hub Index](README.md)
 
 ## 🧰 Editing Packs & Asset Bundles
 

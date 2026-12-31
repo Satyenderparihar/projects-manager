@@ -153,7 +153,7 @@ def existing_dipeshkyd_video_ids() -> set[str]:
         txt = readme.read_text(encoding="utf-8", errors="ignore")
         ids.update(re.findall(r"(?:youtu\.be/|youtube\.com/(?:watch\?v=|shorts/))([A-Za-z0-9_-]{11})", txt))
     for md in DIPESH_DIR.rglob("*.md"):
-        if md.name == "README.md" or "deep-x-kit" in md.parts:
+        if md.name == "README.md" or "youtube_editing_audio_sfx_courses_ai_tools" in md.parts:
             continue
         txt = md.read_text(encoding="utf-8", errors="ignore")[:4000]
         ids.update(re.findall(r"(?:youtu\.be/|youtube\.com/(?:watch\?v=|shorts/))([A-Za-z0-9_-]{11})", txt))

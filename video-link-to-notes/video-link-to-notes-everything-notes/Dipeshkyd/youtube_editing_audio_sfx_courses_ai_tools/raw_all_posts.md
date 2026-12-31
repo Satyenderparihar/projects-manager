@@ -3,7 +3,7 @@
 - **Total public posts:** `104` (Post IDs `#1` → `#371`)
 - **Posts with links:** `37`
 - **Total links:** `78` (`76` unique)
-- **Source:** https://t.me/dipeshkyd · **Back:** [⬅️ Deep X Kit Index](README.md)
+- **Source:** https://t.me/dipeshkyd · **Back:** [⬅️ YouTube Editing, Audio, SFX, Courses & AI Tools Hub Index](README.md)
 
 | Post | Date | Attachment / File | Links Count | Text / Summary |
 | :-: | :---: | :--- | :-: | :--- |

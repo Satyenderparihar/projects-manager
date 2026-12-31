@@ -1,6 +1,6 @@
-# ⚡ Deep X Kit — Complete `t.me/dipeshkyd` Resource Hub
+# ⚡ YouTube Editing, Audio, SFX, Courses & AI Tools Hub — `t.me/dipeshkyd` · Video Editing, Audio, SFX, Music, Courses & AI Tools
 
-[⬅️ Back to Dipeshkyd Video Notes](../README.md) · [🌐 Browse on Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/deep-x-kit/)
+[⬅️ Back to Dipeshkyd Video Notes](../README.md) · [🌐 Browse on Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/youtube_editing_audio_sfx_courses_ai_tools/)
 
 Every single public post and link from **[@dipeshkyd](https://t.me/dipeshkyd)** organized for 1-click access (**zero skipped**).
 

@@ -1,6 +1,6 @@
 # 🤖 AI Tools, 3-Minute Brand Stack & Useful Websites
 
-[⬅️ Back to Deep X Kit Index](README.md)
+[⬅️ Back to YouTube Editing, Audio, SFX, Courses & AI Tools Hub Index](README.md)
 
 ## ⚡ Free AI Alternatives (Post [#189](https://t.me/dipeshkyd/189))
 
