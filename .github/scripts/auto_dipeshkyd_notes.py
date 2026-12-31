@@ -170,25 +170,66 @@ def slugify_title(title: str, video_id: str) -> str:
 
 
 def fetch_transcript_lines(video_id: str) -> list[str]:
-    from youtube_transcript_api import YouTubeTranscriptApi
-    api = YouTubeTranscriptApi()
-    fetched = None
-    for langs in (["hi", "en"], ["en"], ["hi"]):
-        try:
-            fetched = api.fetch(video_id, languages=langs)
-            break
-        except Exception:
-            pass
-    if fetched is None:
-        tlist = api.list(video_id)
-        fetched = next(iter(tlist)).fetch()
-    lines: list[str] = []
-    for item in fetched:
-        st = getattr(item, "start", None) if not isinstance(item, dict) else item.get("start", 0)
-        txt = getattr(item, "text", None) if not isinstance(item, dict) else item.get("text", "")
-        mm, ss = divmod(int(float(st or 0)), 60)
-        lines.append(f"[{mm:02d}:{ss:02d}] {str(txt).strip()}")
-    return lines
+    try:
+        from youtube_transcript_api import YouTubeTranscriptApi
+        api = YouTubeTranscriptApi()
+        fetched = None
+        for langs in (["hi", "en"], ["en"], ["hi"]):
+            try:
+                fetched = api.fetch(video_id, languages=langs)
+                break
+            except Exception:
+                pass
+        if fetched is None:
+            tlist = api.list(video_id)
+            fetched = next(iter(tlist)).fetch()
+        lines: list[str] = []
+        for item in fetched:
+            st = getattr(item, "start", None) if not isinstance(item, dict) else item.get("start", 0)
+            txt = getattr(item, "text", None) if not isinstance(item, dict) else item.get("text", "")
+            mm, ss = divmod(int(float(st or 0)), 60)
+            lines.append(f"[{mm:02d}:{ss:02d}] {str(txt).strip()}")
+        if lines:
+            return lines
+    except Exception as e:
+        log(f"youtube_transcript_api fallback for {video_id}: {e}")
+
+    # Fallback: yt-dlp auto-subtitles (.vtt)
+    with tempfile.TemporaryDirectory() as tmpd:
+        sub_tmpl = str(Path(tmpd) / "sub")
+        subprocess.run(
+            [
+                "yt-dlp",
+                "--write-auto-sub",
+                "--write-sub",
+                "--sub-lang", "hi,en",
+                "--skip-download",
+                "--sleep-requests", "2",
+                "-o", sub_tmpl,
+                f"https://youtu.be/{video_id}",
+            ],
+            capture_output=True, text=True, timeout=60,
+        )
+        vtts = sorted(Path(tmpd).glob("*.vtt"))
+        if vtts:
+            raw_vtt = vtts[0].read_text(encoding="utf-8", errors="ignore")
+            out: list[str] = []
+            cur_ts = "00:00"
+            seen_txt: set[str] = set()
+            for ln in raw_vtt.splitlines():
+                m_ts = re.match(r"^(?:\d{2}:)?(\d{2}:\d{2})\.\d{3}\s*-->", ln.strip())
+                if m_ts:
+                    cur_ts = m_ts.group(1)
+                    continue
+                if not ln.strip() or ln.startswith(("WEBVTT", "Kind:", "Language:")):
+                    continue
+                clean = re.sub(r"<[^>]+>", "", ln).strip()
+                if clean and clean not in seen_txt:
+                    seen_txt.add(clean)
+                    out.append(f"[{cur_ts}] {clean}")
+            if out:
+                return out
+    return ["[00:00] Transcript unavailable via API/VTT — refer to screenshots & description."]
 
 
 def extract_screenshots(video_url: str, duration: int, chapters: list[dict[str, Any]], shot_dir: Path) -> list[Path]:
@@ -343,7 +384,7 @@ IMPORTANT OUTPUT RULES:
     }).encode("utf-8")
 
     last_err = ""
-    for model in ("gemini-2.5-flash", "gemini-2.0-flash"):
+    for model in ("gemini-3.8-flash", "gemini-flash-latest", "gemini-3.5-flash-lite", "gemini-3-flash-preview"):
         api_url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={urllib.parse.quote(GEMINI_API_KEY)}"
         req = urllib.request.Request(api_url, data=body, headers={"Content-Type": "application/json"}, method="POST")
         try:
@@ -352,6 +393,8 @@ IMPORTANT OUTPUT RULES:
             cands = data.get("candidates") or []
             if cands:
                 txt = "".join(pt.get("text", "") for pt in (cands[0].get("content") or {}).get("parts") or []).strip()
+                txt = re.sub(r"^```(?:markdown|md)?\s*\n", "", txt)
+                txt = re.sub(r"\n```\s*$", "", txt).strip()
                 if txt:
                     log(f"Generated guide via {model} ({len(txt)} chars).")
                     return txt + "\n"

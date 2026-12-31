@@ -2,8 +2,9 @@ name: Auto Dipeshkyd YouTube Notes (Cloud 9 PM IST)
 
 on:
   schedule:
-    # 15:30 UTC = 9:00 PM IST every day (runs cleanly even when PC & phone are off)
+    # 15:30 UTC = 9:00 PM IST, plus 18:30 UTC = 12:00 AM IST backup check
     - cron: '30 15 * * *'
+    - cron: '30 18 * * *'
   workflow_dispatch:
 
 permissions:
