@@ -1,6 +1,6 @@
 # 📎 Direct Telegram Media Redirect Hub (1-Click Open)
 
-[⬅️ Back to YouTube Editing, Audio, SFX, Courses & AI Tools Hub Index](README.md)
+[⬅️ Back to Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub Index](README.md)
 
 GitHub repo को lightweight रखने के लिए binary images/videos/ZIP files यहाँ upload नहीं किए गए हैं।
 नीचे हर एक item का **direct 1-click Telegram redirect link** और उसका **काम (use case)** दिया गया है — tap करते ही सीधा वही post Telegram में खुलेगा!

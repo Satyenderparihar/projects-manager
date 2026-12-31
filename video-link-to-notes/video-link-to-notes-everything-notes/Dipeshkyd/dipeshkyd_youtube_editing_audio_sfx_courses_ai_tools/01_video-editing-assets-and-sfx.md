@@ -1,6 +1,6 @@
 # 🎬 Video Editing Assets, Thumbnails & SFX Packs
 
-[⬅️ Back to YouTube Editing, Audio, SFX, Courses & AI Tools Hub Index](README.md)
+[⬅️ Back to Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub Index](README.md)
 
 ## 🧰 Editing Packs & Asset Bundles
 

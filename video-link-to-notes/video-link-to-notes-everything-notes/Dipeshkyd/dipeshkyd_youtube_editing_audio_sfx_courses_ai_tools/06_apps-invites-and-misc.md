@@ -1,6 +1,6 @@
 # 📦 Apps, Invites & Miscellaneous Links
 
-[⬅️ Back to YouTube Editing, Audio, SFX, Courses & AI Tools Hub Index](README.md)
+[⬅️ Back to Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub Index](README.md)
 
 > [!WARNING]
 > नीचे दिए कुछ links third-party APK, mod, blog या invite links हैं। किसी भी APK या unknown file को open/install करने से पहले सुरक्षा जरूर verify करें।

@@ -1,6 +1,6 @@
 # 🎓 Courses, Skill Development & Digital Books
 
-[⬅️ Back to YouTube Editing, Audio, SFX, Courses & AI Tools Hub Index](README.md)
+[⬅️ Back to Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub Index](README.md)
 
 ## 💻 All 16 Structured Courses (Post [#361](https://t.me/dipeshkyd/361))
 

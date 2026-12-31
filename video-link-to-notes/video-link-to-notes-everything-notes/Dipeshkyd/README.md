@@ -4,18 +4,18 @@
 
 Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `16` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)
 
-> ## 📌 Pinned Top Hub — ⚡ YouTube Editing, Audio, SFX, Courses & AI Tools Hub (`t.me/dipeshkyd` · 104 Posts · 78 Links)
-> [🌐 Browse Blog Hub](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/youtube_editing_audio_sfx_courses_ai_tools/) · [📂 Full Resource Index](youtube_editing_audio_sfx_courses_ai_tools/README.md) · [📜 Raw Archive](youtube_editing_audio_sfx_courses_ai_tools/raw_all_posts.md)
+> ## 📌 Pinned Top Hub — ⚡ Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub (`t.me/dipeshkyd` · 104 Posts · 78 Links)
+> [🌐 Browse Blog Hub](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/) · [📂 Full Resource Index](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/README.md) · [📜 Raw Archive](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/raw_all_posts.md)
 >
 > | # | Category | Direct Link |
 > | :-: | :--- | :--- |
-> | 01 | 🎬 Video Editing Assets, Thumbnails & SFX (`Editing Pack`) | [Open](youtube_editing_audio_sfx_courses_ai_tools/01_video-editing-assets-and-sfx.md) |
-> | 02 | 🎓 16 Courses, Digital Books & Skill Development Pack | [Open](youtube_editing_audio_sfx_courses_ai_tools/02_courses-and-skill-development.md) |
-> | 03 | 🔤 Fonts & WordPress Themes (Envato Elements) | [Open](youtube_editing_audio_sfx_courses_ai_tools/03_fonts-and-themes.md) |
-> | 04 | 🎵 Background Music (YouTube Links) | [Open](youtube_editing_audio_sfx_courses_ai_tools/04_background-music-youtube.md) |
-> | 05 | 🤖 AI Tools, Pika Labs & Useful Websites | [Open](youtube_editing_audio_sfx_courses_ai_tools/05_ai-tools-and-brand-stack.md) |
-> | 06 | 📦 Apps, Invites & ProInviteLinks | [Open](youtube_editing_audio_sfx_courses_ai_tools/06_apps-invites-and-misc.md) |
-> | 07 | 📎 Direct Telegram Media Redirect Links (`.mov`/`.zip`/albums) | [Open](youtube_editing_audio_sfx_courses_ai_tools/07_telegram-media-direct-links.md) |
+> | 01 | 🎬 Video Editing Assets, Thumbnails & SFX (`Editing Pack`) | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/01_video-editing-assets-and-sfx.md) |
+> | 02 | 🎓 16 Courses, Digital Books & Skill Development Pack | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/02_courses-and-skill-development.md) |
+> | 03 | 🔤 Fonts & WordPress Themes (Envato Elements) | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/03_fonts-and-themes.md) |
+> | 04 | 🎵 Background Music (YouTube Links) | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/04_background-music-youtube.md) |
+> | 05 | 🤖 AI Tools, Pika Labs & Useful Websites | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/05_ai-tools-and-brand-stack.md) |
+> | 06 | 📦 Apps, Invites & ProInviteLinks | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/06_apps-invites-and-misc.md) |
+> | 07 | 📎 Direct Telegram Media Redirect Links (`.mov`/`.zip`/albums) | [Open](dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/07_telegram-media-direct-links.md) |
 
 | # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |
 | :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |

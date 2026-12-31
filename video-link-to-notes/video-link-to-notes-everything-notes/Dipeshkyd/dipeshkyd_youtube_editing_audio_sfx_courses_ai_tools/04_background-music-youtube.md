@@ -1,6 +1,6 @@
 # 🎵 Background Music (YouTube Links)
 
-[⬅️ Back to YouTube Editing, Audio, SFX, Courses & AI Tools Hub Index](README.md)
+[⬅️ Back to Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub Index](README.md)
 
 All links shared under `#177` ("Background musics"):
 
