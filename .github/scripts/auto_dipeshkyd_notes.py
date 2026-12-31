@@ -251,12 +251,30 @@ def extract_screenshots(video_url: str, duration: int, chapters: list[dict[str, 
     with tempfile.TemporaryDirectory() as tmpd:
         vid_file = Path(tmpd) / "video.mp4"
         r = subprocess.run(
-            ["yt-dlp", "-f", "bestvideo[height<=1080][ext=mp4]/best[height<=1080]", "-o", str(vid_file), "--force-overwrites", video_url],
+            ["yt-dlp", "--extractor-args", "youtube:player_client=android_vr,tv,web", "-f", "bestvideo[height<=1080][ext=mp4]/best[height<=1080]", "-o", str(vid_file), "--force-overwrites", video_url],
             capture_output=True, text=True, timeout=180,
         )
         if r.returncode != 0 or not vid_file.exists():
             log(f"yt-dlp download failed ({r.returncode}); trying fallback best format...")
-            subprocess.run(["yt-dlp", "-f", "best[height<=1080]", "-o", str(vid_file), "--force-overwrites", video_url], check=True, timeout=180)
+            r2 = subprocess.run(
+                ["yt-dlp", "--extractor-args", "youtube:player_client=android,web", "-f", "best[height<=1080]/best", "-o", str(vid_file), "--force-overwrites", video_url],
+                capture_output=True, text=True, timeout=180,
+            )
+            if r2.returncode != 0 or not vid_file.exists():
+                log(f"yt-dlp video stream unavailable on runner ({r2.stderr[-400:]}); downloading thumbnail fallback...")
+                vid_m = re.search(r"([A-Za-z0-9_-]{11})$", video_url)
+                vid_id = vid_m.group(1) if vid_m else ""
+                if vid_id:
+                    for idx_t, name_t in enumerate(("maxresdefault.jpg", "sddefault.jpg", "hqdefault.jpg"), 1):
+                        tu = f"https://i.ytimg.com/vi/{vid_id}/{name_t}"
+                        out_p = shot_dir / f"scene_{idx_t:02d}_thumb.jpg"
+                        try:
+                            urllib.request.urlretrieve(tu, out_p)
+                            if out_p.exists() and out_p.stat().st_size > 4000:
+                                return [out_p]
+                        except Exception:
+                            pass
+                return []
 
         def _grab(item: tuple[int, str]) -> Path | None:
             ts, slug = item
@@ -373,7 +391,7 @@ IMPORTANT OUTPUT RULES:
             if p.stat().st_size < 1_500_000:
                 parts.append({
                     "inline_data": {
-                        "mime_type": "image/png",
+                        "mime_type": "image/jpeg" if p.suffix.lower() in (".jpg", ".jpeg") else "image/png",
                         "data": base64.b64encode(p.read_bytes()).decode("ascii"),
                     }
                 })
@@ -439,10 +457,45 @@ def main() -> int:
         vid = ent["video_id"]
         vurl = ent["url"]
         log(f"Processing {vid}: {ent['title']}")
-        r_meta = subprocess.run(["yt-dlp", "--dump-json", "--no-playlist", vurl], capture_output=True, text=True, timeout=60)
-        if r_meta.returncode != 0:
-            raise RuntimeError(f"yt-dlp metadata error for {vid}: {r_meta.stderr[:300]}")
-        info = json.loads(r_meta.stdout)
+        r_meta = subprocess.run(
+            ["yt-dlp", "--extractor-args", "youtube:player_client=android_vr,tv,web", "--dump-json", "--no-playlist", vurl],
+            capture_output=True, text=True, timeout=60,
+        )
+        if r_meta.returncode == 0 and r_meta.stdout.strip():
+            info = json.loads(r_meta.stdout.splitlines()[0])
+        else:
+            log(f"yt-dlp full metadata warning for {vid}: {r_meta.stderr[-600:]}; using YouTube watch HTML fallback")
+            info = {
+                "id": vid,
+                "title": ent.get("title") or f"Dipeshkyd {vid}",
+                "upload_date": (ent.get("published") or "").replace("-", ""),
+                "duration": 0,
+                "duration_string": "—",
+                "width": 1920,
+                "height": 1080,
+                "chapters": [],
+                "description": "",
+            }
+            try:
+                req_w = urllib.request.Request(f"https://www.youtube.com/watch?v={vid}", headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US,en;q=0.9"})
+                w_html = urllib.request.urlopen(req_w, timeout=20).read().decode("utf-8", errors="ignore")
+                m_pr = re.search(r"ytInitialPlayerResponse\s*=\s*(\{.+?\})\s*;", w_html)
+                if m_pr:
+                    pr = json.loads(m_pr.group(1))
+                    vd = pr.get("videoDetails") or {}
+                    mf = (pr.get("microformat") or {}).get("playerMicroformatRenderer") or {}
+                    info["title"] = vd.get("title") or info["title"]
+                    info["description"] = vd.get("shortDescription") or ""
+                    dur_s = int(vd.get("lengthSeconds") or 0)
+                    info["duration"] = dur_s
+                    if dur_s:
+                        mm, ss = divmod(dur_s, 60)
+                        info["duration_string"] = f"{mm:02d}:{ss:02d}"
+                    pdate = (mf.get("publishDate") or mf.get("uploadDate") or "").replace("-", "")[:8]
+                    if len(pdate) == 8:
+                        info["upload_date"] = pdate
+            except Exception as we:
+                log(f"Watch HTML fallback note for {vid}: {we}")
 
         slug = slugify_title(info.get("title") or ent["title"], vid)
         guide_dir = DIPESH_DIR / slug

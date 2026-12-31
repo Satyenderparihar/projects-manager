@@ -29,15 +29,20 @@ jobs:
           sparse-checkout-cone-mode: true
           fetch-depth: 1
 
-      - name: Set up Python 3.12 & FFmpeg
+      - name: Set up Python 3.12, Deno & FFmpeg
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Install yt-dlp, youtube-transcript-api & ffmpeg
+      - name: Install Deno for yt-dlp YouTube JS extraction
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: Install yt-dlp[default], youtube-transcript-api & ffmpeg
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q yt-dlp youtube-transcript-api
+          pip install -q "yt-dlp[default]" youtube-transcript-api
 
       - name: Check @Dipeshkyd & generate notes for new uploads
         id: run_auto
