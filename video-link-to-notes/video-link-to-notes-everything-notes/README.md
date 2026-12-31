@@ -2,13 +2,13 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `46` · **Dipeshkyd:** `15` · **Bypass_Earning:** `3` · **DZ_Automation:** `1` · **File_Transfer:** `5` · **Prompts:** `1` · **Voice_Studio:** `6` · **Instagram_Automation:** `1` · **Others:** `14`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `47` · **Dipeshkyd:** `16` · **Bypass_Earning:** `3` · **DZ_Automation:** `1` · **File_Transfer:** `5` · **Prompts:** `1` · **Voice_Studio:** `6` · **Instagram_Automation:** `1` · **Others:** `14`
 
 ## 🎬 Dedicated Creator Folders
 
 | Creator Folder | Channel | Creator | Videos | Open Folder |
 | :--- | :--- | :--- | :---: | :--- |
-| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `15` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/) · [📄 Index](Dipeshkyd/README.md) |
+| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `16` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/) · [📄 Index](Dipeshkyd/README.md) |
 | 📁 `Bypass_Earning/` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | `3` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/) · [📄 Index](Bypass_Earning/README.md) |
 | 📁 `DZ_Automation/` | [DZ Automation](https://www.youtube.com/@DZAutomation1) | `@DZAutomation1` | `1` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/) · [📄 Index](DZ_Automation/README.md) |
 | 📁 `File_Transfer/` | 📁 File Transfer | `Multi-Creator` | `5` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/) · [📄 Index](File_Transfer/README.md) |

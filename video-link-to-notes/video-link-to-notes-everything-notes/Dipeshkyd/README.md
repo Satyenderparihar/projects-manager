@@ -2,7 +2,7 @@
 
 # 🎬 Dipeshkyd — AI Automation & Documentary Series
 
-Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `15` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)
+Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `16` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)
 
 > ## 📌 Pinned Top Hub — ⚡ YouTube Editing, Audio, SFX, Courses & AI Tools Hub (`t.me/dipeshkyd` · 104 Posts · 78 Links)
 > [🌐 Browse Blog Hub](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/youtube_editing_audio_sfx_courses_ai_tools/) · [📂 Full Resource Index](youtube_editing_audio_sfx_courses_ai_tools/README.md) · [📜 Raw Archive](youtube_editing_audio_sfx_courses_ai_tools/raw_all_posts.md)
@@ -19,6 +19,7 @@ Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshky
 
 | # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |
 | :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |
+| 16 | `my_own_jarvis_on_android_for_0_guide` | `31 Dec 2026` | 📺 YouTube | [▶️ Watch](https://youtu.be/vrKIV6IP5qU) | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/my_own_jarvis_on_android_for_0_guide/) · [📄 MD](my_own_jarvis_on_android_for_0_guide/my_own_jarvis_on_android_for_0_guide.md) |
 | 15 | `cloud_gpu_colab_mcp_antigravity_guide` | `22 Dec 2026` | 📺 YouTube · `7:48` | [▶️ Watch](https://youtu.be/PG7EgRX1B-M) | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/cloud_gpu_colab_mcp_antigravity_guide/) · [📄 MD](cloud_gpu_colab_mcp_antigravity_guide/cloud_gpu_colab_mcp_antigravity_guide.md) |
 | 14 | `vox_style_ai_documentaries_antigravity_guide` | `19 Dec 2026` | 📺 YouTube · `16:10` | [▶️ Watch](https://youtu.be/lTsAdEYRyd8?si=rhj8vS6egtmJYTn9) | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/vox_style_ai_documentaries_antigravity_guide/) · [📄 MD](vox_style_ai_documentaries_antigravity_guide/vox_style_ai_documentaries_antigravity_guide.md) |
 | 13 | `automate_2d_finance_videos_android_guide` | `17 Dec 2026` | 📺 YouTube · `12:55` | [▶️ Watch](https://youtu.be/JzkQYCSm070) | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/automate_2d_finance_videos_android_guide/) · [📄 MD](automate_2d_finance_videos_android_guide/automate_2d_finance_videos_android_guide.md) |
