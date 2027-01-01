@@ -1,36 +1,77 @@
 🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)
 
-# 📚 Video Notes Guides — Master Index
+# 📚 Video Notes Guides — Categorized Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `47` · **Dipeshkyd:** `16` · **Bypass_Earning:** `3` · **DZ_Automation:** `1` · **File_Transfer:** `5` · **Prompts:** `1` · **Voice_Studio:** `6` · **Instagram_Automation:** `1` · **Others:** `14`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `47` notes organized into **7 Categories**.
 
-## 🎬 Dedicated Creator Folders
+---
 
-| Creator Folder | Channel | Creator | Videos | Open Folder |
-| :--- | :--- | :--- | :---: | :--- |
-| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `16` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/) · [📄 Index](Dipeshkyd/README.md) |
-| 📁 `Bypass_Earning/` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | `3` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/) · [📄 Index](Bypass_Earning/README.md) |
-| 📁 `DZ_Automation/` | [DZ Automation](https://www.youtube.com/@DZAutomation1) | `@DZAutomation1` | `1` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/) · [📄 Index](DZ_Automation/README.md) |
-| 📁 `File_Transfer/` | 📁 File Transfer | `Multi-Creator` | `5` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/) · [📄 Index](File_Transfer/README.md) |
-| 📁 `Prompts/` | ✨ Prompt Library | `Multi-Creator` | `1` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Prompts/) · [📄 Index](Prompts/README.md) |
-| 📁 `Voice_Studio/` | 🎙️ Voice Studio | `Multi-Creator` | `6` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/) · [📄 Index](Voice_Studio/README.md) |
-| 📁 `Instagram_Automation/` | [@gtwdecode](https://www.instagram.com/gtwdecode/) | `@gtwdecode` | `1` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Instagram_Automation/) · [📄 Index](Instagram_Automation/README.md) |
+## 🗂️ Categories Overview
 
-## 📱 Other Creators & Tech Guides
+| Category Folder | Description | Folders |
+| :--- | :--- | :---: |
+| 📁 `01_AI_Agents_Claude_MCP/` | 🤖 AI Agents, Claude Code, MCP & Prompt Library | `5` |
+| 📁 `02_Video_Editing_Motion_Recording/` | 🎬 Video Editing, Motion & Screen Recording | `4` |
+| 📁 `03_Voice_Audio_Tools/` | 🎙️ Voice & Audio Tools | `1` (`6` notes) |
+| 📁 `04_Automation_Social_Media/` | ⚙️ Automation & Social Media Growth | `2` |
+| 📁 `05_Earning_Creator_Channels/` | 💰 Earning & Creator Channels | `2` (`19` notes) |
+| 📁 `06_Web_Hosting_Domains_Tools/` | 🌐 Web Hosting, Domains & Useful Websites | `4` |
+| 📁 `07_Windows_Android_File_Transfer/` | 💻 Windows, Android & File Transfer Utilities | `3` |
 
-| # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |
-| :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |
-| 1 | `samplesize1_3d_learning_tools_guide` | `27 Dec 2026` | 📱 IG Reel · `00:41` | [▶️ Watch](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/samplesize1_3d_learning_tools_guide/#video) | [OneSpot Tech](https://www.instagram.com/onespot.tech/) | `@onespot.tech` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/samplesize1_3d_learning_tools_guide/) · [📄 MD](samplesize1_3d_learning_tools_guide/samplesize1_3d_learning_tools_guide.md) |
-| 2 | `osint4all_veoaifree_useful_websites_guide` | `26 Dec 2026` | 📱 IG Reel · `00:20` | [▶️ Watch](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/osint4all_veoaifree_useful_websites_guide/#video) | [pihu](https://www.instagram.com/pihu.create/) | `@pihu.create` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/osint4all_veoaifree_useful_websites_guide/) · [📄 MD](osint4all_veoaifree_useful_websites_guide/osint4all_veoaifree_useful_websites_guide.md) |
-| 3 | `free_domain_cloudflare_pages_setup_guide` | `24 Dec 2026` | 🎬 Video | [▶️ Watch](https://pages.cloudflare.com/) | [Genius Trading Wallah](https://github.com/Satyenderparihar/projects-manager) | — | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/free_domain_cloudflare_pages_setup_guide/) · [📄 MD](free_domain_cloudflare_pages_setup_guide/free_domain_cloudflare_pages_setup_guide.md) |
-| 4 | `arfa_cut_cloudflare_pages_guide` | `24 Dec 2026` | 📷 Instagram | [▶️ Watch](https://arfacut.pages.dev/) | [arfadev.in](https://instagram.com/arfadev.in) · Telegram: [t.me/arfadev.in](https://t.me/arfadev.in) | — | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/arfa_cut_cloudflare_pages_guide/) · [📄 MD](arfa_cut_cloudflare_pages_guide/arfa_cut_cloudflare_pages_guide.md) |
-| 5 | `free_google_antigravity_video_editing_vs_claude_code_guide` | `23 Dec 2026` | 📺 YouTube · `08:05` | [▶️ Watch](https://youtu.be/U1oDF5LX4I0?si=0aQOuMhAvLF3p9Hr) | [Anuj Rathore —  (\[YouTube Channel\](https://www.youtube.com/channel/UCt8yiNOG9FO3y0p2Ezil_7g](https://youtube.com/@AIwithAnujRathore) | `@AIwithAnujRathore` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/) · [📄 MD](free_google_antigravity_video_editing_vs_claude_code_guide/free_google_antigravity_video_editing_vs_claude_code_guide.md) |
-| 6 | `recordly_free_screen_recorder_guide` | `20 Dec 2026` | 🎬 Video · `00:46` | [▶️ Watch](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/#video) | — | — | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/) · [📄 MD](recordly_free_screen_recorder_guide/recordly_free_screen_recorder_guide.md) |
-| 7 | `openalternative_free_opensource_software_guide` | `20 Dec 2026` | 📱 IG Reel · `01:03` | [▶️ Watch](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/#video) | [build.with.faiz](https://www.instagram.com/build.with.faiz/) | `@build.with.faiz` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/) · [📄 MD](openalternative_free_opensource_software_guide/openalternative_free_opensource_software_guide.md) |
-| 8 | `claude_7_motion_designer_repos_guide` | `20 Dec 2026` | 📱 IG Reel · `01:14` | [▶️ Watch](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/claude_7_motion_designer_repos_guide/#video) | [@GIT.KHOJ (`@git.khoj`)](https://www.instagram.com/git.khoj/) | `@git.khoj` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/claude_7_motion_designer_repos_guide/) · [📄 MD](claude_7_motion_designer_repos_guide/claude_7_motion_designer_repos_guide.md) |
-| 9 | `claude_3_design_repos_guide` | `20 Dec 2026` | 📱 IG Reel · `01:03` | [▶️ Watch](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/claude_3_design_repos_guide/#video) | [build.with.faiz](https://www.instagram.com/build.with.faiz/) | `@build.with.faiz` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/claude_3_design_repos_guide/) · [📄 MD](claude_3_design_repos_guide/claude_3_design_repos_guide.md) |
-| 10 | `chatgpt_remotion_descript_video_edit_guide` | `20 Dec 2026` | 📱 IG Reel · `00:41` | [▶️ Watch](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/#video) | [AIPLUS_TECH](https://www.instagram.com/aiplus_tech/) | `@AIPLUS_TECH` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/) · [📄 MD](chatgpt_remotion_descript_video_edit_guide/chatgpt_remotion_descript_video_edit_guide.md) |
-| 11 | `apkstart_run_android_apps_windows_guide` | `20 Dec 2026` | 📱 IG Reel · `00:28` | [▶️ Watch](https://www.instagram.com/reel/DhK7EPZxjpu/?bqrl=MW54cmV0NTZteTE5aA==) | [Abhishek (`@code_ni_aatta`)](https://www.instagram.com/code_ni_aatta/) | `@code_ni_aatta` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/apkstart_run_android_apps_windows_guide/) · [📄 MD](apkstart_run_android_apps_windows_guide/apkstart_run_android_apps_windows_guide.md) |
-| 12 | `30_best_claude_github_plugins_guide` | `20 Dec 2026` | 📱 IG Reel · `02:10` | [▶️ Watch](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/30_best_claude_github_plugins_guide/#video) | [git.khoj](https://www.instagram.com/git.khoj/) | `@git.khoj` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/30_best_claude_github_plugins_guide/) · [📄 MD](30_best_claude_github_plugins_guide/30_best_claude_github_plugins_guide.md) |
-| 13 | `glass_dock_windows_liquid_glass_guide` | `19 Dec 2026` | 📱 IG Reel · `00:30` | [▶️ Watch](https://www.instagram.com/reel/DhHXEcBSzbZ/?hvrq=MXE4bDZnZnQ1ejd0OQ==) | [PS Tech and AI](https://www.instagram.com/ps.tech.ai/) | `@ps.tech.ai` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/) · [📄 MD](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
-| 14 | `create_mcp_server_fastmcp_gitingest_guide` | `05 May 2025` | 📺 YouTube · `01:37` | [▶️ Watch](https://youtube.com/shorts/PMPrtvqrLo8) | [Aru Code](https://www.youtube.com/@Aru_code) | `@Aru_code` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/create_mcp_server_fastmcp_gitingest_guide/) · [📄 MD](create_mcp_server_fastmcp_gitingest_guide/create_mcp_server_fastmcp_gitingest_guide.md) |
+---
+
+## 1. 🤖 AI Agents, Claude Code & MCP (`01_AI_Agents_Claude_MCP/`)
+
+| Folder | Open Guide |
+| :--- | :--- |
+| `30_best_claude_github_plugins_guide` | [📄 MD](01_AI_Agents_Claude_MCP/30_best_claude_github_plugins_guide/30_best_claude_github_plugins_guide.md) |
+| `claude_3_design_repos_guide` | [📄 MD](01_AI_Agents_Claude_MCP/claude_3_design_repos_guide/claude_3_design_repos_guide.md) |
+| `claude_7_motion_designer_repos_guide` | [📄 MD](01_AI_Agents_Claude_MCP/claude_7_motion_designer_repos_guide/claude_7_motion_designer_repos_guide.md) |
+| `create_mcp_server_fastmcp_gitingest_guide` | [📄 MD](01_AI_Agents_Claude_MCP/create_mcp_server_fastmcp_gitingest_guide/create_mcp_server_fastmcp_gitingest_guide.md) |
+| `Prompts/` | [📄 Index](01_AI_Agents_Claude_MCP/Prompts/README.md) |
+
+## 2. 🎬 Video Editing, Motion & Screen Recording (`02_Video_Editing_Motion_Recording/`)
+
+| Folder | Open Guide |
+| :--- | :--- |
+| `arfa_cut_cloudflare_pages_guide` | [📄 MD](02_Video_Editing_Motion_Recording/arfa_cut_cloudflare_pages_guide/arfa_cut_cloudflare_pages_guide.md) |
+| `chatgpt_remotion_descript_video_edit_guide` | [📄 MD](02_Video_Editing_Motion_Recording/chatgpt_remotion_descript_video_edit_guide/chatgpt_remotion_descript_video_edit_guide.md) |
+| `free_google_antigravity_video_editing_vs_claude_code_guide` | [📄 MD](02_Video_Editing_Motion_Recording/free_google_antigravity_video_editing_vs_claude_code_guide/free_google_antigravity_video_editing_vs_claude_code_guide.md) |
+| `recordly_free_screen_recorder_guide` | [📄 MD](02_Video_Editing_Motion_Recording/recordly_free_screen_recorder_guide/recordly_free_screen_recorder_guide.md) |
+
+## 3. 🎙️ Voice & Audio Tools (`03_Voice_Audio_Tools/`)
+
+| Folder | Open Guide |
+| :--- | :--- |
+| `Voice_Studio/` (`6` notes) | [📄 Index](03_Voice_Audio_Tools/Voice_Studio/README.md) |
+
+## 4. ⚙️ Automation & Social Media Growth (`04_Automation_Social_Media/`)
+
+| Folder | Open Guide |
+| :--- | :--- |
+| `DZ_Automation/` | [📄 Index](04_Automation_Social_Media/DZ_Automation/README.md) |
+| `Instagram_Automation/` | [📄 Index](04_Automation_Social_Media/Instagram_Automation/README.md) |
+
+## 5. 💰 Earning & Creator Channels (`05_Earning_Creator_Channels/`)
+
+| Folder | Open Guide |
+| :--- | :--- |
+| `Bypass_Earning/` (`3` notes) | [📄 Index](05_Earning_Creator_Channels/Bypass_Earning/README.md) |
+| `Dipeshkyd/` (`16` notes) | [📄 Index](05_Earning_Creator_Channels/Dipeshkyd/README.md) |
+
+## 6. 🌐 Web Hosting, Domains & Useful Websites (`06_Web_Hosting_Domains_Tools/`)
+
+| Folder | Open Guide |
+| :--- | :--- |
+| `free_domain_cloudflare_pages_setup_guide` | [📄 MD](06_Web_Hosting_Domains_Tools/free_domain_cloudflare_pages_setup_guide/free_domain_cloudflare_pages_setup_guide.md) |
+| `openalternative_free_opensource_software_guide` | [📄 MD](06_Web_Hosting_Domains_Tools/openalternative_free_opensource_software_guide/openalternative_free_opensource_software_guide.md) |
+| `osint4all_veoaifree_useful_websites_guide` | [📄 MD](06_Web_Hosting_Domains_Tools/osint4all_veoaifree_useful_websites_guide/osint4all_veoaifree_useful_websites_guide.md) |
+| `samplesize1_3d_learning_tools_guide` | [📄 MD](06_Web_Hosting_Domains_Tools/samplesize1_3d_learning_tools_guide/samplesize1_3d_learning_tools_guide.md) |
+
+## 7. 💻 Windows, Android & File Transfer Utilities (`07_Windows_Android_File_Transfer/`)
+
+| Folder | Open Guide |
+| :--- | :--- |
+| `apkstart_run_android_apps_windows_guide` | [📄 MD](07_Windows_Android_File_Transfer/apkstart_run_android_apps_windows_guide/apkstart_run_android_apps_windows_guide.md) |
+| `glass_dock_windows_liquid_glass_guide` | [📄 MD](07_Windows_Android_File_Transfer/glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
+| `File_Transfer/` (`5` notes) | [📄 Index](07_Windows_Android_File_Transfer/File_Transfer/README.md) |
