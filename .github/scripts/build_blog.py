@@ -23,16 +23,6 @@ DEDICATED_META = {
         "desc": "Unity Ads & app automation guides by @BypassEranig-f3k",
         "badge": "📺 YouTube Series",
     },
-    "DZ_Automation": {
-        "title": "🤖 DZ Automation — AI Video & Documentary Systems",
-        "desc": "Claude AI & documentary automation tutorials by @DZAutomation1",
-        "badge": "📺 YouTube Series",
-    },
-    "File_Transfer": {
-        "title": "📁 File Transfer — Wireless & Auto-Sync Guides",
-        "desc": "Zero-cloud phone-to-laptop sync & wireless transfer tools",
-        "badge": "🔄 Tool Guides",
-    },
     "Prompts": {
         "title": "✨ Prompts — AI Video, Image & Flow Command Libraries",
         "desc": "Google Flow, shop reveal & AI video/automation prompt packs",
