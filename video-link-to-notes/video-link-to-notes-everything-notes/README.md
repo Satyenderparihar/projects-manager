@@ -2,7 +2,7 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `3` · **Dipeshkyd:** `3` · **Bypass_Earning:** `0` · **DZ_Automation:** `0` · **File_Transfer:** `0` · **Prompts:** `0` · **Voice_Studio:** `0` · **Instagram_Automation:** `0` · **Others:** `0`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `4` · **Dipeshkyd:** `3` · **Bypass_Earning:** `0` · **DZ_Automation:** `0` · **File_Transfer:** `0` · **Prompts:** `0` · **Voice_Studio:** `0` · **Instagram_Automation:** `0` · **Others:** `1`
 
 ## 🎬 Dedicated Creator Folders
 
@@ -20,4 +20,4 @@ All guides published by **Genius Trading Wallah** via [@videolinktonoteseverythi
 
 | # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |
 | :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |
-| — | — | — | — | — | — | — | *No other guides yet* |
+| 1 | `08_macOS_System_Automation` | `—` | 🎬 Video | — | — | — | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/08_macOS_System_Automation/) · [📄 MD](08_macOS_System_Automation/README.md) |
