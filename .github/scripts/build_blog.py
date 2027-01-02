@@ -13,7 +13,7 @@ PAGES_BASE = "/projects-manager"
 NOTES_SUBDIR = "video-link-to-notes/video-link-to-notes-everything-notes"
 
 DEDICATED_META = {
-    "Dipeshkyd": {
+    "05_Earning_Creator_Channels/Dipeshkyd": {
         "title": "🎬 Dipeshkyd — AI Automation & Documentary Series",
         "desc": "Step-by-step Android & AI automation tutorials by @Dipeshkyd",
         "badge": "📺 YouTube Series",
@@ -814,10 +814,11 @@ def render_prompts_library(src_root: pathlib.Path, site_root: pathlib.Path) -> s
 def render_dipeshkyd_resource_hub(src_root: pathlib.Path, site_root: pathlib.Path) -> str:
     """Copy Dipeshkyd/01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools assets, build HTML pages for every .md doc, and return pinned top Blog HTML."""
     hub_dir = "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools"
-    kit_src = src_root / "Dipeshkyd" / hub_dir
+    dip_rel = "05_Earning_Creator_Channels/Dipeshkyd"
+    kit_src = src_root / dip_rel / hub_dir
     if not kit_src.exists():
         return ""
-    kit_dst = site_root / NOTES_SUBDIR / "Dipeshkyd" / hub_dir
+    kit_dst = site_root / NOTES_SUBDIR / dip_rel / hub_dir
     if kit_dst.exists():
         shutil.rmtree(kit_dst)
     shutil.copytree(kit_src, kit_dst)
@@ -832,8 +833,8 @@ def render_dipeshkyd_resource_hub(src_root: pathlib.Path, site_root: pathlib.Pat
         title = extract_title(md_raw, md_p.stem)
         out_html_dir = kit_dst / rel_no_ext
         out_html_dir.mkdir(parents=True, exist_ok=True)
-        gh_url = f"https://github.com/{REPO_SLUG}/blob/main/{NOTES_SUBDIR}/Dipeshkyd/{hub_dir}/{rel.as_posix()}"
-        parent_href = f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/{hub_dir}/"
+        gh_url = f"https://github.com/{REPO_SLUG}/blob/main/{NOTES_SUBDIR}/{dip_rel}/{hub_dir}/{rel.as_posix()}"
+        parent_href = f"{PAGES_BASE}/{NOTES_SUBDIR}/{dip_rel}/{hub_dir}/"
         md_json = json.dumps(md_raw).replace("</", "<\\/")
         page_html = f"""<!doctype html>
 <html lang="en" data-theme="dark">
@@ -857,7 +858,7 @@ def render_dipeshkyd_resource_hub(src_root: pathlib.Path, site_root: pathlib.Pat
     </div>
   </header>
   <main class="wrap">
-    <div class="crumb"><a href="{PAGES_BASE}/">Home</a> / <a href="{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/">Dipeshkyd</a> / <a href="{parent_href}">01 Resource Hub</a> / <span>{html.escape(md_p.stem)}</span></div>
+    <div class="crumb"><a href="{PAGES_BASE}/">Home</a> / <a href="{PAGES_BASE}/{NOTES_SUBDIR}/{dip_rel}/">Dipeshkyd</a> / <a href="{parent_href}">01 Resource Hub</a> / <span>{html.escape(md_p.stem)}</span></div>
     <article class="article" id="content">Loading resource doc...</article>
   </main>
   <script id="md-source" type="application/json">{md_json}</script>
@@ -884,23 +885,23 @@ def render_dipeshkyd_resource_hub(src_root: pathlib.Path, site_root: pathlib.Pat
             "disp_dt": "t.me/dipeshkyd",
             "dur": "",
             "category": "Dipeshkyd",
-            "rel_subpath": f"Dipeshkyd/{hub_dir}/{rel_no_ext}",
-            "href": f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/{hub_dir}/{rel_no_ext}/",
+            "rel_subpath": f"{dip_rel}/{hub_dir}/{rel_no_ext}",
+            "href": f"{PAGES_BASE}/{NOTES_SUBDIR}/{dip_rel}/{hub_dir}/{rel_no_ext}/",
             "gh_url": gh_url,
             "thumb": "",
             "has_mp4": False,
             "has_yt": False,
         })
 
-    kit_home = f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/{hub_dir}/"
-    raw_json_url = f"https://github.com/{REPO_SLUG}/blob/main/{NOTES_SUBDIR}/Dipeshkyd/{hub_dir}/raw_all_posts.json"
+    kit_home = f"{PAGES_BASE}/{NOTES_SUBDIR}/{dip_rel}/{hub_dir}/"
+    raw_json_url = f"https://github.com/{REPO_SLUG}/blob/main/{NOTES_SUBDIR}/{dip_rel}/{hub_dir}/raw_all_posts.json"
     render_index_page(
         kit_dst / "index.html",
         "⚡ Dipeshkyd — YouTube Editing, Audio, SFX, Courses & AI Tools Hub",
         f"All 104 public posts & 78 links from @dipeshkyd ({len(kit_items)} categorized guides + raw JSON archive).",
         "",
         kit_items,
-        back_href=f"{PAGES_BASE}/{NOTES_SUBDIR}/Dipeshkyd/",
+        back_href=f"{PAGES_BASE}/{NOTES_SUBDIR}/{dip_rel}/",
     )
     return f"""
 <h2 class="section-title">📌 01 · Pinned Top Hub — ⚡ Dipeshkyd Editing, Audio, SFX, Courses &amp; AI Tools (`t.me/dipeshkyd`)</h2>
@@ -946,7 +947,7 @@ def main() -> None:
     folder_items: dict[str, list[dict]] = {k: [] for k in DEDICATED_META}
     other_items: list[dict] = []
 
-    notes_sub = {"Dipeshkyd": "02_dipeshkyd_video_notes"}
+    notes_sub = {"05_Earning_Creator_Channels/Dipeshkyd": "02_dipeshkyd_video_notes"}
     skip_dirs = {"Library", "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools"}
     for cdir in DEDICATED_META:
         cpath = src_root / cdir
@@ -963,7 +964,7 @@ def main() -> None:
             folder_items[cdir].append(item)
             all_items.append(item)
 
-    reserved = set(DEDICATED_META.keys())
+    reserved = {k.split("/")[0] for k in DEDICATED_META.keys()}
     for gdir in sorted(src_root.iterdir()):
         if not gdir.is_dir() or gdir.name in reserved or gdir.name.startswith(".") or not list(gdir.glob("*.md")):
             continue
@@ -986,7 +987,7 @@ def main() -> None:
         extra_html = (
             prompts_extra_html
             if cdir == "Prompts"
-            else (dipeshkyd_extra_html if cdir == "Dipeshkyd" else "")
+            else (dipeshkyd_extra_html if cdir == "05_Earning_Creator_Channels/Dipeshkyd" else "")
         )
         render_index_page(
             site_root / NOTES_SUBDIR / cdir / "index.html",

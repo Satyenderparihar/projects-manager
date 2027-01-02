@@ -1,6 +1,6 @@
 # 📱 Google Antigravity on Android Phone! No Laptop Needed — Full Setup Guide
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/google_antigravity_android_no_laptop_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/google_antigravity_android_no_laptop_guide.md)
 
 
 > **Creator / Channel:** [Dipeshkyd (@Dipeshkyd)](https://www.youtube.com/@Dipeshkyd)

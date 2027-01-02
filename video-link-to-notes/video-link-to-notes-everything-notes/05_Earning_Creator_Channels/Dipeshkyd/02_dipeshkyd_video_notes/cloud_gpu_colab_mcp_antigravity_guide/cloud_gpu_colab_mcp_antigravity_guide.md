@@ -1,6 +1,6 @@
 # 🚀 Connect Android AntiGem (Google Antigravity) to Google Colab 15 GB T4 Cloud GPU via `colab-mcp`
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Blog & Inline Player:** [Open Blog View](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/) • 📄 **Best View (GitHub MD):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/cloud_gpu_colab_mcp_antigravity_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Blog & Inline Player:** [Open Blog View](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/) • 📄 **Best View (GitHub MD):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/cloud_gpu_colab_mcp_antigravity_guide.md)
 
 
 | Field | Details |

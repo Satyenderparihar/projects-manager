@@ -1,6 +1,6 @@
 # 🎬 1 Click = Complete AI Video | FREE & Automated with Google Flow + Antigravity + DeepX Extension
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/deepx_google_flow_antigravity_ai_video_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/deepx_google_flow_antigravity_ai_video_guide.md)
 
 
 | फील्ड | विवरण |

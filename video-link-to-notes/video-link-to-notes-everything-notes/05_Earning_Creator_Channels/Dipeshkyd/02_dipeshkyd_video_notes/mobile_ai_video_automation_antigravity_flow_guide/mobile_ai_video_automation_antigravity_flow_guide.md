@@ -1,6 +1,6 @@
 # 📱 The ONLY Phone-Based AI Video Automation (100% FREE*) with Antigravity + Google Flow on Android
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/mobile_ai_video_automation_antigravity_flow_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/mobile_ai_video_automation_antigravity_flow_guide.md)
 
 
 | Field | Details |

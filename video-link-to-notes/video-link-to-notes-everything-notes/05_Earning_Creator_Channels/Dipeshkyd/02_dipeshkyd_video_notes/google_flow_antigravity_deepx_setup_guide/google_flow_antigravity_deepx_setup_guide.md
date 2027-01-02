@@ -1,6 +1,6 @@
 # 🤖 Google Flow + Antigravity = Autopilot AI Videos | DeepX Extension Setup Guide (FREE)
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/google_flow_antigravity_deepx_setup_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/google_flow_antigravity_deepx_setup_guide.md)
 
 
 | Metadata | Details |

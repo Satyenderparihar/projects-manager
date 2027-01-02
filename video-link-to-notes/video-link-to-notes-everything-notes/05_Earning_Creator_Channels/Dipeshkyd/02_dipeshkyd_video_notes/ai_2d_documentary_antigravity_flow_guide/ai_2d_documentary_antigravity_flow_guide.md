@@ -1,6 +1,6 @@
 # 🎬 The EASIEST Way to Make 2D Documentary Videos With AI (Antigravity + Flow) FREE 🤯 | Full Tutorial 🔥
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/ai_2d_documentary_antigravity_flow_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/ai_2d_documentary_antigravity_flow_guide.md)
 
 
 | Field | Details |

@@ -1,12 +1,12 @@
 # 🤖 Deepx (`My Own JARVIS on Android for $0`) — Personal Screen-Control AI Assistant Complete Guide (`Dipeshkyd`)
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Blog & Inline Player:** [Open Blog View](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/) • 📄 **Best View (GitHub MD):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/my_own_jarvis_on_android_for_0_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Blog & Inline Player:** [Open Blog View](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/) • 📄 **Best View (GitHub MD):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/my_own_jarvis_on_android_for_0_guide.md)
 
 
 - **📺 Channel:** [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`)
 - **🎬 Source Video:** [My Own JARVIS on Android for $0 (Skydive Rival!)](https://youtu.be/vrKIV6IP5qU)
 - **📅 Upload Date:** 2026-12-29 | **⏱️ Duration:** `10:06` | **📐 Resolution:** `1280×720+`
-- **🎬 Source Video:** [▶️ Watch Inline on Blog (Zero Download)](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/#video)
+- **🎬 Source Video:** [▶️ Watch Inline on Blog (Zero Download)](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/#video)
 - **📝 Transcript File:** [full_transcript.txt](full_transcript.txt)
 - **⚡ Difficulty & Setup Time:** `Beginner` | `3–4 minutes` *(Zero Root · Zero Termux · Zero PC)*
 - **🏷️ Tags:** `#Dipeshkyd #Deepx #JarvisAI #SkydiveRival #GeminiLive #AndroidAIAgent #FreeAI #Hindi`

@@ -34,7 +34,7 @@ jobs:
           from datetime import datetime
 
           DEDICATED_CREATORS = {
-              "Dipeshkyd": {
+              "05_Earning_Creator_Channels/Dipeshkyd": {
                   "title": "🎬 Dipeshkyd — AI Automation & Documentary Series",
                   "channel_link": "[Dipeshkyd](https://www.youtube.com/@Dipeshkyd)",
                   "handle": "`@Dipeshkyd`",
@@ -277,10 +277,10 @@ jobs:
 
           # Subfolder layout for Dipeshkyd so resource hub stays #1 at top & all video notes live together
           CREATOR_NOTES_SUBDIR = {
-              "Dipeshkyd": "02_dipeshkyd_video_notes",
+              "05_Earning_Creator_Channels/Dipeshkyd": "02_dipeshkyd_video_notes",
           }
           CREATOR_RESOURCE_HUB = {
-              "Dipeshkyd": "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools",
+              "05_Earning_Creator_Channels/Dipeshkyd": "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools",
           }
 
           def _rewrite_guide_urls(folder_path: pathlib.Path, old_rel: str, new_rel: str) -> None:
@@ -294,7 +294,7 @@ jobs:
                       m.write_text(updated, encoding="utf-8")
 
           # Auto-move any stray top-level dedicated creator folder into its Creator folder (or notes subdir)
-          reserved = set(DEDICATED_CREATORS.keys())
+          reserved = {k.split("/")[0] for k in DEDICATED_CREATORS.keys()}
           for p in sorted(list(root.iterdir())):
               if not p.is_dir() or p.name in reserved or p.name.startswith("."):
                   continue
@@ -363,11 +363,11 @@ jobs:
                   "",
                   f"# {cfg['title']}",
                   "",
-                  f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)",
+                  f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index]({'/' .join(['..'] * (cdir.count('/') + 1))}/README.md)",
               ]
-              if cdir == "Dipeshkyd":
+              if cdir == "05_Earning_Creator_Channels/Dipeshkyd":
                   hub = CREATOR_RESOURCE_HUB[cdir]
-                  kit_blog = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/{hub}/"
+                  kit_blog = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/{cdir}/{hub}/"
                   clines.extend([
                       "",
                       "## 📂 Clean Folder Layout",
@@ -461,7 +461,7 @@ jobs:
           ded_total = sum(creator_counts.values())
           total = ded_total + len(parsed_other)
           counts_summary = " · ".join(
-              f"**{cdir}:** `{creator_counts.get(cdir, 0)}`" for cdir in DEDICATED_CREATORS
+              f"**{cdir.split('/')[-1]}:** `{creator_counts.get(cdir, 0)}`" for cdir in DEDICATED_CREATORS
           )
 
           master_lines = [

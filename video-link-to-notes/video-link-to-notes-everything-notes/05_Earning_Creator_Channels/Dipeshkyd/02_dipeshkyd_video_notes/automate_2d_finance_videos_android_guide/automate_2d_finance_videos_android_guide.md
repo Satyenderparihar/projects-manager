@@ -1,6 +1,6 @@
 # Automate 2D Finance Videos on Android 📱 | FREE Antigravity + Flow
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/automate_2d_finance_videos_android_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/automate_2d_finance_videos_android_guide.md)
 
 
 - **🎬 Video Title:** Automate 2D Finance Videos on Android 📱 | FREE Antigravity + Flow `#aiautomation` `#ai` `#financevideo`

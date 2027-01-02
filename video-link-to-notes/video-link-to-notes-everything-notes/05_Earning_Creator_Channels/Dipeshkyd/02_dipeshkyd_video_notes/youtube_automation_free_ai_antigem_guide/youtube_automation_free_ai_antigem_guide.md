@@ -1,6 +1,6 @@
 # 🎬 YouTube Automation with FREE AI | Script to Auto-Upload (Full Guide)
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/youtube_automation_free_ai_antigem_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/youtube_automation_free_ai_antigem_guide.md)
 
 
 | Metadata | Details |

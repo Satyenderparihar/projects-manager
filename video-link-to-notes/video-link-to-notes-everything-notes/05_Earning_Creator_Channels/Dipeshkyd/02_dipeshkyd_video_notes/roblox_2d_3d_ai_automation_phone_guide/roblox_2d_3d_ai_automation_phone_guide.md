@@ -1,6 +1,6 @@
 # 📱 My Phone Just Made a Full 2D/3D Roblox Video by AI Automation (Antigravity + Google Flow — Full Guide)
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/roblox_2d_3d_ai_automation_phone_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/roblox_2d_3d_ai_automation_phone_guide.md)
 
 
 | Metadata | Details |

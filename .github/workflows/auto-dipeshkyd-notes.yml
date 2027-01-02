@@ -57,7 +57,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd
+          git add video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd
           if git diff --cached --quiet; then
             echo "No new guide files staged."
             exit 0

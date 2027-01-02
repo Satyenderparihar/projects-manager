@@ -1085,7 +1085,7 @@ def _gh_api_json(endpoint: str, method: str = "GET", payload: Optional[dict[str,
 
 
 DEDICATED_CREATORS: dict[str, dict[str, Any]] = {
-    "Dipeshkyd": {
+    "05_Earning_Creator_Channels/Dipeshkyd": {
         "title": "🎬 Dipeshkyd — AI Automation & Documentary Series",
         "channel_link": "[Dipeshkyd](https://www.youtube.com/@Dipeshkyd)",
         "handle": "`@Dipeshkyd`",
@@ -1211,10 +1211,10 @@ def _extract_upload_date(md_text: str) -> tuple[str, str]:
 
 
 CREATOR_NOTES_SUBDIR: dict[str, str] = {
-    "Dipeshkyd": "02_dipeshkyd_video_notes",
+    "05_Earning_Creator_Channels/Dipeshkyd": "02_dipeshkyd_video_notes",
 }
 CREATOR_RESOURCE_HUB: dict[str, str] = {
-    "Dipeshkyd": "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools",
+    "05_Earning_Creator_Channels/Dipeshkyd": "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools",
 }
 
 
@@ -1460,12 +1460,12 @@ def _build_creator_readme_text(
         "",
         f"# {cfg['title']}",
         "",
-        f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)",
+        f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index]({'/' .join(['..'] * (creator_dir.count('/') + 1))}/README.md)",
     ]
-    if creator_dir == "Dipeshkyd":
+    if creator_dir == "05_Earning_Creator_Channels/Dipeshkyd":
         hub = CREATOR_RESOURCE_HUB[creator_dir]
         nsub = CREATOR_NOTES_SUBDIR[creator_dir]
-        kit_blog = _github_pages_guide_url(f"{GITHUB_ASSETS_SUBDIR}/Dipeshkyd/{hub}" if GITHUB_ASSETS_SUBDIR else f"Dipeshkyd/{hub}")
+        kit_blog = _github_pages_guide_url(f"{GITHUB_ASSETS_SUBDIR}/{creator_dir}/{hub}" if GITHUB_ASSETS_SUBDIR else f"{creator_dir}/{hub}")
         lines.extend([
             "",
             "## 📂 Clean Folder Layout",
@@ -1539,7 +1539,7 @@ def _build_master_readme_text(
     ded_total = sum(creator_counts.values())
     total = ded_total + len(parsed_other)
     counts_summary = " · ".join(
-        f"**{cdir}:** `{creator_counts.get(cdir, 0)}`" for cdir in DEDICATED_CREATORS
+        f"**{cdir.split('/')[-1]}:** `{creator_counts.get(cdir, 0)}`" for cdir in DEDICATED_CREATORS
     )
     lines = [
         "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
@@ -1702,7 +1702,7 @@ def fast_publish_bundle_to_github(
                             {"path": f"{c_sub}/README.md", "mode": "100644", "type": "blob", "sha": c_blob["sha"]}
                         )
 
-                other_folders = _list_dirs(base_sub) - set(DEDICATED_CREATORS.keys())
+                other_folders = _list_dirs(base_sub) - {k.split("/")[0] for k in DEDICATED_CREATORS.keys()}
                 if not creator_dir:
                     other_folders.add(safe_slug)
                 other_entries = [(s, f"{s}.md", _fetch_md_text(base_sub, s, "")) for s in sorted(other_folders)]
@@ -2391,7 +2391,7 @@ WATCHED_YT_CHANNELS: dict[str, dict[str, Any]] = {
         "name": "Dipeshkyd",
         "handle": "@Dipeshkyd",
         "url": "https://www.youtube.com/@Dipeshkyd",
-        "folder": "Dipeshkyd",
+        "folder": "05_Earning_Creator_Channels/Dipeshkyd",
         "seed_ids": {
             "lTsAdEYRyd8",
             "JzkQYCSm070",

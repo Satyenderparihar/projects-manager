@@ -35,7 +35,7 @@ AUTO_DETECT_AFTER = "2026-12-20"
 REPO = os.environ.get("GITHUB_REPOSITORY", "Satyenderparihar/projects-manager").strip()
 BRANCH = "main"
 NOTES_ROOT = Path("video-link-to-notes/video-link-to-notes-everything-notes")
-DIPESH_DIR = NOTES_ROOT / "Dipeshkyd"
+DIPESH_DIR = NOTES_ROOT / "05_Earning_Creator_Channels" / "Dipeshkyd"
 DIPESH_RESOURCE_HUB_NAME = "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools"
 DIPESH_NOTES_SUBDIR = "02_dipeshkyd_video_notes"
 DIPESH_NOTES_DIR = DIPESH_DIR / DIPESH_NOTES_SUBDIR
@@ -344,7 +344,7 @@ def generate_guide_with_gemini(
     gh_info: str,
 ) -> str:
     skill_text = SKILL_PATH.read_text(encoding="utf-8", errors="ignore") if SKILL_PATH.exists() else ""
-    raw_base = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/{NOTES_ROOT.as_posix()}/Dipeshkyd/{DIPESH_NOTES_SUBDIR}/{slug}/screenshots"
+    raw_base = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/{DIPESH_DIR.as_posix()}/{DIPESH_NOTES_SUBDIR}/{slug}/screenshots"
     shot_list = "\n".join(f"- `![{p.stem}]({raw_base}/{p.name})`" for p in shot_files)
 
     raw_date = str(info.get("upload_date") or "")
@@ -534,8 +534,8 @@ def main() -> int:
             rename_path = tf_path.with_name(f"{slug}.md")
             tf_path.rename(rename_path)
             tf_path = rename_path
-            blog_url = f"https://satyenderparihar.github.io/projects-manager/{NOTES_ROOT.as_posix()}/Dipeshkyd/{DIPESH_NOTES_SUBDIR}/{slug}/"
-            gh_url = f"https://github.com/{REPO}/blob/{BRANCH}/{NOTES_ROOT.as_posix()}/Dipeshkyd/{DIPESH_NOTES_SUBDIR}/{slug}/{slug}.md"
+            blog_url = f"https://satyenderparihar.github.io/projects-manager/{DIPESH_DIR.as_posix()}/{DIPESH_NOTES_SUBDIR}/{slug}/"
+            gh_url = f"https://github.com/{REPO}/blob/{BRANCH}/{DIPESH_DIR.as_posix()}/{DIPESH_NOTES_SUBDIR}/{slug}/{slug}.md"
             cap = (
                 f"🚀 Genius Trading Wallah · [Cloud Auto-YT @Dipeshkyd]\n"
                 f"📄 {slug}.md\n"

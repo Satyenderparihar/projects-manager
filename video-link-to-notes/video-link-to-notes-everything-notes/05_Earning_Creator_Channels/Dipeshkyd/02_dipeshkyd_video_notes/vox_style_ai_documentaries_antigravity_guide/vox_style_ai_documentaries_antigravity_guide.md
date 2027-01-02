@@ -1,6 +1,6 @@
 # 🎬 How I Make Vox Style AI Documentaries for FREE (Antigravity + Google Flow + Cartesia AI)
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/vox_style_ai_documentaries_antigravity_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/vox_style_ai_documentaries_antigravity_guide.md)
 
 
 > **Video Title:** How I Make Vox Style AI Documentaries for FREE (Antigravity) `#aiautomation #voxstyle #antigem #ai`

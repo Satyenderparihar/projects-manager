@@ -1,6 +1,6 @@
 # 📱 How I Run Antigravity for Facebook Automation on Android Phone (Antigravity + Flow) | Full Tutorial
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/facebook_automation_antigravity_android_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/facebook_automation_antigravity_android_guide.md)
 
 
 | Field | Details |

@@ -1,6 +1,6 @@
 # 🚀 Google Gemini 2026 Update: 4 Big AI Changes (Gemini 4 Argon, Universal Agent, MCP & Opus 5.5)
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/google_gemini_2026_4_big_updates_argon_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/05_Earning_Creator_Channels/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/google_gemini_2026_4_big_updates_argon_guide.md)
 
 
 > **Source Metadata**
