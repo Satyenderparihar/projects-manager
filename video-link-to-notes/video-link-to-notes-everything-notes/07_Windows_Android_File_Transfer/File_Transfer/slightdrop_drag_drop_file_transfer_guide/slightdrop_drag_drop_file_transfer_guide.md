@@ -73,7 +73,7 @@ flowchart LR
   2. 📱 Android पर **`Nearby PCs`** खोलकर Windows PC के साथ pair करें और दोनों devices पर **`Bubble Drop`** permission allow करें।
 
 
-![Slightdrop Bubble Share Mobile Shelf](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/slightdrop_drag_drop_file_transfer_guide/screenshots/scene_01_mobile_bubble_share.jpg)
+![Slightdrop Bubble Share Mobile Shelf](screenshots/scene_01_mobile_bubble_share.jpg)
 
 
 ---
@@ -85,7 +85,7 @@ flowchart LR
 - 🛠️ **कैसे इस्तेमाल करें:** किसी भी file/photo tile को press & hold करें, screen के बाएँ या दाएँ किनारे ले जाकर छोड़ दें — वापस बीच में खींचने पर transfer cancel हो जाता है।
 
 
-![Drag and Drop Photo Transfer on Windows PC](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/slightdrop_drag_drop_file_transfer_guide/screenshots/scene_02_drag_drop_photo_pc.jpg)
+![Drag and Drop Photo Transfer on Windows PC](screenshots/scene_02_drag_drop_photo_pc.jpg)
 
 
 ---
@@ -97,7 +97,7 @@ flowchart LR
 - 🛠️ **कैसे इस्तेमाल करें:** बड़ी videos या whole folders भेजने के लिए `Photos` की जगह `Files` या `Folder` tab से भी selection कर के वही drag-to-edge gesture दोहराएँ।
 
 
-![Live Video Transfer Speed and Progress Pill](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/slightdrop_drag_drop_file_transfer_guide/screenshots/scene_03_video_transfer_speed.jpg)
+![Live Video Transfer Speed and Progress Pill](screenshots/scene_03_video_transfer_speed.jpg)
 
 
 ---
@@ -111,10 +111,10 @@ flowchart LR
 - 🛠️ **कैसे इस्तेमाल करें:** Website पर **Pick a pair** में अपने दोनों devices चुनें ताकि आपको exact setup steps मिल जाएँ (जैसे Android ↔ Windows native pairing या Windows ↔ iPhone browser pairing)।
 
 
-![Slightdrop Official Website Hero](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/slightdrop_drag_drop_file_transfer_guide/screenshots/scene_04_slightdrop_website_hero.jpg)
+![Slightdrop Official Website Hero](screenshots/scene_04_slightdrop_website_hero.jpg)
 
 
-![Pick a Pair Cross-Platform Selector](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/slightdrop_drag_drop_file_transfer_guide/screenshots/scene_05_pick_a_pair_platforms.jpg)
+![Pick a Pair Cross-Platform Selector](screenshots/scene_05_pick_a_pair_platforms.jpg)
 
 
 ---
@@ -132,13 +132,13 @@ flowchart LR
 - 🛠️ **कैसे इस्तेमाल करें:** अपने PC और phone के हिसाब से सीधा installer download करें, या download से पहले **`EXE & APK checksums`** / **`Mac checksum`** link से hash verify करें।
 
 
-![Slightdrop Lightweight App Size 1.37 MB](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/slightdrop_drag_drop_file_transfer_guide/screenshots/scene_06_lightweight_app_size.jpg)
+![Slightdrop Lightweight App Size 1.37 MB](screenshots/scene_06_lightweight_app_size.jpg)
 
 
-![Get Slightdrop Windows EXE Android APK Mac DMG](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/slightdrop_drag_drop_file_transfer_guide/screenshots/scene_07_download_exe_apk_dmg.jpg)
+![Get Slightdrop Windows EXE Android APK Mac DMG](screenshots/scene_07_download_exe_apk_dmg.jpg)
 
 
-![Get Slightdrop iPhone Safari Web App Option](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/slightdrop_drag_drop_file_transfer_guide/screenshots/scene_08_iphone_web_app.jpg)
+![Get Slightdrop iPhone Safari Web App Option](screenshots/scene_08_iphone_web_app.jpg)
 
 
 ---

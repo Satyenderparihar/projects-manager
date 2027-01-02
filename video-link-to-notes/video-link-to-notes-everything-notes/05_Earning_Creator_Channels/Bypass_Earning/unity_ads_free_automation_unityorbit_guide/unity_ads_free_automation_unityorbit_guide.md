@@ -87,7 +87,7 @@ flowchart LR
 ### 🚀 Chapter 01: Intro & Free Automation Setup Overview ([00:00 – 00:42](https://youtu.be/pOxS7J91IM0?t=0))
 
 
-![Intro & Free Automation Setup Overview](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_01_intro_overview.jpg)
+![Intro & Free Automation Setup Overview](screenshots/scene_01_intro_overview.jpg)
 
 
 - 🗣️ **वक्ता ने क्या कहा (Spoken Content):** यह क्रिएटर का बिल्कुल नया YouTube चैनल और पहला वीडियो है। क्रिएटर बताते हैं कि वे एक पूरा फ्री Android automation setup दिखाने जा रहे हैं जिसमें Unity Ads के लिए Auto IP Rotation व पूरा configuration शामिल है। उन्होंने वीडियो को Like, Comment और Share करने का अनुरोध किया ताकि आगे और भी फ़्री APKs पब्लिक किए जा सकें। APK का डाउनलोड लिंक वीडियो के अंत में बताया गया है।
@@ -101,13 +101,13 @@ flowchart LR
 ### 🧩 Chapter 02: Orbital App Preview — Coming Soon ([00:42 – 01:30](https://youtu.be/pOxS7J91IM0?t=42))
 
 
-![Two Apps on Home Screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_02_two_apps_screen.jpg)
+![Two Apps on Home Screen](screenshots/scene_02_two_apps_screen.jpg)
 
 
 - 🗣️ **वक्ता ने क्या कहा:** पहले ऐप का नाम **Orbital** है। YouTube पर लोग AdSense और Direct Link bypass automation के लिए अलग-अलग ऐप्स दिखाते हैं, लेकिन इस अकेले ऐप में AdSense, Direct Links और Normal Website Ads के लिए एडवांस्ड वर्कफ़्लोज़ पहले से बने हुए हैं — जैसे **Smart Browse**, **Scroll + Refresh**, और **Auto Agent Flow**। पहले यह थोड़ा धीमा था, अब इसे काफी तेज़ व एडवांस्ड कर दिया गया है। इसका APK और डेडिकेटेड वीडियो बहुत जल्द पब्लिक होगा।
 
 
-![Orbital App Built-in Workflows UI](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_03_orbital_workflows.jpg)
+![Orbital App Built-in Workflows UI](screenshots/scene_03_orbital_workflows.jpg)
 
 
 - 👀 **स्क्रीन पर दिखे Orbital App के Exact UI Details:**
@@ -127,13 +127,13 @@ flowchart LR
 ### 📊 Chapter 03: UnityOrbit Dashboard & `AD_LOAD / TIMEOUT` Logic ([01:30 – 02:24](https://youtu.be/pOxS7J91IM0?t=90))
 
 
-![UnityOrbit Main Dashboard](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_04_unityorbit_dashboard.jpg)
+![UnityOrbit Main Dashboard](screenshots/scene_04_unityorbit_dashboard.jpg)
 
 
 - 🗣️ **वक्ता ने क्या कहा:** पहले Unity Ads में सामान्य तरीके से self-click चलता था, लेकिन अब नॉर्मल तरीके से करने पर अकाउंट तुरंत बंद हो जाता है। उसी समस्या को हल करने के लिए **UnityOrbit** बनाया गया है (फ़्री APK)। डैशबोर्ड पर ऊपर **LIVE ADS** और **Test Mode OFF** दिखता है। अगर आपको **`TIMEOUT`** एरर दिखे, तो घबराने की बात नहीं — यह कोई बग नहीं है। Unity Ads सिस्टम में आप तुरंत बैक-टू-बैक ads नहीं देख सकते; एक ad पूरा होने के बाद थोड़ा इंतज़ार करना पड़ता है, तब अगला ad लोड होता है।
 
 
-![UnityOrbit Stats & Timeout Example](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_05_timeout_completed_stats.jpg)
+![UnityOrbit Stats & Timeout Example](screenshots/scene_05_timeout_completed_stats.jpg)
 
 
 - 👀 **स्क्रीन पर दिखे Dashboard के Exact Elements:**
@@ -156,7 +156,7 @@ flowchart LR
 ### ⚙️ Chapter 04: Unity Ads Settings (`Game ID`, `Rotate Placement` & `Sessions = 0`) ([02:24 – 03:21](https://youtu.be/pOxS7J91IM0?t=144))
 
 
-![Unity Ads Settings Game ID & Rotate Placement](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_06_settings_game_id.jpg)
+![Unity Ads Settings Game ID & Rotate Placement](screenshots/scene_06_settings_game_id.jpg)
 
 
 - 🗣️ **वक्ता ने क्या कहा:** `Settings` टैब में केवल 2–3 ज़रूरी चीजें बदलनी हैं:
@@ -167,10 +167,10 @@ flowchart LR
   5. **सबसे ज़रूरी सेटिंग:** `Pacing & isolation` के अंदर **`Sessions (0 = ∞)`** बॉक्स को **`0`** पर रखें — वरना 5 session के बाद ऑटोमेशन अपने-आप बंद हो जाएगा!
 
 
-![Pacing & Isolation Default Values](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_07_rotate_placement.jpg)
+![Pacing & Isolation Default Values](screenshots/scene_07_rotate_placement.jpg)
 
 
-![Settings Summary with Sessions = 0](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_08_pacing_sessions_zero.jpg)
+![Settings Summary with Sessions = 0](screenshots/scene_08_pacing_sessions_zero.jpg)
 
 
 - 👀 **स्क्रीन पर दिखे Settings टैब के सभी Exact Default Values:**
@@ -203,7 +203,7 @@ flowchart LR
 ### 🌐 Chapter 05: Free Residential Proxy Options (`Webshare` & `FusionProxy` 1 GB Trial) ([03:21 – 04:15](https://youtu.be/pOxS7J91IM0?t=201))
 
 
-![UnityOrbit Network Tab](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_09_network_tab.jpg)
+![UnityOrbit Network Tab](screenshots/scene_09_network_tab.jpg)
 
 
 - 🗣️ **वक्ता ने क्या कहा:** Settings सेव करने के बाद **Network** टैब में जाएँ। यहाँ Residential Proxy लगाना **अनिवार्य (Mandatory)** है — बिना प्रॉक्सी के यह ऐप नहीं चलेगा। क्रिएटर दो फ्री विकल्प बताते हैं:
@@ -211,10 +211,10 @@ flowchart LR
   - **Option B — FusionProxy ([fusionproxy.net](https://fusionproxy.net)):** नए यूज़र्स को **7 दिन का 1 GB Residential Proxy Free Trial** मिल रहा है। ब्राउज़र में FusionProxy सर्च करके साइट खोलें। ट्रायल लेने के लिए एक **card** की ज़रूरत होती है (वेरिफिकेशन के लिए कि आप ह्यूमन हैं), फिर 1 GB प्रॉक्सी मिल जाता है। डैशबोर्ड पर आप बचा हुआ डेटा देख सकते हैं (जैसे वीडियो में लगभग `666 MB` / `0.70 GB` बचा हुआ दिखा)।
 
 
-![FusionProxy Landing Page 1GB Free Trial](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_10_fusionproxy_trial.jpg)
+![FusionProxy Landing Page 1GB Free Trial](screenshots/scene_10_fusionproxy_trial.jpg)
 
 
-![FusionProxy Dashboard Remaining Bandwidth](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_11_fusionproxy_dashboard.jpg)
+![FusionProxy Dashboard Remaining Bandwidth](screenshots/scene_11_fusionproxy_dashboard.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिख रहा है:**
@@ -231,7 +231,7 @@ flowchart LR
 ### 🌍 Chapter 06: FusionProxy Endpoint Generator (Multi-Country + Rotating Mode) ([04:15 – 04:57](https://youtu.be/pOxS7J91IM0?t=255))
 
 
-![FusionProxy Three-Dot Menu](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_12_fusionproxy_menu.jpg)
+![FusionProxy Three-Dot Menu](screenshots/scene_12_fusionproxy_menu.jpg)
 
 
 - 🗣️ **वक्ता ने क्या कहा:** प्रॉक्सी जनरेट करने के लिए:
@@ -242,10 +242,10 @@ flowchart LR
   5. **Format:** `hostname:port:username:password` चुनें और **Generate proxies** पर टैप करें।
 
 
-![FusionProxy Country Targeting Dropdown](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_13_country_targeting.jpg)
+![FusionProxy Country Targeting Dropdown](screenshots/scene_13_country_targeting.jpg)
 
 
-![FusionProxy Connection Info & Format Selector](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_14_rotating_format_generator.jpg)
+![FusionProxy Connection Info & Format Selector](screenshots/scene_14_rotating_format_generator.jpg)
 
 
 - 👀 **स्क्रीन पर दिखे Proxy Connection Fields:**
@@ -261,7 +261,7 @@ flowchart LR
 ### 📋 Chapter 07: Copy & Paste Host, Port, Username & Password Setup ([04:57 – 05:34](https://youtu.be/pOxS7J91IM0?t=297))
 
 
-![Split Proxy Line by Colon](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_15_proxy_host_port.jpg)
+![Split Proxy Line by Colon](screenshots/scene_15_proxy_host_port.jpg)
 
 
 - 🗣️ **वक्ता ने क्या कहा:** जनरेट हुई प्रॉक्सी लिस्ट (Quantity: `10`) में से कोई भी एक लाइन चुनें और कोलन (`:`) से अलग हुए 4 हिस्सों को **UnityOrbit → Network Tab** में ऐसे पेस्ट करें:
@@ -272,7 +272,7 @@ flowchart LR
   5. इसके बाद ऊपर के toggles जांचें और **`Save route`** दबाएँ।
 
 
-![UnityOrbit Network Tab Toggles & Save Route](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_16_proxy_toggles_save.jpg)
+![UnityOrbit Network Tab Toggles & Save Route](screenshots/scene_16_proxy_toggles_save.jpg)
 
 
 - 👀 **स्क्रीन पर दिखे Network Tab के सभी 4 ज़रूरी Toggles (`scene_16` में कैप्चर):**
@@ -292,19 +292,19 @@ flowchart LR
 ### ✅ Chapter 08: Test Connection, Auto-Run & Environment Cleanup ([05:34 – 06:38](https://youtu.be/pOxS7J91IM0?t=334))
 
 
-![Network Tab Current Route Card](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_16b_current_route_top.jpg)
+![Network Tab Current Route Card](screenshots/scene_16b_current_route_top.jpg)
 
 
 - 🗣️ **वक्ता ने क्या कहा:** प्रॉक्सी सेव करने के बाद सबसे पहले **`Test connection`** बटन पर क्लिक करें। अगर पहली बार कोई एरर आए तो घबराएँ नहीं — बस एक बार और टैप करें, तुरंत नया IP कनेक्ट होकर आ जाएगा। वेरिफ़िकेशन के बाद **`Dashboard`** पर जाकर **`Start auto run (∞)`** पर क्लिक कर दें और ऐप को बैकग्राउंड में चलने दें। हर session पूरा होने पर **Environment Cleanup** ऑटोमैटिकली सारी cookies, cache, WebStorage और Unity HTTP cache डिलीट कर देता है, और नए session में नया device profile (जैसे **`OPPO PGFM10`**) व नया residential IP रोटेट होकर आता है। जब तक आपका 1 GB डेटा चलता रहेगा, यह साइकिल चलता रहेगा।
 
 
-![Residential Network Verified & IP Changed](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_17_test_connection_verified.jpg)
+![Residential Network Verified & IP Changed](screenshots/scene_17_test_connection_verified.jpg)
 
 
-![Environment Cleanup & WebView Probe Pass](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_18_environment_cleanup.jpg)
+![Environment Cleanup & WebView Probe Pass](screenshots/scene_18_environment_cleanup.jpg)
 
 
-![Active Device Profile Rotation OPPO PGFM10](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_19_device_profile_rotation.jpg)
+![Active Device Profile Rotation OPPO PGFM10](screenshots/scene_19_device_profile_rotation.jpg)
 
 
 - 👀 **स्क्रीन पर दिखे Live Verification & Cleanup Logs:**
@@ -326,10 +326,10 @@ flowchart LR
 ### 🛡️ Chapter 09: Safety Rules (`$4–$6/Day` Limit) & Free Telegram Download ([06:38 – 07:58](https://youtu.be/pOxS7J91IM0?t=398))
 
 
-![Safety Rules $4-$6 per Day Limit](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_20_safety_rules_limit.jpg)
+![Safety Rules $4-$6 per Day Limit](screenshots/scene_20_safety_rules_limit.jpg)
 
 
-![Telegram Channel Download Link @orbitaloofficial](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/unity_ads_free_automation_unityorbit_guide/screenshots/scene_21_telegram_download_link.jpg)
+![Telegram Channel Download Link @orbitaloofficial](screenshots/scene_21_telegram_download_link.jpg)
 
 
 - 🗣️ **वक्ता ने क्या कहा:**

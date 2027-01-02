@@ -79,13 +79,13 @@ flowchart LR
 - 💡 **क्यों खास है:** सामान्यतः इसके लिए अलग-अलग apps (Synergy/ShareMouse, Microsoft Phone Link, AirDrop, LocalSend, Camo/DroidCam, Duet Display) लगाने पड़ते हैं। TwinDesk इन सबको **एक ही free open-source app** में मिला देता है।
 
 
-![All Devices One Desk — Windows, macOS & Phone with 1 Mouse](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_01_intro_all_devices.jpg)
+![All Devices One Desk — Windows, macOS & Phone with 1 Mouse](screenshots/scene_01_intro_all_devices.jpg)
 
 
-![Incoming Phone Call Answered Directly on Windows PC](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_02_phone_call_on_pc.jpg)
+![Incoming Phone Call Answered Directly on Windows PC](screenshots/scene_02_phone_call_on_pc.jpg)
 
 
-![No Account, No Cloud, No Paid App](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_03_no_account_cloud_paid.jpg)
+![No Account, No Cloud, No Paid App](screenshots/scene_03_no_account_cloud_paid.jpg)
 
 
 ---
@@ -102,10 +102,10 @@ flowchart LR
   - **Supported OS Versions (Official README):** macOS `13+`, Windows `10/11`, Linux `X11 & Wayland`, Android `10+` (`11+` wireless debugging features के लिए), iOS/iPadOS `16+`, और कोई भी modern Web Browser।
 
 
-![Meet TwinDesk — InukaAsith/TwinDesk 7,200+ Stars Trending on GitHub](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_04_twindesk_github_stars.jpg)
+![Meet TwinDesk — InukaAsith/TwinDesk 7,200+ Stars Trending on GitHub](screenshots/scene_04_twindesk_github_stars.jpg)
 
 
-![TwinDesk Five Platforms — Windows, macOS, Linux, Android, iPhone](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_05_five_platforms_unified.jpg)
+![TwinDesk Five Platforms — Windows, macOS, Linux, Android, iPhone](screenshots/scene_05_five_platforms_unified.jpg)
 
 
 > 💡 **TIP:** 
@@ -135,13 +135,13 @@ flowchart LR
     - **File Shelf:** Drag करते समय file को थोड़ा shake करें और Shelf खुल जाएगी!
 
 
-![Glide, Drag & Paste — PC to Mac Live Control with Keyboard](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_06_glide_cursor_keyboard.jpg)
+![Glide, Drag & Paste — PC to Mac Live Control with Keyboard](screenshots/scene_06_glide_cursor_keyboard.jpg)
 
 
-![Drag and Drop Files Across Screen Edge](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_06b_drag_drop_file.jpg)
+![Drag and Drop Files Across Screen Edge](screenshots/scene_06b_drag_drop_file.jpg)
 
 
-![Shared Clipboard Ctrl+C to Cmd+V — 1.4 ms Super Fast](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_07_clipboard_speed.jpg)
+![Shared Clipboard Ctrl+C to Cmd+V — 1.4 ms Super Fast](screenshots/scene_07_clipboard_speed.jpg)
 
 
 > ℹ️ **NOTE:** 
@@ -168,16 +168,16 @@ flowchart LR
     4. *(Recommended)* Safari में **Share › Add to Home Screen** करें ताकि यह app की तरह खुले और Web Push notifications भी मिलें।
 
 
-![Calls and SMS Answered Directly on PC](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_08_calls_sms_on_pc.jpg)
+![Calls and SMS Answered Directly on PC](screenshots/scene_08_calls_sms_on_pc.jpg)
 
 
-![Live Webcam 1080p60 for Zoom and Google Meet](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_09_live_webcam_zoom_meet.jpg)
+![Live Webcam 1080p60 for Zoom and Google Meet](screenshots/scene_09_live_webcam_zoom_meet.jpg)
 
 
-![Tablet as Extended Display 2 (60Hz) Second Monitor](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_10_tablet_second_monitor.jpg)
+![Tablet as Extended Display 2 (60Hz) Second Monitor](screenshots/scene_10_tablet_second_monitor.jpg)
 
 
-![iPhone No App Install — Safari twindesk.local Instant QR Pair](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_11_iphone_twindesk_local_qr.jpg)
+![iPhone No App Install — Safari twindesk.local Instant QR Pair](screenshots/scene_11_iphone_twindesk_local_qr.jpg)
 
 
 > ❗ **IMPORTANT:** 
@@ -203,7 +203,7 @@ flowchart LR
 - 🔐 **Privacy Guarantee (Official README):** Zero accounts, zero telemetry, zero cloud relay। केवल आपके द्वारा pair किए गए devices ही सीधे बात करते हैं। गलत pairing code guess करने वाले address को lock out कर दिया जाता है। एकमात्र internet request GitHub releases पर update check है, जिसे आप Settings में बंद भी कर सकते हैं।
 
 
-![100% Local & Free — Wi-Fi Direct, USB Cable, Bluetooth, Encrypted, GPL-3.0](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_12_local_encrypted_free_gpl.jpg)
+![100% Local & Free — Wi-Fi Direct, USB Cable, Bluetooth, Encrypted, GPL-3.0](screenshots/scene_12_local_encrypted_free_gpl.jpg)
 
 
 ---
@@ -214,7 +214,7 @@ flowchart LR
 - 👀 **स्क्रीन पर क्या दिखता है:** Instagram profile **`techout_01`** (`TechOut`, 142 posts, 100K followers), Bio में clickable link pill **`linktr.ee/techout_01 · TwinDesk`**, Follow & Message buttons, और नीचे TechOut की बाकी open-source PC tools वाली Reels।
 
 
-![TechOut Instagram Profile and Linktree Bio Link for TwinDesk](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/twindesk_one_mouse_every_screen_guide/screenshots/scene_13_creator_bio_link.jpg)
+![TechOut Instagram Profile and Linktree Bio Link for TwinDesk](screenshots/scene_13_creator_bio_link.jpg)
 
 
 ---

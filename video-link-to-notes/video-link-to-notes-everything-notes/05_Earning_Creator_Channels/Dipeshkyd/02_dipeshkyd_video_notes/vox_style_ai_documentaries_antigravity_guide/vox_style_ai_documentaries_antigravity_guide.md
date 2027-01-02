@@ -107,10 +107,10 @@ flowchart LR
 - 🗣️ **वक्ता ने क्या कहा:** *"ये वीडियोस मैंने completely automatic with the help of Antigravity से बनाया है... आज के इस tutorial के अंदर पूरी Vox style को ही crack करने वाले हैं और ये पूरी वीडियो को आज हम live proof बनाने वाले हैं with the help of Nano Banana 3."*
 
 
-![Live proof Balen Shah UN General Assembly monochrome Vox documentary](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_01_intro_balen_proof.jpg)
+![Live proof Balen Shah UN General Assembly monochrome Vox documentary](screenshots/scene_01_intro_balen_proof.jpg)
 
 
-![Ye poori video live proof split showcase](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_02_vox_style_intro.jpg)
+![Ye poori video live proof split showcase](screenshots/scene_02_vox_style_intro.jpg)
 
 
 ---
@@ -132,10 +132,10 @@ flowchart LR
   *(वक्ता के अनुसार पूरा प्रॉम्प्ट था: `"install all skill latest feature without missing anything"`)*
 
 
-![AntiGem Google account connected and DeepX Flow Bridge status](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_03_google_connected.jpg)
+![AntiGem Google account connected and DeepX Flow Bridge status](screenshots/scene_03_google_connected.jpg)
 
 
-![Typing /plu:2d-video-editing-studio install in AntiGem](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_04_plu_install_skill.jpg)
+![Typing /plu:2d-video-editing-studio install in AntiGem](screenshots/scene_04_plu_install_skill.jpg)
 
 
 > ℹ️ **NOTE:** 
@@ -167,10 +167,10 @@ flowchart LR
   6. **Asset Generator:** **`Smart Hybrid (Google Flow + Anti-Gravity Loop)`**
 
 
-![Ratan Tata install checks passing and 4 reference photos attached](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_05_demo1_tata_prompt.jpg)
+![Ratan Tata install checks passing and 4 reference photos attached](screenshots/scene_05_demo1_tata_prompt.jpg)
 
 
-![Antigravity 6 interactive intake questions for Ratan Tata video](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_06_intake_questions.jpg)
+![Antigravity 6 interactive intake questions for Ratan Tata video](screenshots/scene_06_intake_questions.jpg)
 
 
 ---
@@ -187,13 +187,13 @@ flowchart LR
   - अगर बल्क में या बहुत लंबे वीडियो बनाने हों, तो **Google AI Studio** (Free & Unlimited, Part 1 में कवर) इस्तेमाल करें या एक से ज़्यादा ईमेल अकाउंट से कोटा मैनेज करें।
 
 
-![Cartesia AI Dashboard Get API key button](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_07_cartesia_free_credits.jpg)
+![Cartesia AI Dashboard Get API key button](screenshots/scene_07_cartesia_free_credits.jpg)
 
 
-![Cartesia AI natural humanized Hindi voices selector](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_08_cartesia_hindi_voices.jpg)
+![Cartesia AI natural humanized Hindi voices selector](screenshots/scene_08_cartesia_hindi_voices.jpg)
 
 
-![Google AI Studio tip for bulk long videos](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_09_google_ai_studio_tip.jpg)
+![Google AI Studio tip for bulk long videos](screenshots/scene_09_google_ai_studio_tip.jpg)
 
 
 > ⚠️ **WARNING:** 
@@ -211,19 +211,19 @@ flowchart LR
   - *(आधिकारिक `deepx-google-flow v1.3.1` SKILL.md के अनुसार लाइव कोटा कैस्केड: **`Nano Banana 3 → Nano Banana 2.1 → Nano Banana 2 Lite`**, जहाँ legacy नाम `Nano Banana Pro` स्वतः `2.1` पर मैप होता है।)*
 
 
-![Antigravity submitted preferences and custom Python loop start](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_10_antigravity_python_loop.jpg)
+![Antigravity submitted preferences and custom Python loop start](screenshots/scene_10_antigravity_python_loop.jpg)
 
 
-![Google Flow MCP generating 8 images in parallel](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_11_flow_mcp_running.jpg)
+![Google Flow MCP generating 8 images in parallel](screenshots/scene_11_flow_mcp_running.jpg)
 
 
-![Side-by-side dual engine: Google Flow horizons and AntiGem Ratan Tata cutouts on magenta background](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_12_dual_engine_side_by_side.jpg)
+![Side-by-side dual engine: Google Flow horizons and AntiGem Ratan Tata cutouts on magenta background](screenshots/scene_12_dual_engine_side_by_side.jpg)
 
 
-![Sub-agent generating 40-year-old Ratan Tata portrait on #FF00FF chroma key](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_13_subagents_generating.jpg)
+![Sub-agent generating 40-year-old Ratan Tata portrait on #FF00FF chroma key](screenshots/scene_13_subagents_generating.jpg)
 
 
-![Sub-agents queue running and auto-fallback Nano Banana 3 to 2.1 to Pro](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_14_nano_banana_fallback.jpg)
+![Sub-agents queue running and auto-fallback Nano Banana 3 to 2.1 to Pro](screenshots/scene_14_nano_banana_fallback.jpg)
 
 
 ---
@@ -239,13 +239,13 @@ flowchart LR
     - `00:58` (finale): संस्कृत श्लोक *"धर्मो रक्षति रक्षितः"* + `RATAN NAVAL TATA` lower-third
 
 
-![Demo 1 Ratan Tata intro with crisp Devanagari headline](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_15a_demo1_tata_intro.jpg)
+![Demo 1 Ratan Tata intro with crisp Devanagari headline](screenshots/scene_15a_demo1_tata_intro.jpg)
 
 
-![Demo 1 Jamshedpur blast furnace scene with typewriter cutout](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_15_demo1_tata_jamshedpur.jpg)
+![Demo 1 Jamshedpur blast furnace scene with typewriter cutout](screenshots/scene_15_demo1_tata_jamshedpur.jpg)
 
 
-![Demo 1 Detroit 1999 Indica Crisis scene (showing Big Ben background mismatch)](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_16_demo1_tata_ford_jaguar.jpg)
+![Demo 1 Detroit 1999 Indica Crisis scene (showing Big Ben background mismatch)](screenshots/scene_16_demo1_tata_ford_jaguar.jpg)
 
 
 > ❗ **IMPORTANT:** 
@@ -304,22 +304,22 @@ flowchart LR
    *(अंदर वक्ता ने Bonus रूप में फ्री **2D Finance Automation Skill** भी मेन्शन किया — मोबाइल पर बनाने के लिए [यह वीडियो](https://youtu.be/JzkQYCSm070?si=xTnXGCf3nccvj_l4) देखें।)*
 
 
-![Wikipedia page for Balen Shah used for factual research](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_17_demo2_balen_wikipedia.jpg)
+![Wikipedia page for Balen Shah used for factual research](screenshots/scene_17_demo2_balen_wikipedia.jpg)
 
 
-![Gemini prompt converting Wikipedia facts into short biography script](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_18_demo2_gemini_script.jpg)
+![Gemini prompt converting Wikipedia facts into short biography script](screenshots/scene_18_demo2_gemini_script.jpg)
 
 
-![Asking Gemini for Vox black and white style editing rules](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_19_demo2_bw_vox_prompt.jpg)
+![Asking Gemini for Vox black and white style editing rules](screenshots/scene_19_demo2_bw_vox_prompt.jpg)
 
 
-![Gemini Newsprint Grade #171717/#EBE8E2, Torn Paper Edges, and 4-6s Hold rules](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_19b_demo2_gemini_vox_output.jpg)
+![Gemini Newsprint Grade #171717/#EBE8E2, Torn Paper Edges, and 4-6s Hold rules](screenshots/scene_19b_demo2_gemini_vox_output.jpg)
 
 
-![Pinterest search with Less AI filter for real Balen Shah face reference photos](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_20_demo2_pinterest_refs.jpg)
+![Pinterest search with Less AI filter for real Balen Shah face reference photos](screenshots/scene_20_demo2_pinterest_refs.jpg)
 
 
-![Pasting Gemini script and Vox editing blueprint into AntiGem with real photos attached](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_20b_demo2_antigem_prompt.jpg)
+![Pasting Gemini script and Vox editing blueprint into AntiGem with real photos attached](screenshots/scene_20b_demo2_antigem_prompt.jpg)
 
 
 ---
@@ -332,16 +332,16 @@ flowchart LR
   - **100-Point Reform Agenda (`11:15`):** 4-कॉलम वाला शानदार इन्फ़ोग्राफ़िक: `01 // SWEARING-IN` → `02 // CABINET TRIM (22 → 18)` → `03 // PAYROLL REFORM (15-DAY PAYROLL CYCLE)` → `04 // DELHI STATE VISIT (Kathmandu → Delhi dotted flight path)`!
 
 
-![Balen Shah 12-beat QC contact sheet and Demo 1 JLR $2.3B comparison](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_20c_demo2_contact_sheet.jpg)
+![Balen Shah 12-beat QC contact sheet and Demo 1 JLR $2.3B comparison](screenshots/scene_20c_demo2_contact_sheet.jpg)
 
 
-![Balen Shah monochrome Vox UN General Assembly scene](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_21_demo2_balen_un_bw.jpg)
+![Balen Shah monochrome Vox UN General Assembly scene](screenshots/scene_21_demo2_balen_un_bw.jpg)
 
 
-![Balen Shah Kathmandu Mayor 2022 +23,000 vote margin map scene](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_22_demo2_balen_mayor_bw.jpg)
+![Balen Shah Kathmandu Mayor 2022 +23,000 vote margin map scene](screenshots/scene_22_demo2_balen_mayor_bw.jpg)
 
 
-![Balen Shah 4-column 100-Point Reform Agenda infographic](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_23_demo2_balen_pm_bw.jpg)
+![Balen Shah 4-column 100-Point Reform Agenda infographic](screenshots/scene_23_demo2_balen_pm_bw.jpg)
 
 
 ---
@@ -369,22 +369,22 @@ flowchart LR
 5. 📈 **YouTube Channel Strategy (`12:12`):** एक खुद के चैनल के लिए सबसे ज़्यादा ध्यान **Scripting** और **Background Music** पर दें। 2–3 टेस्ट वीडियो बनाकर जो स्टाइल परफ़ेक्ट लगे उसे "Lock" करें और फिर रोज़ उसी से ऑटोमैटिक वीडियो बनाएँ।
 
 
-![Warren Buffett Wikipedia citations pasted for Gemini research](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_24a_demo3_buffett_wikipedia.jpg)
+![Warren Buffett Wikipedia citations pasted for Gemini research](screenshots/scene_24a_demo3_buffett_wikipedia.jpg)
 
 
-![Gemini prompt switching Vox style from B&W to Full-Color](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_24_demo3_buffett_gemini_light.jpg)
+![Gemini prompt switching Vox style from B&W to Full-Color](screenshots/scene_24_demo3_buffett_gemini_light.jpg)
 
 
-![AntiGem building Warren Buffett project files with rohan voice](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_25a_silence_remover_chat.jpg)
+![AntiGem building Warren Buffett project files with rohan voice](screenshots/scene_25a_silence_remover_chat.jpg)
 
 
-![Visual QC passed on all 12 beats with 0.000% magenta bleed](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_25_silence_remover_tip.jpg)
+![Visual QC passed on all 12 beats with 0.000% magenta bleed](screenshots/scene_25_silence_remover_tip.jpg)
 
 
-![Auto 9:16 vertical draft before ratio fix](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_26b_demo3_916_vertical.jpg)
+![Auto 9:16 vertical draft before ratio fix](screenshots/scene_26b_demo3_916_vertical.jpg)
 
 
-![Ratio fix prompt converting 9:16 vertical to 16:9 widescreen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_26_ratio_fix_916_to_169.jpg)
+![Ratio fix prompt converting 9:16 vertical to 16:9 widescreen](screenshots/scene_26_ratio_fix_916_to_169.jpg)
 
 
 ---
@@ -397,19 +397,19 @@ flowchart LR
   - **The Unsealed 2026 Will (`15:52`):** 4-कॉलम वाला फाइनल चार्ट — `01 · OMAHA HQ STAFF ($100,000 bonus)` | `02 · ASTRID'S $100M TRUST (90/10 S&P 500 Donut Chart)` | `03 · GATES FOUNDATION ($47.9B / CUT OFF stamp)` | `04 · FAMILY TRUST VAULT ($156.9B, Howard · Susan · Peter, Dec 31, 2034)`!
 
 
-![Demo 3 Warren Buffett Omaha House $31,500 vs $157.5B fortune](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_27_demo3_buffett_omaha_color.jpg)
+![Demo 3 Warren Buffett Omaha House $31,500 vs $157.5B fortune](screenshots/scene_27_demo3_buffett_omaha_color.jpg)
 
 
-![Demo 3 animated train map from Harvard to Columbia to GEICO HQ](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_28_demo3_buffett_geico_color.jpg)
+![Demo 3 animated train map from Harvard to Columbia to GEICO HQ](screenshots/scene_28_demo3_buffett_geico_color.jpg)
 
 
-![Demo 3 2008 crisis New York Times Buy American op-ed card](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_29_demo3_buffett_2008_color.jpg)
+![Demo 3 2008 crisis New York Times Buy American op-ed card](screenshots/scene_29_demo3_buffett_2008_color.jpg)
 
 
-![Demo 3 Warren Buffett Last Will 3-card stage](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_30_demo3_buffett_will_color.jpg)
+![Demo 3 Warren Buffett Last Will 3-card stage](screenshots/scene_30_demo3_buffett_will_color.jpg)
 
 
-![Demo 3 Warren Buffett Last Will complete 4-column finale infographic](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/vox_style_ai_documentaries_antigravity_guide/screenshots/scene_30b_demo3_buffett_will_4cols.jpg)
+![Demo 3 Warren Buffett Last Will complete 4-column finale infographic](screenshots/scene_30b_demo3_buffett_will_4cols.jpg)
 
 
 > ℹ️ **NOTE:** 

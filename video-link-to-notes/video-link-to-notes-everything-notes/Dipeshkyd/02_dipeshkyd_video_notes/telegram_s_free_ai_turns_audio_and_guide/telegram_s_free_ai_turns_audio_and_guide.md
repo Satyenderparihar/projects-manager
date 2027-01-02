@@ -53,7 +53,7 @@ flowchart LR
 
 ### Step 1: Telegram AI Voice to Text Overview
 
-![scene_01_thumb](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/telegram_s_free_ai_turns_audio_and_guide/screenshots/scene_01_thumb.jpg)
+![scene_01_thumb](screenshots/scene_01_thumb.jpg)
 
 1. **New AI Capability**: Telegram ऐप में अब नेटिव ऑन-डिवाइस स्पीच रिकग्निशन (Speech Recognition) सपोर्ट आ चुका है।
 2. **Key Highlights**:

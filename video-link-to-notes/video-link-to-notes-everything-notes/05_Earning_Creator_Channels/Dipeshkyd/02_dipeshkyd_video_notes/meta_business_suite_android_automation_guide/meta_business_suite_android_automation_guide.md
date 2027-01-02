@@ -111,7 +111,7 @@ flowchart TD
 - 👀 **Screen पर क्या दिखता है:** `Motivational Docqueen` Facebook page का `Photos` tab जहाँ अलग-अलग visual art styles (cinematic ship, classical statue, futuristic train, jazz art, chalk diagram) वाले crisp quote posters automatically uploaded दिखते हैं।
 
 
-![Intro showcase showing automated quote posts on Motivational Docqueen Facebook Page](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_01_intro_hook.jpg)
+![Intro showcase showing automated quote posts on Motivational Docqueen Facebook Page](screenshots/scene_01_intro_hook.jpg)
 
 
 ---
@@ -133,10 +133,10 @@ flowchart TD
   3. Normal Android phone (`arm64`) के लिए बिना `-mapping`, बिना `-x86_64` और बिना `-chroot` वाली standard `AntiGem-vX.X.X.apk` download करें।
 
 
-![AntiGem GitHub Releases showing v1.2.1 discontinuation note and v2.0.1 Latest badge](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_03_antigem_releases.jpg)
+![AntiGem GitHub Releases showing v1.2.1 discontinuation note and v2.0.1 Latest badge](screenshots/scene_03_antigem_releases.jpg)
 
 
-![Assets list highlighting the correct AntiGem-v2.0.1.apk download with a red arrow](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_04_antigem_apk_files.jpg)
+![Assets list highlighting the correct AntiGem-v2.0.1.apk download with a red arrow](screenshots/scene_04_antigem_apk_files.jpg)
 
 
 > 💡 **TIP:** 
@@ -157,10 +157,10 @@ flowchart TD
     - Purple button: **`Install (~350 MB)`**
 
 
-![Google Play Protect screen before toggling off during sideload installation](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_05_play_protect_off.jpg)
+![Google Play Protect screen before toggling off during sideload installation](screenshots/scene_05_play_protect_off.jpg)
 
 
-![AntiGem Set up your Linux environment screen selecting Full environment (~350 MB) and Hugging Face mirror](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_06_full_env_select.jpg)
+![AntiGem Set up your Linux environment screen selecting Full environment (~350 MB) and Hugging Face mirror](screenshots/scene_06_full_env_select.jpg)
 
 
 ---
@@ -179,16 +179,16 @@ flowchart TD
   - **OpenCode CLI installer (Light Mode):** Installed **`OpenCode v2.3.2`** (`114 MB`, Checksum OK) at `/data/user/0/ai.antigem/files/home/.opencode/bin/opencode` → button **`Start OpenCode`**।
 
 
-![Choose your agents screen with Antigravity, Claude Code, and OpenCode checked](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_07_agent_picker.jpg)
+![Choose your agents screen with Antigravity, Claude Code, and OpenCode checked](screenshots/scene_07_agent_picker.jpg)
 
 
-![Antigravity account verification screen inside AntiGem New Chat](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_08_antigravity_login.jpg)
+![Antigravity account verification screen inside AntiGem New Chat](screenshots/scene_08_antigravity_login.jpg)
 
 
-![Claude Code sign-in and model settings sheet showing Effort levels and Thinking toggle](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_09_claude_code_login.jpg)
+![Claude Code sign-in and model settings sheet showing Effort levels and Thinking toggle](screenshots/scene_09_claude_code_login.jpg)
 
 
-![OpenCode CLI installation completed (v2.3.2, 114 MB) in Light Mode](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_10_light_mode_opencode.jpg)
+![OpenCode CLI installation completed (v2.3.2, 114 MB) in Light Mode](screenshots/scene_10_light_mode_opencode.jpg)
 
 
 ---
@@ -204,13 +204,13 @@ flowchart TD
   - **Agents Settings:** `Global context`, **`Agent memory & history`** (highlighted in red box!), `EGM · Elephant-Goldfish`, `Vibrate when a chat finishes`।
 
 
-![Agy Accounts mini app showing the Save this account prompt before switching](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_11_agy_account_app.jpg)
+![Agy Accounts mini app showing the Save this account prompt before switching](screenshots/scene_11_agy_account_app.jpg)
 
 
-![Agy Accounts with multiple saved Gmail accounts and one-tap Switch button](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_12_agy_multi_accounts.jpg)
+![Agy Accounts with multiple saved Gmail accounts and one-tap Switch button](screenshots/scene_12_agy_multi_accounts.jpg)
 
 
-![Agents settings highlighting Agent memory and history option](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_13_agent_memory_toggle.jpg)
+![Agents settings highlighting Agent memory and history option](screenshots/scene_13_agent_memory_toggle.jpg)
 
 
 > ⚠️ **WARNING:** 
@@ -224,7 +224,7 @@ flowchart TD
 - 👀 **Screen पर क्या दिखता है:** Built-in browser में `business.facebook.com` open है जहाँ **Motivational Docqueen** page (`Create post`, `Create ad`, `Create reel`, `Create story`, `To-do list`, `Draft posts`) cleanly loaded है।
 
 
-![AntiGem built-in browser showing Motivational Docqueen verified inside Meta Business Suite](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_15_meta_suite_verify.jpg)
+![AntiGem built-in browser showing Motivational Docqueen verified inside Meta Business Suite](screenshots/scene_15_meta_suite_verify.jpg)
 
 
 ---
@@ -247,10 +247,10 @@ flowchart TD
   3. Install **`DeepX Google Flow Studio`** + **`Meta Suite Page Management`** (और optional: `facebook-automation`, `2d-video-editing-studio`, `browser_skill`)।
 
 
-![Custom AntiGem Plugins screen showing legacy google-flow v2.1.0 plugin](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_16_custom_plugins_repo.jpg)
+![Custom AntiGem Plugins screen showing legacy google-flow v2.1.0 plugin](screenshots/scene_16_custom_plugins_repo.jpg)
 
 
-![Installed plugins from dipeshkrydv/antigem_plugins including 2d-video-editing-studio and deepx-google-flow](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_17_skills_installed.jpg)
+![Installed plugins from dipeshkrydv/antigem_plugins including 2d-video-editing-studio and deepx-google-flow](screenshots/scene_17_skills_installed.jpg)
 
 
 ---
@@ -267,13 +267,13 @@ flowchart TD
   - **Claude Code · MCP servers** dialog में **Custom AntiGem Plugin MCP** popup सभी 4 plugins और उनके exact tool/skill counts दिखाता है।
 
 
-![Antigravity MCP Servers screen showing Quick Presets and saved extension_deepx-google-flow toast](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_18_antigravity_mcp_servers.jpg)
+![Antigravity MCP Servers screen showing Quick Presets and saved extension_deepx-google-flow toast](screenshots/scene_18_antigravity_mcp_servers.jpg)
 
 
-![MCP Servers with Browser, Terminal, Notes & To-dos, and Jarvis added (8 servers, 385 tools)](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_19_plugin_dev_mcp.jpg)
+![MCP Servers with Browser, Terminal, Notes & To-dos, and Jarvis added (8 servers, 385 tools)](screenshots/scene_19_plugin_dev_mcp.jpg)
 
 
-![Claude Code MCP servers popup listing all 4 installed Custom AntiGem Plugins](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_20_claude_code_mcp.jpg)
+![Claude Code MCP servers popup listing all 4 installed Custom AntiGem Plugins](screenshots/scene_20_claude_code_mcp.jpg)
 
 
 ---
@@ -294,13 +294,13 @@ flowchart TD
     - 💡 **On-Screen Autopilot Tip:** *"open the Agent settings (gear icon) and set **Confirm before generating** to **Never**."*
 
 
-![Typing /plu: in Claude Code chat to open the installed Custom AntiGem Plugins menu](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_21_plu_popup_skills.jpg)
+![Typing /plu: in Claude Code chat to open the installed Custom AntiGem Plugins menu](screenshots/scene_21_plu_popup_skills.jpg)
 
 
-![Running /plu:deepx-google-flow install all feature inside chat](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_22_deepx_install_features.jpg)
+![Running /plu:deepx-google-flow install all feature inside chat](screenshots/scene_22_deepx_install_features.jpg)
 
 
-![DeepX Google Flow verification confirming Google login, Agent Mode ready, and zero unusual activity warnings](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_23_flow_account_detected.jpg)
+![DeepX Google Flow verification confirming Google login, Agent Mode ready, and zero unusual activity warnings](screenshots/scene_23_flow_account_detected.jpg)
 
 
 ---
@@ -323,10 +323,10 @@ flowchart TD
     - *"I didn't connect Meta's Graph API (the developer API). Posting and scheduling go through Business Suite, which already works."*
 
 
-![Selecting the top /plu:meta-suite-automation entry to include all Meta Suite capabilities](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_24_meta_suite_plu_select.jpg)
+![Selecting the top /plu:meta-suite-automation entry to include all Meta Suite capabilities](screenshots/scene_24_meta_suite_plu_select.jpg)
 
 
-![Meta Business Suite automatically opened by the MCP server inside AntiGem browser](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_25_meta_suite_mcp_open.jpg)
+![Meta Business Suite automatically opened by the MCP server inside AntiGem browser](screenshots/scene_25_meta_suite_mcp_open.jpg)
 
 
 ---
@@ -341,19 +341,19 @@ flowchart TD
 - 👀 **Screen पर क्या दिखता है:** Exact uploaded filename `100 Quotes That Will Change Your life.pdf` (`898 KB`) और चारों interactive popup cards (`1 of 4` to `4 of 4`)!
 
 
-![Uploading 100 Quotes That Will Change Your life PDF (898 KB) right below the safety limits table](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_26_upload_quote_book.jpg)
+![Uploading 100 Quotes That Will Change Your life PDF (898 KB) right below the safety limits table](screenshots/scene_26_upload_quote_book.jpg)
 
 
-![Typing the quote book prompt asking for unique deep-meaning designs and a professional page watermark](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_27_quote_prompt_watermark.jpg)
+![Typing the quote book prompt asking for unique deep-meaning designs and a professional page watermark](screenshots/scene_27_quote_prompt_watermark.jpg)
 
 
-![Question 1 of 4: Selecting Agent Mode (Recommended) for 24-image batch generation](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_28_agent_mode_popup.jpg)
+![Question 1 of 4: Selecting Agent Mode (Recommended) for 24-image batch generation](screenshots/scene_28_agent_mode_popup.jpg)
 
 
-![Question 3 of 4: Selecting Unique concept, one brand frame (Recommended)](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_29_ratio_style_popup.jpg)
+![Question 3 of 4: Selecting Unique concept, one brand frame (Recommended)](screenshots/scene_29_ratio_style_popup.jpg)
 
 
-![Question 4 of 4: Policy safety prompt flagging quotes #17 and #65 with Skip both (98 designs) option](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_30_policy_skip_98_images.jpg)
+![Question 4 of 4: Policy safety prompt flagging quotes #17 and #65 with Skip both (98 designs) option](screenshots/scene_30_policy_skip_98_images.jpg)
 
 
 ---
@@ -368,19 +368,19 @@ flowchart TD
   - `Part 4: all 24 done. Sending the final part: the last 2 quotes + Walt Disney redo` → **All 5 parts complete!**
 
 
-![Generated concepts.py mapping each quote to a completely unique art style and visual metaphor](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_31_generated_prompts_list.jpg)
+![Generated concepts.py mapping each quote to a completely unique art style and visual metaphor](screenshots/scene_31_generated_prompts_list.jpg)
 
 
-![Google Flow Agent Mode composer showing the verbatim 24-image batch prompt with watermark rules](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_32_flow_agent_paste.jpg)
+![Google Flow Agent Mode composer showing the verbatim 24-image batch prompt with watermark rules](screenshots/scene_32_flow_agent_paste.jpg)
 
 
-![Google Flow generating 24 motivational quote poster images simultaneously with AI controls this tab banner](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_33_flow_batch_24_images.jpg)
+![Google Flow generating 24 motivational quote poster images simultaneously with AI controls this tab banner](screenshots/scene_33_flow_batch_24_images.jpg)
 
 
-![Part 2 running automatically while browser MCP controls the cursor and pastes the next 24 prompts](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_34_flow_part2_cursor.jpg)
+![Part 2 running automatically while browser MCP controls the cursor and pastes the next 24 prompts](screenshots/scene_34_flow_part2_cursor.jpg)
 
 
-![Agent confirming all 5 parts (98 images total) are generated and preparing ordered downloads](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_35_all_5_parts_done.jpg)
+![Agent confirming all 5 parts (98 images total) are generated and preparing ordered downloads](screenshots/scene_35_all_5_parts_done.jpg)
 
 
 ---
@@ -395,13 +395,13 @@ flowchart TD
   - Design Example 2: **`"The first step toward getting somewhere is to decide that you are not going to stay where you are." — J.P. Morgan`** (Bold Swiss modernist art + crisp `Motivational Docqueen` watermark!)
 
 
-![AntiGem File Manager showing motivational-docqueen-quotes folder with 99 files (77.5 MB) cleanly numbered](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_36_files_downloaded_98.jpg)
+![AntiGem File Manager showing motivational-docqueen-quotes folder with 99 files (77.5 MB) cleanly numbered](screenshots/scene_36_files_downloaded_98.jpg)
 
 
-![Generated Design #1: Benjamin Franklin quote with cinematic clock and green sprout metaphor](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_37_design_example_1.jpg)
+![Generated Design #1: Benjamin Franklin quote with cinematic clock and green sprout metaphor](screenshots/scene_37_design_example_1.jpg)
 
 
-![Generated Design #2: J.P. Morgan quote in bold Swiss modernist style with subtle watermark](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_38_design_example_2.jpg)
+![Generated Design #2: J.P. Morgan quote in bold Swiss modernist style with subtle watermark](screenshots/scene_38_design_example_2.jpg)
 
 
 ---
@@ -420,13 +420,13 @@ flowchart TD
     5. **5 Hashtags:** `3 topic-specific` + `1 general (#Motivation)` + `1 brand (#MotivationalDocqueen)`
 
 
-![Timing safety popup warning against 15-minute intervals and citing the 25-minute minimum rule](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_39_interval_rule_30min.jpg)
+![Timing safety popup warning against 15-minute intervals and citing the 25-minute minimum rule](screenshots/scene_39_interval_rule_30min.jpg)
 
 
-![Code diff generating unique SEO hook titles and rotating hooks for all 98 quote posts](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_40_unique_seo_hashtags.jpg)
+![Code diff generating unique SEO hook titles and rotating hooks for all 98 quote posts](screenshots/scene_40_unique_seo_hashtags.jpg)
 
 
-![Approval card showing exact Post #1 caption format, 5 hashtags, and 30-minute schedule confirmation](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_41_schedule_confirm_97.jpg)
+![Approval card showing exact Post #1 caption format, 5 hashtags, and 30-minute schedule confirmation](screenshots/scene_41_schedule_confirm_97.jpg)
 
 
 ---
@@ -446,16 +446,16 @@ flowchart TD
 - 💡 **Bonus Tip from Speaker:** *"इसी workflow से आप **2D skill** द्वारा generated videos और **Reels** भी schedule कर सकते हो। Meta Business Suite में आप **1–1.5 साल** तक नहीं (official planner window `29 days`–`few months`), बल्कि safe batch schedules बिना ban risk के बना सकते हो!"* *(Note: Meta Business Suite का official max scheduling horizon ~29 days तक रहता है — video में casual exaggeration था!)*
 
 
-![Meta Business Suite composer publishing Post #1 automatically under AI is working overlay](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_42_first_post_upload.jpg)
+![Meta Business Suite composer publishing Post #1 automatically under AI is working overlay](screenshots/scene_42_first_post_upload.jpg)
 
 
-![Meta Business Suite home dashboard at 1:20 AM showing newly published quote posts](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_43_posting_speed_meta.jpg)
+![Meta Business Suite home dashboard at 1:20 AM showing newly published quote posts](screenshots/scene_43_posting_speed_meta.jpg)
 
 
-![Composer uploading quote image, filling caption/hashtags, and setting +30 minute schedule slot](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_44_schedule_timing_step.jpg)
+![Composer uploading quote image, filling caption/hashtags, and setting +30 minute schedule slot](screenshots/scene_44_schedule_timing_step.jpg)
 
 
-![Meta Business Suite Scheduled queue showing all 98 quote posts lined up at 30-minute intervals](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_45_all_98_scheduled_queue.jpg)
+![Meta Business Suite Scheduled queue showing all 98 quote posts lined up at 30-minute intervals](screenshots/scene_45_all_98_scheduled_queue.jpg)
 
 
 ---
@@ -469,13 +469,13 @@ flowchart TD
   - Close-up live post (`scene_48`): **`AI content` tag**, hook *"Be honest with yourself first."*, quote *"The first principle is that you must not fool yourself and you are the easiest person to fool." — Richard Feynman*, 1-line meaning, CTA *"Share this with someone you believe in."*, 5 hashtags (`#RichardFeynman #SelfAwareness #CriticalThinking #Mindset #MotivationalDocqueen`), और **stunning cognitive-bias chalkboard mirror illustration**!
 
 
-![Motivational Docqueen page right after run showing 5 posts live](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_46_fb_page_initial.jpg)
+![Motivational Docqueen page right after run showing 5 posts live](screenshots/scene_46_fb_page_initial.jpg)
 
 
-![Motivational Docqueen next day showing 65 posts automatically published and still posting every 30 min](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_47_fb_page_next_day_65.jpg)
+![Motivational Docqueen next day showing 65 posts automatically published and still posting every 30 min](screenshots/scene_47_fb_page_next_day_65.jpg)
 
 
-![Close-up of live Richard Feynman quote post with full SEO caption, 5 hashtags, and custom chalkboard artwork](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_48_fb_post_seo_closeup.jpg)
+![Close-up of live Richard Feynman quote post with full SEO caption, 5 hashtags, and custom chalkboard artwork](screenshots/scene_48_fb_post_seo_closeup.jpg)
 
 
 ---
@@ -671,7 +671,7 @@ Save all captions to captions_preview.txt first.
 
 ### Scene 02 Intro Workflow
 
-![Scene 02 Intro Workflow](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/meta_business_suite_android_automation_guide/screenshots/scene_02_intro_workflow.jpg)
+![Scene 02 Intro Workflow](screenshots/scene_02_intro_workflow.jpg)
 
 ---
 

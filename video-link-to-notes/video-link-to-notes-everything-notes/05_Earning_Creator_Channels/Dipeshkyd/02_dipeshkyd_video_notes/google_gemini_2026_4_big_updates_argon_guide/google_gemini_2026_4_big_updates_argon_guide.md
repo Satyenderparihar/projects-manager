@@ -106,7 +106,7 @@ flowchart TD
 ### 🎤 Intro: Thomas Kurian Keynote और नया AI Workflow (`00:00 – 00:32`)
 
 
-![Thomas Kurian Google Cloud Keynote Stage](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_01_thomas_kurian_keynote.jpg)
+![Thomas Kurian Google Cloud Keynote Stage](screenshots/scene_01_thomas_kurian_keynote.jpg)
 
 
 - 👀 **What's on screen:** Google Cloud CEO **Thomas Kurian** का *Gemini at Work '26* stage keynote दिखता है (बगल की screens पर `Gemini at Work '26` logo है)।
@@ -114,7 +114,7 @@ flowchart TD
 - 💡 **Real-world meaning:** पहले हमें हर छोटे step के लिए manual prompt लिखकर chat खुला रखना पड़ता था। अब objective-driven **Universal Agent** को high-level goal देकर छोड़ दो — वही plan, tool selection और cloud execution संभाल लेता है।
 
 
-![Gemini Mobile Model Selector with Thinking Levels](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_02_gemini_model_selector_thinking.jpg)
+![Gemini Mobile Model Selector with Thinking Levels](screenshots/scene_02_gemini_model_selector_thinking.jpg)
 
 
 - 👀 **Screen UI labels (verbatim):**
@@ -126,7 +126,7 @@ flowchart TD
 - 🔍 **Kyun zaroori hai:** अब *"thinking"* अलग से सिर्फ एक मॉडल नहीं है, बल्कि आपके subscription plan और चुने गए level के हिसाब से dynamic compute dial बन चुका है।
 
 
-![4 Key Topics Overview Card](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_03_four_key_topics_overview.jpg)
+![4 Key Topics Overview Card](screenshots/scene_03_four_key_topics_overview.jpg)
 
 
 - 👀 **4 Key Topics Card (verbatim):**
@@ -143,7 +143,7 @@ flowchart TD
 - 🛠️ **Live Mobile Demo (`01:05 – 01:38`):**
 
 
-![Mobile Prompt Motion Graphics Setup](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_04_mobile_prompt_motion_graphics.jpg)
+![Mobile Prompt Motion Graphics Setup](screenshots/scene_04_mobile_prompt_motion_graphics.jpg)
 
 
 - 👀 **Screen par dikha hua exact prompt fragment** (creator ने `Pro High` mode में 4 images attach की थीं — `AntiGem` logo + 3 Apple-inspired motion reference images):
@@ -152,7 +152,7 @@ flowchart TD
   > `...This gives AntiGem a polished product-launch identity without the overdone effects that make many AI-generated brand videos feel generic. And the first image is our exact image and the other image is only as a reference... and use FSSFX [SFX], not voiceover, to explain about this. This is a coding platform. Use an Apple kind of text box animation reference.`
 
 
-![Gemini Generating Video in Cloud](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_04b_generating_video_cloud.jpg)
+![Gemini Generating Video in Cloud](screenshots/scene_04b_generating_video_cloud.jpg)
 
 
 - 👀 **Submitting & disconnecting (`4:54 PM`):** Send करने के तुरंत बाद Gemini ने दिखाया:
@@ -161,7 +161,7 @@ flowchart TD
 - 🛠️ **Step performed:** Creator ने phone का **Wi-Fi बंद किया**, app quit कर दिया और phone को `1–2 मिनट` के लिए side में रख दिया (`4:54` → `4:56 PM`)।
 
 
-![Wi-Fi Reconnected Video Ready Notification](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_05_wifi_off_cloud_result.jpg)
+![Wi-Fi Reconnected Video Ready Notification](screenshots/scene_05_wifi_off_cloud_result.jpg)
 
 
 - 👀 **Result at `4:56 PM` (`Sun, Oct 11`) — Wi-Fi ON karte hi notification:**
@@ -181,7 +181,7 @@ flowchart TD
 ### 💳 Revolution 2: Free vs AI Plus vs AI Pro Plan Changes & Effort Levels (`01:40 – 01:52`)
 
 
-![Gemini Update Plan Changes From 9 Oct](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_06_plan_changes_free_plus_pro.jpg)
+![Gemini Update Plan Changes From 9 Oct](screenshots/scene_06_plan_changes_free_plus_pro.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha:** *"आप इस screenshot में Free, Plus और Pro version के major changes देख सकते हैं। इसमें एक बड़ा change आया है — Low, Medium और High thinking model selection, जो काफी तगड़ा है।"*
@@ -207,26 +207,26 @@ flowchart TD
 
 #### Step 1: Mobile/PC Browser में Desktop Mode खोलें
 
-![Gemini Web Desktop Mode](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_07_gemini_web_desktop_mode.jpg)
+![Gemini Web Desktop Mode](screenshots/scene_07_gemini_web_desktop_mode.jpg)
 
 
 - 🛠️ **Exact URL:** Browser में [https://gemini.google.com/app](https://gemini.google.com/app) खोलें और Chrome menu (`⋮`) से **Desktop site** चालू करें।
 
 
-![Gemini Web Full Sidebar with Spark Beta](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_12b_gemini_sidebar_spark_beta.jpg)
+![Gemini Web Full Sidebar with Spark Beta](screenshots/scene_12b_gemini_sidebar_spark_beta.jpg)
 
 
 - 👀 **Sidebar features visible:** `New chat`, **`Spark BETA`**, `Library`, `Images`, `Customise`, `Videos`, `Notebooks (+ New notebook)` और नीचे `Recent` chats (`AntiGem 3D Logo Animation`, `Your Video Is Ready` आदि)।
 
 #### Step 2: Settings → Personal Intelligence → Connected Apps
 
-![Personal Intelligence and Connected Apps](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_08_gemini_settings_menu.jpg)
+![Personal Intelligence and Connected Apps](screenshots/scene_08_gemini_settings_menu.jpg)
 
 
 - 🛠️ **Exact click path:** Bottom-left **Settings (⚙️)** → **`Personal Intelligence`** → **`Connected Apps`** (यहाँ `Memory` toggle भी ON रहता है ताकि Gemini आपकी past chats से सीख सके)।
 
 
-![Built-in Connected Apps Dropbox and Granola](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_09_connected_apps_list.jpg)
+![Built-in Connected Apps Dropbox and Granola](screenshots/scene_09_connected_apps_list.jpg)
 
 
 - 👀 **On-screen built-in MCP Apps:**
@@ -236,7 +236,7 @@ flowchart TD
 
 #### Step 3: Custom Apps (Remote MCP Server Link) जोड़ें
 
-![Custom Apps MCP URL Input](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_10_custom_apps_mcp_input.jpg)
+![Custom Apps MCP URL Input](screenshots/scene_10_custom_apps_mcp_input.jpg)
 
 
 - 👀 **Exact on-screen box (`Custom apps`):**
@@ -251,13 +251,13 @@ flowchart TD
 - 🗣️ **Speaker ne kya kaha:** *"यह वाला feature mind-blowing है क्योंकि यह पहले Claude, Codex और बाकी agents में था, Gemini के अंदर नहीं था — और अब आ गया है! मान लो मैंने एक website बनाई जो पूरी ready है और मुझे hosting करना नहीं आता। तो आप बस **GitHub का MCP** और अपनी **hosting (जैसे Hostinger) का MCP** connect कर दो — वो यहीं से पूरी website को **GitHub पर push** और **Hostinger पर host/deploy** कर देगा!"*
 
 
-![Claude Browse Connectors B-roll](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_11_browse_mcp_connectors.jpg)
+![Claude Browse Connectors B-roll](screenshots/scene_11_browse_mcp_connectors.jpg)
 
 
 - 👀 **B-roll Comparison 1 (Claude Connectors):** `10x Genomics Cloud`, `ActiveCampaign`, `Ahrefs`, `Aiera`, `AirOps`, `Airtable`, `Airwallex`, `Aiwyn Tax`, `Amplitude`, `Apollo.io`, `Asana`, `Atlassian Rovo`.
 
 
-![ChatGPT Enabled Apps GitHub B-roll](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_12_new_custom_mcp_app_modal.jpg)
+![ChatGPT Enabled Apps GitHub B-roll](screenshots/scene_12_new_custom_mcp_app_modal.jpg)
 
 
 - 👀 **B-roll Comparison 2 (ChatGPT Enabled Apps):** `GitHub (Setup incomplete)` + `Advanced settings` + `Add more` — इसी तरह अब Gemini Web में भी `Custom apps` के ज़रिए MCP endpoints जोड़ सकते हैं।
@@ -275,7 +275,7 @@ flowchart TD
 ### 📊 Usage Limits & Quota Tracking (`03:00 – 03:15`)
 
 
-![Gemini Pro Usage Limits Screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_13_usage_limits_pro_quota.jpg)
+![Gemini Pro Usage Limits Screen](screenshots/scene_13_usage_limits_pro_quota.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha:** *"एक और change है **Usage limit** — अब आप अपनी daily/current AI limit सीधे देख सकते हैं। Screen पर देखो मैंने आज सिर्फ `1%` ही use किया है और मेरी weekly limit भी काफी ज़्यादा बची है क्योंकि मैं Pro plan use करता हूँ।"*
@@ -291,13 +291,13 @@ flowchart TD
 ### 🧠 Revolution 4: Gemini 4 Argon (1M Output Tokens) & Benchmarks (`03:16 – 03:46`)
 
 
-![Logan Kilpatrick Announcement Clip](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_14_logan_kilpatrick_argon_signal.jpg)
+![Logan Kilpatrick Announcement Clip](screenshots/scene_14_logan_kilpatrick_argon_signal.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha:** *"Google AI Studio के head **Logan Kilpatrick** ने officially signal दिया है — Argon model is on the horizon! यह एक monster model होने वाला है जो literally **1 Million output tokens** single response में generate करने की capacity रखता है। यह coding, cybersecurity और deep research में बहुत बड़ा काम करेगा।"*
 
 
-![Google DeepMind 1M Token Output Limit Post](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_14b_deepmind_1m_output_tweet.jpg)
+![Google DeepMind 1M Token Output Limit Post](screenshots/scene_14b_deepmind_1m_output_tweet.jpg)
 
 
 - 👀 **Exact on-screen quote & `@GoogleDeepMind` post:**
@@ -311,10 +311,10 @@ flowchart TD
 #### 📈 Full Benchmark Comparison Table (`scene_15` + `scene_15b` से Exact Transcribed)
 
 
-![Gemini 4 Argon Benchmark Table Top](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_15_gemini_4_argon_benchmark_table.jpg)
+![Gemini 4 Argon Benchmark Table Top](screenshots/scene_15_gemini_4_argon_benchmark_table.jpg)
 
 
-![Gemini 4 Argon Benchmark Table Computer Use Rows](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_15b_benchmark_computer_use_rows.jpg)
+![Gemini 4 Argon Benchmark Table Computer Use Rows](screenshots/scene_15b_benchmark_computer_use_rows.jpg)
 
 
 | Category | Benchmark | **Gemini 4 Argon** | GPT-6 Astra | Claude Fable 5.1 | Claude Opus 5.5 |
@@ -339,7 +339,7 @@ flowchart TD
 *(Note: Table के 16 में से **11 benchmarks** में Gemini 4 Argon पहले स्थान पर है, जबकि FrontierSWE v2 / Terminal-Bench Science 0.1 / OSWorld-2.0 में GPT-6 Astra और Terminal-bench 4.0 / PostTrainBench में Claude Opus 5.5 आगे हैं।)*
 
 
-![DeepSWE Score Scatter Plot](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_16_deepswe_score_chart.jpg)
+![DeepSWE Score Scatter Plot](screenshots/scene_16_deepswe_score_chart.jpg)
 
 
 - 👀 **DeepSWE Score Chart (`113 tasks • updated September 22, 2026 • Configs 57/70`):** Top-right *"most efficient"* zone में `gemini-3.8-flash (HIGH)`, `gpt-6-astra (XHIGH)`, `glm-5.3-flash (MAX)`, `deepseek-v4-pro (MAX)` और left side पर `claude-opus-5 (MAX)`, `claude-fable-5 (HIGH)` compare किए गए हैं।
@@ -349,7 +349,7 @@ flowchart TD
 ### 🚫 Bonus Update: Claude Opus 5.5 in Google Antigravity & Promotional Trial Block (`03:47 – 04:10`)
 
 
-![Google Antigravity Light Model Selector Opus 5.5](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_17_antigravity_opus_5_5_selector.jpg)
+![Google Antigravity Light Model Selector Opus 5.5](screenshots/scene_17_antigravity_opus_5_5_selector.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha:** *"एक और बहुत important change — **Google Antigravity** के अंदर **Claude Opus 5.5** model भी add हो चुका है! लेकिन यह सिर्फ **official paid Pro plan** पर ही मिलेगा। यानी अगर आपका Pro account किसी promotional trial पर चल रहा है — जैसे **Jio offer**, **Internshala trial offer**, या **Student ID offer** — तो वहाँ यह model completely **blocked** है।"*
@@ -364,7 +364,7 @@ flowchart TD
   - Footer: `View Usage >`
 
 
-![Google Antigravity Dark Mode Gemini 4 Argon Max Thinking](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_18_antigravity_argon_max_thinking.jpg)
+![Google Antigravity Dark Mode Gemini 4 Argon Max Thinking](screenshots/scene_18_antigravity_argon_max_thinking.jpg)
 
 
 - 👀 **Antigravity Dark Mode Dropdown (`scene_18` verbatim):**
@@ -379,7 +379,7 @@ flowchart TD
 ### 📱 Outro: Android Phone पर Google Antigravity Setup (`04:10 – 04:26`)
 
 
-![Android Antigravity Setup Promo Thumbnail](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_gemini_2026_4_big_updates_argon_guide/screenshots/scene_19_android_antigravity_setup_link.jpg)
+![Android Antigravity Setup Promo Thumbnail](screenshots/scene_19_android_antigravity_setup_link.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha:** *"अगर आपने अभी तक अपने phone में **Google Antigravity** setup नहीं किया है तो description में दिए गए link पर जाकर पूरा setup guide देख लो!"*

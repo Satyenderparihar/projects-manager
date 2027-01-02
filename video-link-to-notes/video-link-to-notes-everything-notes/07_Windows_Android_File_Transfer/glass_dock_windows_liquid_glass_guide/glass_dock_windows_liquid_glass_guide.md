@@ -98,10 +98,10 @@ flowchart LR
   - Default Windows taskbar opaque (ठोस) और flat होता है। **Glass Dock 2.0** असली background pixels को real-time capture करके rounded glass के पीछे optical blur/refraction बनाता है — इसलिए यह सिर्फ "semi-transparent colour" नहीं, बल्कि सच्चा **Apple Liquid Glass** जैसा feel देता है।
 
 
-![Before: Default Windows Taskbar](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_01_before_default_taskbar.jpg)
+![Before: Default Windows Taskbar](screenshots/scene_01_before_default_taskbar.jpg)
 
 
-![After: Real Glass Dock 2.0 Liquid Glass](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_02_after_liquid_glass_dock.jpg)
+![After: Real Glass Dock 2.0 Liquid Glass](screenshots/scene_02_after_liquid_glass_dock.jpg)
 
 
 ---
@@ -127,10 +127,10 @@ flowchart LR
 > **Low-End / 4GB–8GB RAM PC Ke Liye Best:** पुराने Electron-based dock apps सैकड़ों MB RAM खा जाते हैं। Glass Dock 2.x सिर्फ ~34 MB RAM लेकर चलता है और automatic updates के साथ आता है — इसलिए gaming या editing PCs पर भी lag नहीं होता। *(Live `v2.0.2` में dual-GPU laptop fixes और Valorant/Battlefield full-screen gaming fixes भी आ चुके हैं!)*
 
 
-![No Account Zero Bloat Full Layout](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_03_no_account_zero_bloat.jpg)
+![No Account Zero Bloat Full Layout](screenshots/scene_03_no_account_zero_bloat.jpg)
 
 
-![Lightweight Engine — 2.77 MB Installer & 34 MB RAM](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_04_lightweight_engine_ram.jpg)
+![Lightweight Engine — 2.77 MB Installer & 34 MB RAM](screenshots/scene_04_lightweight_engine_ram.jpg)
 
 
 ---
@@ -150,13 +150,13 @@ flowchart LR
   - **`Dark`**, **`Light`**, या **`Clear`** पर click करते ही असली dock पर तुरंत live change दिखता है — बाद में Settings से कभी भी बदल सकते हो।
 
 
-![Live Preview — Dark Glass](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_05_live_preview_dark.jpg)
+![Live Preview — Dark Glass](screenshots/scene_05_live_preview_dark.jpg)
 
 
-![Live Preview — Light Glass](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_06_live_preview_light.jpg)
+![Live Preview — Light Glass](screenshots/scene_06_live_preview_light.jpg)
 
 
-![Live Preview — Crystal Clear](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_07_live_preview_clear.jpg)
+![Live Preview — Crystal Clear](screenshots/scene_07_live_preview_clear.jpg)
 
 
 ---
@@ -175,13 +175,13 @@ flowchart LR
   - `v2.0.1` / `v2.0.2` से Music scene में **synced word-by-word lyrics** (`lrclib.net` + `AMLL TTML DB`) और **official music videos** (YouTube embedded player) भी default ON हैं — अगर चाहो तो Settings से बंद कर सकते हो।
 
 
-![Glass Live — Music Widget](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_08_glass_live_music.jpg)
+![Glass Live — Music Widget](screenshots/scene_08_glass_live_music.jpg)
 
 
-![Glass Live — Live Timer Pill](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_09_glass_live_timer.jpg)
+![Glass Live — Live Timer Pill](screenshots/scene_09_glass_live_timer.jpg)
 
 
-![Glass Live — Discord & AirPods Battery](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_10_glass_live_discord_airpods.jpg)
+![Glass Live — Discord & AirPods Battery](screenshots/scene_10_glass_live_discord_airpods.jpg)
 
 
 ---
@@ -204,7 +204,7 @@ flowchart LR
       - Big digital clock with seconds (`19 h 55 10`), full date, और interactive monthly calendar (`< >` arrows, current date highlighted pill)।
 
 
-![1-Click Control Center & Calendar](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_11_control_center_calendar.jpg)
+![1-Click Control Center & Calendar](screenshots/scene_11_control_center_calendar.jpg)
 
 
 ---
@@ -235,13 +235,13 @@ flowchart LR
 > - **Safe Golden Rule:** Confusion और paid clones से बचने के लिए **सिर्फ official GitHub Releases (`Nixouuu/glass-dock`) से ही 100% Free installer download करें** और SHA-256 hash match करें!
 
 
-![Glass Dock 2.0 Official GitHub Repo](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_12_github_repo_overview.jpg)
+![Glass Dock 2.0 Official GitHub Repo](screenshots/scene_12_github_repo_overview.jpg)
 
 
-![Avoid Paid MS Store Clones & 1-Click Taskbar Restore](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_13_ms_store_warning_restore.jpg)
+![Avoid Paid MS Store Clones & 1-Click Taskbar Restore](screenshots/scene_13_ms_store_warning_restore.jpg)
 
 
-![CTA — Comment GLASS](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/glass_dock_windows_liquid_glass_guide/screenshots/scene_14_cta_comment_glass.jpg)
+![CTA — Comment GLASS](screenshots/scene_14_cta_comment_glass.jpg)
 
 
 ---

@@ -98,7 +98,7 @@ flowchart TD
 ### 🎬 Intro & Live Proof Preview (`00:00 – 00:24`)
 
 
-![Live AI Story 6:06 HD Proof Preview](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_01_live_proof_intro.jpg)
+![Live AI Story 6:06 HD Proof Preview](screenshots/scene_01_live_proof_intro.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** आजकल हर कोई अपना YouTube channel चलाना चाहता है लेकिन कोई नहीं बताता कि video बनाना और automation start कैसे करें। इस tutorial में creator पूरी **2D Finance documentary style** को crack करके दिखाते हैं — शुरुआत में ही live proof दिखाते हैं कि **6 मिनट 06 सेकंड** की पूरी video **Nano Banana 3** और **Google Antigravity** की मदद से बिना किसी manual editing के mobile पर बनी है।
@@ -109,7 +109,7 @@ flowchart TD
 ### 🚀 Step 1: AntiGem App Open करें और Free AI Agent चुनें (`00:24 – 00:55`)
 
 
-![AntiGem App AI Agents and Model Picker](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_02_antigem_models.jpg)
+![AntiGem App AI Agents and Model Picker](screenshots/scene_02_antigem_models.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** सबसे पहले **AntiGem** app open करें। जो पहली बार देख रहे हैं, उनके लिए creator बताते हैं कि AntiGem एक open-source Android workspace है जहाँ **Claude Code, OpenCode, Antigravity, Codex, DeepSeek और On-device** जैसे powerful desktop-grade coding agents सीधे phone पर चलते हैं।
@@ -124,10 +124,10 @@ flowchart TD
 ### 🧩 Step 2: Custom Plugins Repository से 2D Video Editing Studio Install करें (`00:56 – 01:28`)
 
 
-![Custom AntiGem Plugins Repository List](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_03_custom_plugin_repo.jpg)
+![Custom AntiGem Plugins Repository List](screenshots/scene_03_custom_plugin_repo.jpg)
 
 
-![Installing 2D Video Editing Studio 89 MB](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_04_install_2d_studio.jpg)
+![Installing 2D Video Editing Studio 89 MB](screenshots/scene_04_install_2d_studio.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** **Custom AntiGem Plugins** पर click करके side में **Repositories** tab में जाएँ — यहीं पर creator की पूरी open-source skills का खजाना hosted है। आज का main focus **2D Video Editing Studio** plugin पर है, जो total **89 MB** का production kit है (आप इसमें अपने custom assets भी add और modify कर सकते हैं)।
@@ -151,7 +151,7 @@ flowchart TD
 ### 📦 Step 3: DeepX Google Flow Studio (`v1.3.1`) Install / Update करें (`01:28 – 01:46`)
 
 
-![DeepX Google Flow Studio v1.3.1 Update](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_05_deepx_google_flow.jpg)
+![DeepX Google Flow Studio v1.3.1 Update](screenshots/scene_05_deepx_google_flow.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** 2D studio install होने के बाद next **DeepX Google Flow** plugin install करें (अगर पहले से installed है तो **Update** करें)। Creator लगातार updates push करते रहते हैं ताकि Google Flow UI changes टूटें नहीं।
@@ -163,10 +163,10 @@ flowchart TD
 ### 🔌 Step 4: सभी जरूरी MCP Servers Connect करें (`01:46 – 02:30`)
 
 
-![MCP Servers Connected Ready State](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_06_mcp_connections.jpg)
+![MCP Servers Connected Ready State](screenshots/scene_06_mcp_connections.jpg)
 
 
-![MCP Quick Presets and Plugin Developer](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_07_mcp_plugin_developer.jpg)
+![MCP Quick Presets and Plugin Developer](screenshots/scene_07_mcp_plugin_developer.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** केवल skills install करने से काम नहीं होगा — **MCP (Model Context Protocol) connections** बनाना अनिवार्य है!
@@ -189,7 +189,7 @@ flowchart TD
 ### 🌐 Step 5: AntiGem Built-in Browser में One-Time Google Login (`02:30 – 02:56`)
 
 
-![AntiGem Built-in Browser Google Sign-In](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_08_browser_google_login.jpg)
+![AntiGem Built-in Browser Google Sign-In](screenshots/scene_08_browser_google_login.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** चूँकि Google Flow (`flow.google.com`) वहीं से images generate करेगा, इसलिए आपको AntiGem के built-in browser में **एक बार** अपना Google account login करना होगा। इसके बाद tab खोलना, project बनाना, prompts डालना — सब autopilot होगा।
@@ -202,13 +202,13 @@ flowchart TD
 ### ⚡ Step 6: `/plu:deepx-google-flow` से Live MCP Connection Test करें (`02:57 – 03:38`)
 
 
-![Slash Command Menu for DeepX Google Flow](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_09_plu_deepx_menu.jpg)
+![Slash Command Menu for DeepX Google Flow](screenshots/scene_09_plu_deepx_menu.jpg)
 
 
-![Google Flow Auto-Opened via MCP](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_10_flow_auto_open_mcp.jpg)
+![Google Flow Auto-Opened via MCP](screenshots/scene_10_flow_auto_open_mcp.jpg)
 
 
-![Google Flow MCP Ready and Project Confirmed](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_11_flow_connected_confirm.jpg)
+![Google Flow MCP Ready and Project Confirmed](screenshots/scene_11_flow_connected_confirm.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** Chat में **`/plu`** type करें। वहाँ कई sub-skills दिखेंगे — हमेशा **top (main) `deepx-google-flow` skill** select करें और **"connect MCP"** बोलें। इसके बाद agent खुद MCP call करके `flow.google.com` खोलेगा और आपका connected email + project ID confirm करेगा।
@@ -228,10 +228,10 @@ flowchart TD
 ### 🧪 Step 7: Standard Mode vs Agent Mode Test Demo (`03:39 – 04:17`)
 
 
-![Standard Mode vs Agent Mode Popup](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_12_standard_vs_agent_mode.jpg)
+![Standard Mode vs Agent Mode Popup](screenshots/scene_12_standard_vs_agent_mode.jpg)
 
 
-![Live Auto Generation inside Google Flow Browser](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_13_flow_test_demo.jpg)
+![Live Auto Generation inside Google Flow Browser](screenshots/scene_13_flow_test_demo.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** Power test करने के लिए creator एक simple prompt देते हैं। इसके बाद Antigravity एक popup पूछता है: **Agent Mode** use करना है या **Standard Mode**?
@@ -252,7 +252,7 @@ flowchart TD
 ### 🛠️ Step 8: Flow Download Error को 1 Prompt में Fix करें (`04:18 – 04:48`)
 
 
-![Failed to Parse URL Error and 1-Prompt Fix](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_14_bug_fix_prompt.jpg)
+![Failed to Parse URL Error and 1-Prompt Fix](screenshots/scene_14_bug_fix_prompt.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** Image तो generate हो गई (`Nano Banana 3`), लेकिन download करते समय error आ गया। Tension लेने की जरूरत नहीं — चूँकि **Plugin Developer MCP** connected है, बस एक simple prompt भेज दो और Gemini खुद analyze करके fix कर देगा और gallery-ready PNG download कर देगा।
@@ -269,13 +269,13 @@ flowchart TD
 ### 📥 Step 9: 2D Video Editing Studio के Latest Skills Load करें (`04:49 – 05:18`)
 
 
-![Selecting Top 2D Video Editing Studio Skill](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_15_plu_2d_video_menu.jpg)
+![Selecting Top 2D Video Editing Studio Skill](screenshots/scene_15_plu_2d_video_menu.jpg)
 
 
-![Installing Latest Skills Prompt and Result PNG](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_16_install_latest_skills_prompt.jpg)
+![Installing Latest Skills Prompt and Result PNG](screenshots/scene_16_install_latest_skills_prompt.jpg)
 
 
-![24/24 Self-Test Passed Output](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_17_skills_installed_2min.jpg)
+![24/24 Self-Test Passed Output](screenshots/scene_17_skills_installed_2min.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** अब **`/plu`** type करके **top `2d-video-editing-studio` skill** चुनें (`"Use 2D Video Editing Studio without a specific skill"` — sub-skills नहीं, हमेशा top वाला!)। First-time setup में ~2 मिनट (`1m 55s`) लगेंगे; यह बार-बार नहीं करना पड़ता। यह **universal skill** है, कुछ भी hardcoded नहीं है।
@@ -297,19 +297,19 @@ flowchart TD
 ### 🎛️ Step 10: Interactive Video Setup Wizard चलाएँ (`05:19 – 06:08`)
 
 
-![Select Finance 2D Cartoon Style](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_18_finance_niche_options.jpg)
+![Select Finance 2D Cartoon Style](screenshots/scene_18_finance_niche_options.jpg)
 
 
-![Trending Topic Engine vs Custom Topic](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_18b_topic_engine.jpg)
+![Trending Topic Engine vs Custom Topic](screenshots/scene_18b_topic_engine.jpg)
 
 
-![Aspect Ratio Selection Popup](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_19_language_ratio_sfx.jpg)
+![Aspect Ratio Selection Popup](screenshots/scene_19_language_ratio_sfx.jpg)
 
 
-![Audio Extras SFX Only Selection](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_19b_sfx_option.jpg)
+![Audio Extras SFX Only Selection](screenshots/scene_19b_sfx_option.jpg)
 
 
-![AI Asset Generator Selection Popup](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_20_cartesia_voice_option.jpg)
+![AI Asset Generator Selection Popup](screenshots/scene_20_cartesia_voice_option.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** Setup complete होने के बाद बस **`/plu:2d-video-editing-studio lets make a video`** लिखें (verified in `scene_29b`!). Agent आपसे 7–8 interactive popup questions पूछेगा:
@@ -330,10 +330,10 @@ flowchart TD
 ### 📄 Step 11: Story Bible PDF Paste करें & Agent Mode चुनें (`06:09 – 07:00`)
 
 
-![11-Page Story Bible PDF The 40 Crore Illusion](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_21_story_bible_pdf.jpg)
+![11-Page Story Bible PDF The 40 Crore Illusion](screenshots/scene_21_story_bible_pdf.jpg)
 
 
-![Downloads Folder Showing Story Bible PDF](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_22_agent_mode_batch.jpg)
+![Downloads Folder Showing Story Bible PDF](screenshots/scene_22_agent_mode_batch.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** Creator ने ***The Next Millionaire Next Door*** book (Thomas J. Stanley & Sarah Stanley Fallaw) को AI से research करवाकर एक **11-page Story Bible PDF** बनवाई है (`The_Next_Millionaire_Next_Door_Proj...`, `586 kB`)। इसमें हर line के लिए कौन-सी voice, कौन-सी language और कौन-सी emotion होगी — सब cleanly लिखा है। बस इसे AntiGem में paste/upload करें और image generation के लिए **Agent Mode** select करें ताकि 100–200 images बिना *unusual activity detection* के बन जाएं।
@@ -349,10 +349,10 @@ flowchart TD
 ### 🎙️ Step 12: Cartesia AI API Key (`Sonic 3.6`) Setup करें (`07:00 – 07:45`)
 
 
-![Cartesia AI Dashboard Get API Key](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_23_cartesia_api_key.jpg)
+![Cartesia AI Dashboard Get API Key](screenshots/scene_23_cartesia_api_key.jpg)
 
 
-![Cartesia AI Text-to-Speech Voice Settings](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_24_cartesia_tts_settings.jpg)
+![Cartesia AI Text-to-Speech Voice Settings](screenshots/scene_24_cartesia_tts_settings.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** Agent आपसे **Cartesia AI API Key** माँगेगा। Creator साफ कहते हैं कि Cartesia पूरी तरह paid नहीं है — यह **20,000 free credits/month** (~27 minutes audio) देता है, बिना promotion के यह genuinely useful tool है।
@@ -370,10 +370,10 @@ flowchart TD
 ### 🔄 Auto-Fallback Loop & Google Flow Bulk Character Generation (`07:46 – 08:53`)
 
 
-![Cartesia Synthesis Finished & Nano Banana Fallback Loop](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_25_nanobanana_fallback_loop.jpg)
+![Cartesia Synthesis Finished & Nano Banana Fallback Loop](screenshots/scene_25_nanobanana_fallback_loop.jpg)
 
 
-![Google Flow Agent Mode Generating Consistent Cast](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_25b_universal_styles.jpg)
+![Google Flow Agent Mode Generating Consistent Cast](screenshots/scene_25b_universal_styles.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** अब पूरी process **100% autopilot** है! Creator ने इसमें एक **Auto-Fallback Loop** build किया है: जैसे ही **`Nano Banana 3`** का quota खत्म होता है, engine खुद **`Nano Banana 2.1`** पर shift हो जाता है, और उसके खत्म होने पर तीसरे fallback (**Lite**) पर चला जाता है।
@@ -388,7 +388,7 @@ flowchart TD
 ### 🛡️ Pro Fix: अगर Agent कोई Skill भूल जाए / QC Contact Sheet (`08:54 – 09:15`)
 
 
-![QC Contact Sheet and AI Quality Guard Prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_26_skill_reminder_fix.jpg)
+![QC Contact Sheet and AI Quality Guard Prompt](screenshots/scene_26_skill_reminder_fix.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** पहली बार use करते समय अगर कभी result वैसा न आए जैसा video में है, तो skill को खराब न समझें — कभी-कभी AI agent mid-workflow में initial instructions भूल जाता है। बस उसे एक strict reminder prompt दे दें।
@@ -403,13 +403,13 @@ flowchart TD
 ### ⚡ Step 13: Slow Android Rendering को Parallel Subagents से तेज करें (`09:15 – 10:12`)
 
 
-![Frame Analysis and Single-Process Slow Render](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_26b_frame_analysis.jpg)
+![Frame Analysis and Single-Process Slow Render](screenshots/scene_26b_frame_analysis.jpg)
 
 
-![Parallel Subagent Speedup Prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_27_parallel_subagent_prompt.jpg)
+![Parallel Subagent Speedup Prompt](screenshots/scene_27_parallel_subagent_prompt.jpg)
 
 
-![7 Parallel Subagents Running Across 8 CPU Cores](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_28_github_opensource_proof.jpg)
+![7 Parallel Subagents Running Across 8 CPU Cores](screenshots/scene_28_github_opensource_proof.jpg)
 
 
 - 👀 **Speaker ने क्या कहा:** सबसे बड़ी practical problem जो Android users face करते हैं — **rendering बहुत slow** होती है (`~4.0 fps` single-process पर)। इसके permanent fix पर creator काम कर रहे हैं, लेकिन **अभी के लिए** बस यह एक prompt भेज दें ताकि agent कई parallel subagents launch करके speed बढ़ा दे। फिर भी पूरा 6-min video render होने में phone पर **~25–30 minutes** लगे थे — पर चूँकि सब automatic है, आप फोन रखकर कुछ और काम कर सकते हैं।
@@ -428,10 +428,10 @@ flowchart TD
 ### ✅ Final 6:06 Master Proof & Full Chat Overview (`10:13 – 10:44`)
 
 
-![Final Master 6:06 Documentary File Proof](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_29_final_render_6m06s.jpg)
+![Final Master 6:06 Documentary File Proof](screenshots/scene_29_final_render_6m06s.jpg)
 
 
-![Full Chat Overview Submitted Preferences](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_29b_chat_overview.jpg)
+![Full Chat Overview Submitted Preferences](screenshots/scene_29b_chat_overview.jpg)
 
 
 - 🖼️ **Final Rendered Output Specs (`scene_29`):**
@@ -449,16 +449,16 @@ flowchart TD
 ### 🎥 Rendered Documentary Demo: *"The ₹40 Crore Illusion"* (`10:44 – 12:39`)
 
 
-![Aarav Leaning on Black BMW Scene](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_30_demo_aarav_vs_kabir.jpg)
+![Aarav Leaning on Black BMW Scene](screenshots/scene_30_demo_aarav_vs_kabir.jpg)
 
 
-![Aarav Office Appraisal Close-up Scene](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_31_demo_office_scene.jpg)
+![Aarav Office Appraisal Close-up Scene](screenshots/scene_31_demo_office_scene.jpg)
 
 
-![Rain Climax BMW Towed Bank Notice Scene](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_32_demo_rain_climax.jpg)
+![Rain Climax BMW Towed Bank Notice Scene](screenshots/scene_32_demo_rain_climax.jpg)
 
 
-![Sanskrit Shloka Outro Card](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/automate_2d_finance_videos_android_guide/screenshots/scene_33_demo_shloka_outro.jpg)
+![Sanskrit Shloka Outro Card](screenshots/scene_33_demo_shloka_outro.jpg)
 
 
 - 👀 **Story Highlights (multi-character Hindi + English voiceover):**

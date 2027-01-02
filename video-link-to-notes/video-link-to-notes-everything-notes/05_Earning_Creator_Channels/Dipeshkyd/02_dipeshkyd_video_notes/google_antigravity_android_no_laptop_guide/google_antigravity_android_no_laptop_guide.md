@@ -94,7 +94,7 @@ flowchart LR
 ### 🚀 Step 1: Mobile AI Era & AntiGem Kya Hai? (`00:00` – `00:51`)
 
 
-![AntiGem gRPC protocol concept slide](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_01_grpc_protocol_overview.jpg)
+![AntiGem gRPC protocol concept slide](screenshots/scene_01_grpc_protocol_overview.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** *"अपने लैपटॉप को तो आप फेंक ही दो क्योंकि Google का सबसे पावरफुल एंड एडवांस कोडिंग एजेंट Google Antigravity अब आप अपने फोन में यूज़ कर सकते हो — नो लैपटॉप, नो रिमोट डेस्कटॉप। अगर मेट्रो में ट्रैवल कर रहे हो या कॉलेज कैंटीन में बैठे हो, आइडिया आया तो instant execution!"*
@@ -106,10 +106,10 @@ flowchart LR
 ### 🌐 Step 2: Phone Par Banaye Gaye Real Projects (`00:52` – `01:01`)
 
 
-![Dipeshkyd portfolio website on mobile browser](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_02_dipeshkyd_portfolio.jpg)
+![Dipeshkyd portfolio website on mobile browser](screenshots/scene_02_dipeshkyd_portfolio.jpg)
 
 
-![PustakLinu fresh arrivals page on mobile browser](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_03_pustaklinu_project.jpg)
+![PustakLinu fresh arrivals page on mobile browser](screenshots/scene_03_pustaklinu_project.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** *"इससे मैंने अपने बहुत सारे प्रोजेक्ट बनाए हैं, जैसे मेरी portfolio website (`dipeshkyd.com`) और अभी एक पुराने books selling platform `pustaklinu.com` पर काम कर रहा हूँ — वो सब कुछ मैंने इसी से build किया है।"*
@@ -123,13 +123,13 @@ flowchart LR
 ### 📦 Step 3: GitHub Se AntiGem APK Download Karna (`01:02` – `01:46`)
 
 
-![Santoshkurmi AntiGem GitHub README badges](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_04_antigem_github_repo.jpg)
+![Santoshkurmi AntiGem GitHub README badges](screenshots/scene_04_antigem_github_repo.jpg)
 
 
-![GitHub Releases v1.0.7 page](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_05_github_release_v107.jpg)
+![GitHub Releases v1.0.7 page](screenshots/scene_05_github_release_v107.jpg)
 
 
-![Assets list showing antiGem-termux-v1.0.7-release.apk](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_06_apk_assets_download.jpg)
+![Assets list showing antiGem-termux-v1.0.7-release.apk](screenshots/scene_06_apk_assets_download.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** डिस्क्रिप्शन या pinned comment के link पर tap करें, GitHub पर login रखें, repo (`Santoshkurmi/antigem`) को एक star दें, नीचे **Releases** section में जाएं, latest release पर click करें, और **Assets** में से release APK download करें।
@@ -153,7 +153,7 @@ flowchart LR
 ### 🛡️ Step 4: APK Install & Google Play Protect Warning (`01:47` – `01:59`)
 
 
-![Google Play Protect App blocked warning](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_07_play_protect_warning.jpg)
+![Google Play Protect App blocked warning](screenshots/scene_07_play_protect_warning.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** *"Download करने के बाद अगर Play Protect warning आए तो **Install anyway** कर देना है, फिर app install हो जाएगा और सिंपली ओपन करें।"*
@@ -168,7 +168,7 @@ flowchart LR
 ### 🔐 Step 5: Required Android Permissions (`02:00` – `02:08`)
 
 
-![Welcome to AntiGem permissions screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_08_android_permissions.jpg)
+![Welcome to AntiGem permissions screen](screenshots/scene_08_android_permissions.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** *"ओपन करने के बाद बहुत सारी permissions मांगेगा — जैसे Notifications, Storage और Microphone। तो ये सारा चीज़ grant कर देना है और फिर **Continue to AntiGem** पर tap करें।"*
@@ -183,10 +183,10 @@ flowchart LR
 ### 🐧 Step 6: AntiGem Linux Environment Setup (`02:09` – `02:50`)
 
 
-![Initialize Linux Environment options](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_09_environment_setup.jpg)
+![Initialize Linux Environment options](screenshots/scene_09_environment_setup.jpg)
 
 
-![Local Linux Tools Ready confirmation screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_10_linux_tools_ready.jpg)
+![Local Linux Tools Ready confirmation screen](screenshots/scene_10_linux_tools_ready.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** *"AntiGem Environment बहुत ही important part है, इसको miss मत करना। इसमें तीन option दिख रहे हैं — सबसे पहला है GitHub और मैं ज्यादातर यही recommend करता हूँ। **Download & Install AntiGem (~350MB)** पर क्लिक करो और extract होने दो। Green tick आ गया तो समझ लो हो गया, फिर **Get Started** पर tap करो।"*
@@ -211,7 +211,7 @@ flowchart LR
 ### 🖥️ Step 7: Terminal App Setup (`AntiTerm` vs `Termux`) (`02:51` – `03:09`)
 
 
-![Terminal App Setup screen showing AntiTerm and Termux](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_11_terminal_app_setup.jpg)
+![Terminal App Setup screen showing AntiTerm and Termux](screenshots/scene_11_terminal_app_setup.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** *"इसमें दो चीज़ देखने को मिल रहे हैं — **AntiTerm** और **Termux**। अगर Termux जैसा feel चाहिए तो वो select करो, और AntiGem जैसी UI चाहिए तो AntiTerm। मैं recommend करता हूँ **Termux** ही use करो। फिर **Save & Continue** पर क्लिक करो।"*
@@ -227,10 +227,10 @@ flowchart LR
 ### 🔑 Step 8: Google Account Sign-In & Authentication (`03:10` – `03:32`)
 
 
-![Sign In with Browser dialog](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_12_signin_browser_dialog.jpg)
+![Sign In with Browser dialog](screenshots/scene_12_signin_browser_dialog.jpg)
 
 
-![Google Antigravity authentication success page](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_13_google_auth_success.jpg)
+![Google Antigravity authentication success page](screenshots/scene_13_google_auth_success.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** *"अब Sign In पर tap करो, **Open Browser** करो। ये directly browser में खुलेगा — अगर आपके पास Google Antigravity का premium account है तो वही use करो। Authenticate होते ही back करके AntiGem में वापस आ जाओ।"*
@@ -245,10 +245,10 @@ flowchart LR
 ### 🧠 Step 9: AI Models Select Karna (`03:33` – `03:48`)
 
 
-![Google Gemini model selector](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_14_model_selector_gemini.jpg)
+![Google Gemini model selector](screenshots/scene_14_model_selector_gemini.jpg)
 
 
-![Anthropic Claude model selector](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_15_model_selector_claude.jpg)
+![Anthropic Claude model selector](screenshots/scene_15_model_selector_claude.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** *"Boom! देख सकते हो हमारा `Gemini 3.8 Flash` मॉडल दिख रहा है। इसमें `3.7`, `3.6 Flash`, `3.1 Pro`, `GPT`, और Anthropic का `Claude` भी है!"*
@@ -268,13 +268,13 @@ flowchart LR
 ### 💻 Step 10: Code Editor, Git, Browser & MCP Setup (`03:49` – `04:11`)
 
 
-![AntiGem Code Editor and File Explorer with Git tab](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_16a_code_editor_files.jpg)
+![AntiGem Code Editor and File Explorer with Git tab](screenshots/scene_16a_code_editor_files.jpg)
 
 
-![AntiGem MCP Servers configuration screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_16b_mcp_servers_settings.jpg)
+![AntiGem MCP Servers configuration screen](screenshots/scene_16b_mcp_servers_settings.jpg)
 
 
-![AntiGem Settings and Preferences screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_17_settings_preferences.jpg)
+![AntiGem Settings and Preferences screen](screenshots/scene_17_settings_preferences.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** *"इधर हमारा Browser, इधर Terminal, और इधर Git व file project कहाँ save करना है सब देख सकते हो। Settings में जाकर **MCP** वगैरह देख सकते हो — मैं recommend करता हूँ **Browser MCP** already enable कर लो, और Plugins/Skills store भी चेक कर सकते हो।"*
@@ -299,13 +299,13 @@ flowchart LR
 ### 🧪 Step 11: Live Test — Chat Token Usage & AI Image Generation (`04:12` – `04:52`)
 
 
-![Live chat greeting test with token count](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_18_live_chat_token_usage.jpg)
+![Live chat greeting test with token count](screenshots/scene_18_live_chat_token_usage.jpg)
 
 
-![AI generated cat image chat result with filename](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_19a_cat_prompt_result.jpg)
+![AI generated cat image chat result with filename](screenshots/scene_19a_cat_prompt_result.jpg)
 
 
-![Full screen preview of generated calico kitten](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_19b_cute_cat_generated.jpg)
+![Full screen preview of generated calico kitten](screenshots/scene_19b_cute_cat_generated.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** *"देखो `hii` भेजने पर कितने tokens use किए — `13.2k`! अब चलो एक cat की photo generate कराते हैं — `generate a cute cat`। यार इसका power देखो, मैंने बस prompt दिया और कितनी beautiful cat generate कर दी!"*
@@ -325,7 +325,7 @@ flowchart LR
 ### 💬 Step 12: Troubleshooting & Community Support (`04:53` – `05:13`)
 
 
-![Troubleshooting comment CTA](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_no_laptop_guide/screenshots/scene_20_troubleshooting_cta.jpg)
+![Troubleshooting comment CTA](screenshots/scene_20_troubleshooting_cta.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** *"अगर setup में कोई भी doubt या दिक्कत आए तो comment box में अपना **Phone Model + exact error** लिख कर सेंड कर देना — मैं personally reply दूँगा। AntiGem से project कैसे बनाएं और deploy करें इसका tutorial चाहिए तो comment करो!"*

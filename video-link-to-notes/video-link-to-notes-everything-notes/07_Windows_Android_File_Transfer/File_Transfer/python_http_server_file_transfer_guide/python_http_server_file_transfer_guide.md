@@ -70,7 +70,7 @@ flowchart LR
 - 🛠️ **Prerequisites:** Laptop में `Python 3` पहले से install होना चाहिए, और laptop व phone/tablet दोनों **एक ही Wi-Fi network** (या mobile hotspot) पर connected हों।
 
 
-![One Command python -m http.server 8789](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/python_http_server_file_transfer_guide/screenshots/scene_01_intro_command.jpg)
+![One Command python -m http.server 8789](screenshots/scene_01_intro_command.jpg)
 
 
 ---
@@ -82,7 +82,7 @@ flowchart LR
 - 🛠️ **क्यों काम करता है:** Address bar में `cmd` लिखकर `Enter` दबाने से Command Prompt सीधे उसी folder path (`C:\Movies>`) के अंदर खुलता है, तो आपको `cd` command नहीं लिखना पड़ता।
 
 
-![Open cmd from File Explorer Address Bar](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/python_http_server_file_transfer_guide/screenshots/scene_02_address_bar_cmd.jpg)
+![Open cmd from File Explorer Address Bar](screenshots/scene_02_address_bar_cmd.jpg)
 
 
 ---
@@ -94,7 +94,7 @@ flowchart LR
 - 🛠️ **कैसे पढ़ें:** हमेशा **Wireless LAN adapter Wi-Fi** (या active LAN adapter) वाला IPv4 address ही note करें — `192.168.x.x` या `10.x.x.x` जैसा दिखता है (हर Wi-Fi router पर नंबर अलग हो सकता है)।
 
 
-![Get IPv4 Address using ipconfig](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/python_http_server_file_transfer_guide/screenshots/scene_03_ipconfig_ipv4.jpg)
+![Get IPv4 Address using ipconfig](screenshots/scene_03_ipconfig_ipv4.jpg)
 
 
 ---
@@ -108,10 +108,10 @@ flowchart LR
 - 🛠️ **जरूरी ध्यान:** अगर Windows Firewall में `Allow` नहीं किया (या केवल Public box ticked रह गया और Private off है), तो phone से page load नहीं होगा।
 
 
-![Run python -m http.server 8789 in CMD](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/python_http_server_file_transfer_guide/screenshots/scene_04_python_http_server.jpg)
+![Run python -m http.server 8789 in CMD](screenshots/scene_04_python_http_server.jpg)
 
 
-![Allow Python in Windows Security Firewall](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/python_http_server_file_transfer_guide/screenshots/scene_05_windows_firewall_allow.jpg)
+![Allow Python in Windows Security Firewall](screenshots/scene_05_windows_firewall_allow.jpg)
 
 
 ---
@@ -123,7 +123,7 @@ flowchart LR
 - 🛠️ **Tips:** आप इस server से सिर्फ़ videos ही नहीं, बल्कि `.pdf`, images, `.zip`, या `.apk` भी एक tap में wireless download कर सकते हैं।
 
 
-![Directory listing on Tablet Browser](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/python_http_server_file_transfer_guide/screenshots/scene_06_browser_directory_listing.jpg)
+![Directory listing on Tablet Browser](screenshots/scene_06_browser_directory_listing.jpg)
 
 
 ---
@@ -136,10 +136,10 @@ flowchart LR
   2. काम पूरा होते ही CMD window में **`Ctrl + C`** दबाने पर `^C Keyboard interrupt received, exiting.` लिखकर server तुरंत बंद हो जाता है।
 
 
-![Public Wi-Fi Security Risk Warning](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/python_http_server_file_transfer_guide/screenshots/scene_07_public_wifi_risk_warning.jpg)
+![Public Wi-Fi Security Risk Warning](screenshots/scene_07_public_wifi_risk_warning.jpg)
 
 
-![Stop Server with Ctrl + C](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/python_http_server_file_transfer_guide/screenshots/scene_08_ctrl_c_stop_server.jpg)
+![Stop Server with Ctrl + C](screenshots/scene_08_ctrl_c_stop_server.jpg)
 
 
 ---

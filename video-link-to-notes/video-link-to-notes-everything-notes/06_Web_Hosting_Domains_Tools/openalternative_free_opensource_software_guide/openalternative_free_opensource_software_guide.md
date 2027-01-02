@@ -111,7 +111,7 @@ flowchart LR
 ### 🌐 Step 2: `openalternative.co` Kholna Aur Popular Categories Dekhna (`00:10 – 00:22`)
 
 
-![OpenAlternative URL bar pointing to openalternative.co](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/screenshots/scene_01_openalternative_url.jpg)
+![OpenAlternative URL bar pointing to openalternative.co](screenshots/scene_01_openalternative_url.jpg)
 
 
 - **🗣️ Speaker ne kya kaha (Verbatim):**
@@ -128,10 +128,10 @@ flowchart LR
     - 📓 **Notion** — `23 alternatives`
 
 
-![Popular software cards: Spotify, Claude, CapCut, Lovable](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/screenshots/scene_03_popular_alternatives_grid.jpg)
+![Popular software cards: Spotify, Claude, CapCut, Lovable](screenshots/scene_03_popular_alternatives_grid.jpg)
 
 
-![Claude Code (19 alternatives) and Notion (23 alternatives) cards](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/screenshots/scene_02_claude_code_notion_cards.jpg)
+![Claude Code (19 alternatives) and Notion (23 alternatives) cards](screenshots/scene_02_claude_code_notion_cards.jpg)
 
 
 - **🛠️ Exact steps kaise karein:**
@@ -158,7 +158,7 @@ flowchart LR
 #### `#1 Navidrome` — Self-Hosted Personal Spotify Server
 
 
-![Spotify Alternative #1: Navidrome](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/screenshots/scene_05_spotify_navidrome.jpg)
+![Spotify Alternative #1: Navidrome](screenshots/scene_05_spotify_navidrome.jpg)
 
 
 - **👀 On-screen exact text:**
@@ -171,10 +171,10 @@ flowchart LR
 #### `#2 Nuclear` — Free Desktop Music Player (No Server Needed)
 
 
-![Spotify Alternative #2: Nuclear](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/screenshots/scene_06_spotify_nuclear.jpg)
+![Spotify Alternative #2: Nuclear](screenshots/scene_06_spotify_nuclear.jpg)
 
 
-![Nuclear detailed description on OpenAlternative](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/screenshots/scene_04_nuclear_description.jpg)
+![Nuclear detailed description on OpenAlternative](screenshots/scene_04_nuclear_description.jpg)
 
 
 - **👀 On-screen exact text:**
@@ -199,7 +199,7 @@ flowchart LR
 #### `#1 OpenCode` — Most Popular Open-Source AI Coding Agent (`234.7K ★`, MIT)
 
 
-![Claude Code Alternative #1: OpenCode](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/screenshots/scene_07_claude_code_opencode.jpg)
+![Claude Code Alternative #1: OpenCode](screenshots/scene_07_claude_code_opencode.jpg)
 
 
 - **👀 On-screen exact text:**
@@ -220,7 +220,7 @@ flowchart LR
 #### `#2 Codex CLI` & `#3 Pi` — Terminal AI Coding Agents
 
 
-![Claude Code Alternatives #2 Codex CLI and #3 Pi](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/screenshots/scene_08_claude_code_codex_pi.jpg)
+![Claude Code Alternatives #2 Codex CLI and #3 Pi](screenshots/scene_08_claude_code_codex_pi.jpg)
 
 
 - **👀 `#2 Codex CLI` (`openai/codex`, `139.3K ★`, Apache-2.0):**
@@ -236,13 +236,13 @@ flowchart LR
 Is short segment mein creator rapidly `openalternative.co` ki main directory scroll karte hain, jismein bahut saare top-rated open-source projects ek sath dikhte hain:
 
 
-![OSS Grid: Langflow, Paperclip, Orca, Pi, Excalidraw, RustDesk](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/screenshots/scene_09_oss_grid_langflow_paperclip_orca_pi.jpg)
+![OSS Grid: Langflow, Paperclip, Orca, Pi, Excalidraw, RustDesk](screenshots/scene_09_oss_grid_langflow_paperclip_orca_pi.jpg)
 
 
-![OSS Grid: Dify, Open WebUI, Langflow, Paperclip](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/screenshots/scene_10_oss_grid_dify_openwebui_langflow_paperclip.jpg)
+![OSS Grid: Dify, Open WebUI, Langflow, Paperclip](screenshots/scene_10_oss_grid_dify_openwebui_langflow_paperclip.jpg)
 
 
-![OSS Grid: CRM, Hanko, OpenPanel, Macro Tasks, Macro Docs](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/screenshots/scene_11_oss_grid_openpanel_macro_baserow_proton.jpg)
+![OSS Grid: CRM, Hanko, OpenPanel, Macro Tasks, Macro Docs](screenshots/scene_11_oss_grid_openpanel_macro_baserow_proton.jpg)
 
 
 - **🛠️ Key tools spotted in these 3 frames:**
@@ -256,7 +256,7 @@ Is short segment mein creator rapidly `openalternative.co` ki main directory scr
 ### 🏁 Step 6: Homepage Featured Tools, Netflix Alternative & Outro (`00:46 – 00:57`)
 
 
-![OpenAlternative Homepage Hero: Firecrawl, Postiz, Novu](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/openalternative_free_opensource_software_guide/screenshots/scene_12_hero_firecrawl_postiz_novu.jpg)
+![OpenAlternative Homepage Hero: Firecrawl, Postiz, Novu](screenshots/scene_12_hero_firecrawl_postiz_novu.jpg)
 
 
 - **🗣️ Speaker ne kya kaha (Verbatim):**

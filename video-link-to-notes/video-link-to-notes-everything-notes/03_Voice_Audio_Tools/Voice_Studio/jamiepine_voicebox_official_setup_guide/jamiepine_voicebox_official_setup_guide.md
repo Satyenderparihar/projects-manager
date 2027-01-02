@@ -100,9 +100,9 @@ flowchart LR
 
 ### 1️⃣ Voicebox Main Dashboard & Audio Waveform
 
-![Voicebox Main UI Dashboard & Profiles](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/jamiepine_voicebox_official_setup_guide/screenshots/scene_01_voicebox_main_ui.png)
+![Voicebox Main UI Dashboard & Profiles](screenshots/scene_01_voicebox_main_ui.png)
 
-![Voicebox Speech Generation Workspace](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/jamiepine_voicebox_official_setup_guide/screenshots/scene_02_voicebox_cloning_studio.png)
+![Voicebox Speech Generation Workspace](screenshots/scene_02_voicebox_cloning_studio.png)
 
 - 👀 **Features On-Screen:** Left sidebar से Voices, Stories, Dictation/Captures, Models, और Settings खोलते हैं। हर voice card पर preview, download, edit, और delete buttons मिलते हैं, नीचे live yellow waveform scrubber (`0:07 / 0:10`) चलता है।
 - 📄 **Unlimited Length + Provenance:** Text `50,000` characters तक जा सकता है (Indic/Arabic/CJK punctuation और `[tags]` को बचाकर `100–5,000` char chunks में split + `0–200ms` crossfade), और हर generation के **Original**, **Effects**, व **Takes** versions सुरक्षित रहते हैं।
@@ -111,7 +111,7 @@ flowchart LR
 
 ### 2️⃣ Multi-Track Stories Timeline & Spotify `pedalboard` Effects
 
-![Voicebox Stories Timeline Editor](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/jamiepine_voicebox_official_setup_guide/screenshots/scene_03_voicebox_stories_effects.png)
+![Voicebox Stories Timeline Editor](screenshots/scene_03_voicebox_stories_effects.png)
 
 - 🎬 **Stories Editor:** Conversations, podcasts और audiobooks के लिए multi-track timeline (drag-and-drop, inline trim/split, synchronized playhead, per-clip version pinning, और **M4B/MP3 Export Audio**)।
 - 🎚️ **8 `pedalboard` Audio Effects + 4 Built-in Presets (`Robotic`, `Radio`, `Echo Chamber`, `Deep Voice`):**
@@ -121,7 +121,7 @@ flowchart LR
 
 ### 3️⃣ Clone Voice (`Upload` / `Record` / `System Audio`) & Global Dictation
 
-![Voicebox Clone Voice Modal](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/jamiepine_voicebox_official_setup_guide/screenshots/scene_04_voicebox_models_dictation.png)
+![Voicebox Clone Voice Modal](screenshots/scene_04_voicebox_models_dictation.png)
 
 - 🛠️ **3 Ways to Clone a Voice:** **Upload** audio file, सीधे mic से **Record**, या **System Audio** capture करें + optional **Reference Text** व Language (`English`, Hindi via Chatterbox, आदि) चुनकर **Create Profile** दबाएँ!
 - 🎤 **Global Dictation (`WisprFlow` Alternative):** System-wide hotkey (push-to-talk या tap-toggle — hold के बीच `Space` दबाने पर toggle mode में upgrade!) + floating pill (`recording → transcribing → refining → speaking`)। macOS में focused text box में auto-paste भी काम करता है।

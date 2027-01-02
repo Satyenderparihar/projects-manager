@@ -61,7 +61,7 @@ flowchart LR
 
 अक्सर मोबाइल वॉयस असिस्टेंट जैसे Skydive हाई सब्सक्रिप्शन फीस चार्ज करते हैं और आपका पर्सनल डेटा थर्ड-पार्टी सर्वर पर स्टोर करते हैं। DeepX मॉडल के तहत, फोन की वॉयस प्रोसेसिंग पाइपलाइन को लोकलाइज़्ड और फ्री-टियर APIs के साथ कॉन्फ़िगर किया जाता है।
 
-![scene_01_thumb](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/screenshots/scene_01_thumb.jpg)
+![scene_01_thumb](screenshots/scene_01_thumb.jpg)
 
 **मुख्य आर्किटेक्चरल सिद्धांत:**
 - **Zero Cloud Dependence for Basic Ops**: डिवाइस पर बुनियादी वॉयस रिकॉग्निशन और सिस्टम कमांड्स बिना इंटरनेट के प्रोसेस हो सकें।

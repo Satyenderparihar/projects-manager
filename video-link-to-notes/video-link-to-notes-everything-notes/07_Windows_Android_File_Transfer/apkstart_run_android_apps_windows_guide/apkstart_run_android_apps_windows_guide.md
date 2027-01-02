@@ -75,7 +75,7 @@ flowchart LR
   - BlueStacks, LDPlayer या GameLoop जैसे heavy emulators हर बार पूरा Android tablet interface खोलते हैं, ads दिखाते हैं और RAM घेरते हैं। **ApkStart** उन्हें आपके सामने से हटा देता है ताकि हर Android app Windows software की तरह सीधे खुले।
 
 
-![ApkStart GitHub Intro & Badges](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/apkstart_run_android_apps_windows_guide/screenshots/scene_01_apkstart_intro.jpg)
+![ApkStart GitHub Intro & Badges](screenshots/scene_01_apkstart_intro.jpg)
 
 
 ---
@@ -94,7 +94,7 @@ flowchart LR
   3. **Interface Language** dropdown खोलकर **English** select करें — पूरा app interface तुरंत English में switch हो जाएगा।
 
 
-![ApkStart English UI Instruction](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/apkstart_run_android_apps_windows_guide/screenshots/scene_02_apkstart_english_ui_features.jpg)
+![ApkStart English UI Instruction](screenshots/scene_02_apkstart_english_ui_features.jpg)
 
 
 ---
@@ -111,10 +111,10 @@ flowchart LR
   - 🌐 **No Virtual Network Adapter:** Android side QEMU user-mode NAT से चलता है, इसलिए Windows में कोई extra virtual adapter या driver install नहीं होता।
 
 
-![ApkStart README Core Features](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/apkstart_run_android_apps_windows_guide/screenshots/scene_03_apkstart_features_readme.jpg)
+![ApkStart README Core Features](screenshots/scene_03_apkstart_features_readme.jpg)
 
 
-![ApkStart GitHub Repo Overview](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/apkstart_run_android_apps_windows_guide/screenshots/scene_04_github_repo_files.jpg)
+![ApkStart GitHub Repo Overview](screenshots/scene_04_github_repo_files.jpg)
 
 
 ---
@@ -131,7 +131,7 @@ flowchart LR
   - **Option C — Source से Run करें (Developers के लिए):** नीचे Command Cheat Sheet में `git clone` + `npm` commands दिए हैं।
 
 
-![RoutineMiku apkstart Repository Files](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/apkstart_run_android_apps_windows_guide/screenshots/scene_05_github_url_routinemiku_apkstart.jpg)
+![RoutineMiku apkstart Repository Files](screenshots/scene_05_github_url_routinemiku_apkstart.jpg)
 
 
 ---

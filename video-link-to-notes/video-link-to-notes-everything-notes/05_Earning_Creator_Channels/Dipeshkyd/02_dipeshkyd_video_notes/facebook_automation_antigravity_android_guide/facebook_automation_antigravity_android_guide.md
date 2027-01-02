@@ -89,7 +89,7 @@ flowchart LR
 ### 🚀 Intro & Live Proof (`00:00 – 01:14`)
 
 
-![Intro Autopilot Overview](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_01_intro_autopilot.jpg)
+![Intro Autopilot Overview](screenshots/scene_01_intro_autopilot.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा:** अब Facebook पर मैन्युअली पोस्ट करना, डिज़ाइन बनाना, टाइटल/हैशटैग लिखना और ट्रेंडिंग टॉपिक ढूँढना बंद करो। आज हम ये पूरी प्रक्रिया **Android फ़ोन पर बिना किसी कॉस्ट के** Autopilot mode में चलाएँगे — पहले Antigravity और Free **OpenCode** (DeepSeek, MiniMax जैसे पावरफुल फ्री मॉडल्स) सेटअप करेंगे, फिर **Google Flow MCP** और **Facebook MCP** कनेक्ट करके लाइव पोस्टिंग टेस्ट करेंगे।
@@ -100,10 +100,10 @@ flowchart LR
 ### 📦 Step 1: WhatsApp Channel & GitHub से AntiGem APK Download (`01:15 – 02:01`)
 
 
-![Deep X WhatsApp Channel](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_02_whatsapp_channel.jpg)
+![Deep X WhatsApp Channel](screenshots/scene_02_whatsapp_channel.jpg)
 
 
-![GitHub Releases APK Download](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_03_github_releases_apk.jpg)
+![GitHub Releases APK Download](screenshots/scene_03_github_releases_apk.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा:** [Deep X WhatsApp Channel](https://whatsapp.com/channel/0029VbDfNJMBFLgTu35hw72h) या डिस्क्रिप्शन में दिए GitHub लिंक पर क्लिक करो। AntiGem के अंदर आप Claude, Codex, OpenCode, Antigravity और खुद की Custom API भी यूज़ कर सकते हो। नीचे स्क्रॉल करके **Releases** सेक्शन खोलो और हमेशा वह वर्ज़न डाउनलोड करो जिसके आगे **`Latest`** का हरा बैज हो। **Assets** पर क्लिक करके APK डाउनलोड करें।
@@ -122,10 +122,10 @@ flowchart LR
 ### 🛡️ Step 2: Play Protect Off करके APK Install & Linux Environment (`02:02 – 02:44`)
 
 
-![Play Protect Turn Off](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_04_play_protect_off.jpg)
+![Play Protect Turn Off](screenshots/scene_04_play_protect_off.jpg)
 
 
-![Full Linux Environment Setup](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_05_full_environment_setup.jpg)
+![Full Linux Environment Setup](screenshots/scene_05_full_environment_setup.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा:**
@@ -142,13 +142,13 @@ flowchart LR
 ### 🤖 Step 3: 4 Coding Agents चुनना, Gmail Login & Free OpenCode Setup (`02:45 – 04:56`)
 
 
-![Choose Your Agents](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_06_four_agents_picker.jpg)
+![Choose Your Agents](screenshots/scene_06_four_agents_picker.jpg)
 
 
-![OpenCode Free Models List](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_07_opencode_free_models.jpg)
+![OpenCode Free Models List](screenshots/scene_07_opencode_free_models.jpg)
 
 
-![OpenCode Custom Providers 240](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_08_connect_provider_api.jpg)
+![OpenCode Custom Providers 240](screenshots/scene_08_connect_provider_api.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा:**
@@ -172,10 +172,10 @@ flowchart LR
 ### 🎙️ Step 4: Voice Chat Agent & `Antigravity CLI (agy)` Update (`04:57 – 05:49`)
 
 
-![Update Antigravity CLI agy](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_09_update_antigravity_cli.jpg)
+![Update Antigravity CLI agy](screenshots/scene_09_update_antigravity_cli.jpg)
 
 
-![Chat List & Conversation Options](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_10_voice_chat_agent.jpg)
+![Chat List & Conversation Options](screenshots/scene_10_voice_chat_agent.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा:** नीचे माइक (Mic) आइकन से मिलने वाला **Voice Chat** बाकी ऐप्स (ChatGPT/Gemini के साधारण असिस्टेंट) से अलग है — यह एक **रियल AI Agent** की तरह काम करता है जो बोलने पर वेबसाइट, ऐप, ऑटोमेशन या वीडियो तक बना देता है।
@@ -189,16 +189,16 @@ flowchart LR
 ### 🧭 Step 5: AntiGem App, Workspace & Settings Tour (`05:50 – 09:29`)
 
 
-![Code Editor & Floating Icons](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_11_code_editor_project.jpg)
+![Code Editor & Floating Icons](screenshots/scene_11_code_editor_project.jpg)
 
 
-![Chat Header Icons](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_12_settings_chat_header.jpg)
+![Chat Header Icons](screenshots/scene_12_settings_chat_header.jpg)
 
 
-![Agents Settings Screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_13_settings_agents_jarvis.jpg)
+![Agents Settings Screen](screenshots/scene_13_settings_agents_jarvis.jpg)
 
 
-![GitHub Device Authorize](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_14_github_login_code.jpg)
+![GitHub Device Authorize](screenshots/scene_14_github_login_code.jpg)
 
 
 - 👀 **Floating Icon & Header Tools:** दाएँ फ्लोटिंग बार (या Settings में **Chat Header Icons** ऑन करके ऊपर की पट्टी) में 6 टूल्स मिलते हैं:
@@ -223,10 +223,10 @@ flowchart LR
 ### 🌐 Step 6: Built-in Browser में Gmail & Facebook Login + AI Thumbnails (`09:30 – 10:21`)
 
 
-![Facebook Login in Built-in Browser](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_15_browser_facebook_login.jpg)
+![Facebook Login in Built-in Browser](screenshots/scene_15_browser_facebook_login.jpg)
 
 
-![AI Generated Thumbnail Showcase](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_16_ai_thumbnails_showcase.jpg)
+![AI Generated Thumbnail Showcase](screenshots/scene_16_ai_thumbnails_showcase.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा:**
@@ -240,7 +240,7 @@ flowchart LR
 ### 🧩 Step 7: Custom AntiGem Plugins & Skills Install (`10:22 – 11:16`)
 
 
-![Custom AntiGem Plugins Repositories](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_17_custom_plugins_skills.jpg)
+![Custom AntiGem Plugins Repositories](screenshots/scene_17_custom_plugins_skills.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा:** **Settings → Custom AntiGem Plugins → Repositories** टैब खोलें। यहाँ से चारों मुख्य स्किल्स इंस्टॉल करें:
@@ -260,10 +260,10 @@ flowchart LR
 ### 🔌 Step 8: MCP Server Connection — Antigravity & OpenCode दोनों में (`11:17 – 12:21`)
 
 
-![Antigravity MCP Servers Connected](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_18_antigravity_mcp_servers.jpg)
+![Antigravity MCP Servers Connected](screenshots/scene_18_antigravity_mcp_servers.jpg)
 
 
-![OpenCode MCP Servers Quick Presets](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_19_opencode_mcp_setup.jpg)
+![OpenCode MCP Servers Quick Presets](screenshots/scene_19_opencode_mcp_setup.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा:** *"अगर आप सिर्फ़ स्किल इंस्टॉल कर लेते हो और MCP कनेक्ट नहीं करते हो, तो एजेंट काम ही नहीं करेगा!"*
@@ -284,13 +284,13 @@ flowchart LR
 ### 🎨 Step 9: `/plu:` Slash Command & Google Flow से AI Poster Generation (`12:22 – 13:57`)
 
 
-![Slash plu Popup Skills](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_20_plu_popup_skills.jpg)
+![Slash plu Popup Skills](screenshots/scene_20_plu_popup_skills.jpg)
 
 
-![Google Flow Typed Prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_21_google_flow_prompt.jpg)
+![Google Flow Typed Prompt](screenshots/scene_21_google_flow_prompt.jpg)
 
 
-![Google Flow Generated Images](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_22_google_flow_images.jpg)
+![Google Flow Generated Images](screenshots/scene_22_google_flow_images.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा:** चैट बॉक्स में **`/plu:`** टाइप करो (`plu` = plugin)। पॉपअप में 4 मुख्य प्लगइन्स दिखते हैं:
@@ -316,22 +316,22 @@ premium type text effect that look modern
 ### 📤 Step 10: Facebook MCP से Auto Carousel Post & Live Text Posts (`13:58 – 16:44`)
 
 
-![Facebook Upload Prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_23_facebook_upload_prompt.jpg)
+![Facebook Upload Prompt](screenshots/scene_23_facebook_upload_prompt.jpg)
 
 
-![Facebook MCP Auto Posting](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_24_facebook_mcp_posting.jpg)
+![Facebook MCP Auto Posting](screenshots/scene_24_facebook_mcp_posting.jpg)
 
 
-![Facebook Post Success Message](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_25_facebook_post_success.jpg)
+![Facebook Post Success Message](screenshots/scene_25_facebook_post_success.jpg)
 
 
-![Elephant Live Post on Facebook](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_26_elephant_fb_post.jpg)
+![Elephant Live Post on Facebook](screenshots/scene_26_elephant_fb_post.jpg)
 
 
-![Tiger Live Post on Facebook](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_30_elephant_text_prompt.jpg)
+![Tiger Live Post on Facebook](screenshots/scene_30_elephant_text_prompt.jpg)
 
 
-![Tiger Post Feed Proof](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_27_tiger_fb_post.jpg)
+![Tiger Post Feed Proof](screenshots/scene_27_tiger_fb_post.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा:** जैसे ही इमेज बनीं, बस एक लाइन लिखकर Facebook पर ऑटो-पोस्ट कराया। स्पीकर ने बताया कि आप किसी भी रेफ़रेंस इमेज को देकर नई न्यूज़/पोस्टर बनवा सकते हैं, या *"100 motivational quotes"* की फ़ाइल देकर रोज़ 5–5 पोस्ट ऑटो-अपलोड करा सकते हैं (और Facebook पोस्ट पर भी monetization/कमाई होती है!)।
@@ -363,13 +363,13 @@ explain about a tiger also
 ### 🆓 Step 11: 100% Free OpenCode (`DeepSeek V4.1 Flash Free`) से Full Autopilot Test (`16:45 – 18:29`)
 
 
-![OpenCode White Snake Prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_31_opencode_snake_prompt.jpg)
+![OpenCode White Snake Prompt](screenshots/scene_31_opencode_snake_prompt.jpg)
 
 
-![OpenCode Generated SNOWY Poster](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_28_opencode_flow_result.jpg)
+![OpenCode Generated SNOWY Poster](screenshots/scene_28_opencode_flow_result.jpg)
 
 
-![OpenCode Facebook Auto-Post Result](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/facebook_automation_antigravity_android_guide/screenshots/scene_29_opencode_fb_result.jpg)
+![OpenCode Facebook Auto-Post Result](screenshots/scene_29_opencode_fb_result.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा:** अगर आपके पास Google Antigravity या Claude का subscription नहीं है तो भी **बिल्कुल टेंशन नहीं!** यही सेम वर्कफ़्लो **OpenCode** में **100% फ्री मॉडल** के साथ भी उतनी ही बढ़िया क्वालिटी से चलता है क्योंकि इमेज जनरेशन **Google Flow** करता है।

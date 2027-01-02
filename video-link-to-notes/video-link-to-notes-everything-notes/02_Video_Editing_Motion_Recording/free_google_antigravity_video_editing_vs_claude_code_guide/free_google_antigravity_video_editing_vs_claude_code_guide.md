@@ -91,13 +91,13 @@ flowchart TD
 - 💡 **मुख्य निष्कर्ष:** Speaker ने स्पष्ट कहा कि **Claude** और **Antigravity** दोनों के edits लगभग एक जैसे दिखते हैं—लेकिन वीडियो के अंत में वह Antigravity की hidden **weekly limit** भी बताएंगे जिसे ज्यादातर creators छुपा देते हैं।
 
 
-![Soda Can Side-by-Side Comparison: Claude Result vs Antigravity Result](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_01_intro_demo_soda_can.jpg)
+![Soda Can Side-by-Side Comparison: Claude Result vs Antigravity Result](screenshots/scene_01_intro_demo_soda_can.jpg)
 
 
-![Lamp Lighting Side-by-Side Comparison: Claude Result vs Antigravity Result](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_02_intro_demo_lamp.jpg)
+![Lamp Lighting Side-by-Side Comparison: Claude Result vs Antigravity Result](screenshots/scene_02_intro_demo_lamp.jpg)
 
 
-![Creator Introducing Claude-Level Editing Comparison](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_03_intro_comparison.jpg)
+![Creator Introducing Claude-Level Editing Comparison](screenshots/scene_03_intro_comparison.jpg)
 
 
 ---
@@ -117,7 +117,7 @@ flowchart TD
   3. Install करके अपने Google account से sign in करें।
 
 
-![Download Google Antigravity Desktop App v2.42.0](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_04_antigravity_desktop.jpg)
+![Download Google Antigravity Desktop App v2.42.0](screenshots/scene_04_antigravity_desktop.jpg)
 
 
 ---
@@ -149,10 +149,10 @@ set up, simply reply **DONE**.
 ```
 
 
-![Google Antigravity Welcome Screen and Prompt Box](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_05_install_tools_prompt.jpg)
+![Google Antigravity Welcome Screen and Prompt Box](screenshots/scene_05_install_tools_prompt.jpg)
 
 
-![Exact Verbatim Tool Installation Prompt in Antigravity](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/extra_05b_tools_prompt_full.jpg)
+![Exact Verbatim Tool Installation Prompt in Antigravity](screenshots/extra_05b_tools_prompt_full.jpg)
 
 
 - 🔍 **Antigravity ने Background में क्या-क्या Install & Verify किया (`scene_06` & `scene_08` से verbatim):**
@@ -162,7 +162,7 @@ set up, simply reply **DONE**.
   - **Total Setup Time shown:** `Worked for 10m • 5/5 steps • DONE`
 
 
-![Antigravity Automatically Installing Whisper, Remotion, and Python Video Libraries](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_06_tools_installing.jpg)
+![Antigravity Automatically Installing Whisper, Remotion, and Python Video Libraries](screenshots/scene_06_tools_installing.jpg)
 
 
 > 💡 **TIP:** 
@@ -182,10 +182,10 @@ set up, simply reply **DONE**.
   2. Antigravity में `Open workspace` पर click करके उस `video editing` folder को select करें (`Select Folder`) और attach कर दें।
 
 
-![Creating the Dedicated Editing Folder on Desktop](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_07_editing_folder_setup.jpg)
+![Creating the Dedicated Editing Folder on Desktop](screenshots/scene_07_editing_folder_setup.jpg)
 
 
-![Attaching the video editing Folder as Workspace in Antigravity](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_08_folder_in_antigravity.jpg)
+![Attaching the video editing Folder as Workspace in Antigravity](screenshots/scene_08_folder_in_antigravity.jpg)
 
 
 > ❗ **IMPORTANT:** 
@@ -202,10 +202,10 @@ set up, simply reply **DONE**.
   3. अब chat में वही files (`raw.mp4` और `reference.mp4`) upload/reference करें और अपनी सामान्य भाषा (Hindi/Hinglish/English) में requirements लिखें।
 
 
-![ChatGPT Project Settings Instructions for prompt generator](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_09_chatgpt_project_instructions.jpg)
+![ChatGPT Project Settings Instructions for prompt generator](screenshots/scene_09_chatgpt_project_instructions.jpg)
 
 
-![Uploading raw.mp4 and reference.mp4 inside ChatGPT prompt generator](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_10_chatgpt_user_prompt.jpg)
+![Uploading raw.mp4 and reference.mp4 inside ChatGPT prompt generator](screenshots/scene_10_chatgpt_user_prompt.jpg)
 
 
 - 👀 **Creator ने ChatGPT में क्या टाइप किया (screen से):**
@@ -266,10 +266,10 @@ Start by analyzing both uploaded video files.
 ```
 
 
-![ChatGPT Generating the Detailed Frame-by-Frame Master Prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_11_chatgpt_detailed_prompt.jpg)
+![ChatGPT Generating the Detailed Frame-by-Frame Master Prompt](screenshots/scene_11_chatgpt_detailed_prompt.jpg)
 
 
-![ChatGPT Key Improvements Summary and Copyright Pro Tip](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/extra_11b_chatgpt_prompt_p2.jpg)
+![ChatGPT Key Improvements Summary and Copyright Pro Tip](screenshots/extra_11b_chatgpt_prompt_p2.jpg)
 
 
 > 💡 **TIP:** 
@@ -305,10 +305,10 @@ Start by analyzing both uploaded video files.
 - ⏱️ **Processing Time:** Antigravity ने लगभग **`30 minutes`** में **First Draft** render करके तैयार कर दिया।
 
 
-![Pasting the Master Prompt into Antigravity](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_12_antigravity_questions.jpg)
+![Pasting the Master Prompt into Antigravity](screenshots/scene_12_antigravity_questions.jpg)
 
 
-![Antigravity Asking Interactive Clarification Questions Before Editing](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/extra_12b_antigravity_questions_ui.jpg)
+![Antigravity Asking Interactive Clarification Questions Before Editing](screenshots/extra_12b_antigravity_questions_ui.jpg)
 
 
 ---
@@ -320,13 +320,13 @@ Start by analyzing both uploaded video files.
 - 📋 **First Draft Specs (Antigravity output log `scene_16` से):** `720×1280` *(जिसे fix pass में `1080×1920 Full HD, 30 fps, H.264 9.44 Mbps, AAC 48 kHz Stereo, 21.67s / 650 frames / 24.38 MB` में upgrade किया गया)* और `FINAL_QA_SHEET.jpg` भी generate हुई।
 
 
-![Antigravity First Draft Result — Reverse Engineer Wireframe Graphic](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_13_antigravity_first_draft.jpg)
+![Antigravity First Draft Result — Reverse Engineer Wireframe Graphic](screenshots/scene_13_antigravity_first_draft.jpg)
 
 
-![Spotting Small Font Mistake on Antigravity First Draft](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_14_mistake_small_font.jpg)
+![Spotting Small Font Mistake on Antigravity First Draft](screenshots/scene_14_mistake_small_font.jpg)
 
 
-![All 3 Mistakes Highlighted on Antigravity First Draft](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_15_mistake_collision.jpg)
+![All 3 Mistakes Highlighted on Antigravity First Draft](screenshots/scene_15_mistake_collision.jpg)
 
 
 - ❌ **First Draft में मिली 3 Exact गलतियां (`scene_15` से):**
@@ -379,13 +379,13 @@ Please in sabhi points ko carefully fix karna:
 > `[...]` में बंद हिस्से animation के कारण partially scrolled/cut थे जिन्हें creator की voiceover narration और visible line prefix से पूरा किया गया है; बाकी पूरा text 100% verbatim screenshot से लिया गया है।
 
 
-![Attaching 2 Screenshots and Typing Fix Prompt in Antigravity](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_16_fix_prompt_with_screenshots.jpg)
+![Attaching 2 Screenshots and Typing Fix Prompt in Antigravity](screenshots/scene_16_fix_prompt_with_screenshots.jpg)
 
 
-![Full Fix Prompt Visible in Antigravity with 3 Callout Pills](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/extra_16b_fix_prompt_full.jpg)
+![Full Fix Prompt Visible in Antigravity with 3 Callout Pills](screenshots/extra_16b_fix_prompt_full.jpg)
 
 
-![Result 1 vs Updated Result 2 Side-by-Side After 5-Minute Fix Pass](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_17_antigravity_fixed_result.jpg)
+![Result 1 vs Updated Result 2 Side-by-Side After 5-Minute Fix Pass](screenshots/scene_17_antigravity_fixed_result.jpg)
 
 
 - 💡 **Key Takeaway:** *"सारा game **prompt और reference video** का है। जितना detailed आपका prompt और reference होगा, उतनी अच्छी video first draft में ही मिल जाएगी—बार-बार changes नहीं करवाने पड़ेंगे।"*
@@ -402,10 +402,10 @@ Please in sabhi points ko carefully fix karna:
   4. `NO HUMAN EDITOR?` (`11:01`)
 
 
-![Creator's Last 4 YouTube Long-Form Videos Edited with Claude](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/extra_18b_claude_code_window.jpg)
+![Creator's Last 4 YouTube Long-Form Videos Edited with Claude](screenshots/extra_18b_claude_code_window.jpg)
 
 
-![Same Master Prompt Workflow B-Roll Shown During Claude Narration](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_18_claude_code_setup.jpg)
+![Same Master Prompt Workflow B-Roll Shown During Claude Narration](screenshots/scene_18_claude_code_setup.jpg)
 
 
 > ℹ️ **NOTE:** 
@@ -419,7 +419,7 @@ Please in sabhi points ko carefully fix karna:
 - 🗣️ **Speaker ने क्या कहा:** *"भाई मुझे Claude और Antigravity की video editing style almost same ही लगी। कहीं कोई major difference नहीं लगा—और अगर कहीं छोटा फर्क है भी, तो वह easily fix हो सकता है, क्योंकि Antigravity में आपको कुछ pay नहीं करना।"*
 
 
-![Claude Result 2 vs Antigravity Result 2 Side-by-Side Comparison](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_19_claude_code_result.jpg)
+![Claude Result 2 vs Antigravity Result 2 Side-by-Side Comparison](screenshots/scene_19_claude_code_result.jpg)
 
 
 | Comparison Factor | 🆓 Google Antigravity (Free) | 💳 Claude Code (Pro / Max) |
@@ -439,10 +439,10 @@ Please in sabhi points ko carefully fix karna:
 - 🗣️ **Speaker ने क्या कहा:** *"जैसे मैंने starting में बोला था कि Antigravity में भी एक limitation है—यह free तो है, पर **unlimited नहीं है**। इसकी **weekly limit** है जो हर हफ्ते reset होती है। अगर आप 30–40 second तक की videos edit करवा रहे हो, तो हफ्ते में 2–3 ही edit हो पाएंगी। Long-form YouTube videos पर weekly limit जल्दी hit हो जाएगी।"*
 
 
-![Google Antigravity Free Plan Weekly Limit Card](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/scene_20_weekly_limit_verdict.jpg)
+![Google Antigravity Free Plan Weekly Limit Card](screenshots/scene_20_weekly_limit_verdict.jpg)
 
 
-![Final Verdict Card: Claude Pro/Max vs Antigravity Free](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/free_google_antigravity_video_editing_vs_claude_code_guide/screenshots/extra_20b_final_verdict.jpg)
+![Final Verdict Card: Claude Pro/Max vs Antigravity Free](screenshots/extra_20b_final_verdict.jpg)
 
 
 - 🏆 **Creator का Final Verdict:**

@@ -91,14 +91,14 @@ flowchart TD
 ### 🚀 Phase 0: Intro, Viral Proof & Three-Part Roadmap (`00:00` – `00:55`)
 
 
-![Two phone-generated Roblox video styles side-by-side](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_01_intro_hook.jpg)
+![Two phone-generated Roblox video styles side-by-side](screenshots/scene_01_intro_hook.jpg)
 
 
 - 👀 **Speaker ने क्या कहा (`00:00`–`00:36`)**: Screen पर दिख रहे दोनों Roblox-style videos पूरी तरह **Google Antigravity** से सीधे Android phone के अंदर बनाए गए हैं — बिना scripting, बिना manual image generation और बिना manual editing के (full autopilot mode)। पूरी process free में भी की जा सकती है; अगर आपके पास Antigravity subscription नहीं है तो **OpenCode** use कर सकते हैं।
 - 🔍 **Viral Niche Proof (`00:37`–`00:46`)**: YouTube पर सिर्फ `"roblox story"` search करने पर million-view videos और जल्दी monetize हुए channels दिखते हैं।
 
 
-![YouTube search results for roblox story showing 5M views](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_02_viral_roblox_channels.jpg)
+![YouTube search results for roblox story showing 5M views](screenshots/scene_02_viral_roblox_channels.jpg)
 
 
 - 👀 **Screen पर क्या दिख रहा है**:
@@ -116,7 +116,7 @@ flowchart TD
 #### 1.1 AntiGem APK Install & Full Linux Environment (`00:55` – `01:28`)
 
 
-![AntiGem Set up your Linux environment screen showing Full environment ~350 MB](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_03_antigem_env_setup.jpg)
+![AntiGem Set up your Linux environment screen showing Full environment ~350 MB](screenshots/scene_03_antigem_env_setup.jpg)
 
 
 - 👀 **Speaker ने क्या कहा**: Description में दिए GitHub repo (`https://github.com/antigem/antigem/releases`) से APK download करें। Installation के समय अगर Play Protect block करे तो temporarily **Play Protect off** करके install करें और सारी permissions allow करें।
@@ -129,7 +129,7 @@ flowchart TD
 #### 1.2 New Update: Themes with Wallpaper (`01:28` – `01:38`)
 
 
-![AntiGem new themes with wallpaper popup](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_04_wallpaper_theme_update.jpg)
+![AntiGem new themes with wallpaper popup](screenshots/scene_04_wallpaper_theme_update.jpg)
 
 
 - 👀 **Screen पर क्या है**: Latest update में chat, sidebar और terminal के पीछे wallpaper वाले themes (`Starry Night`, `Nebula`, `Moonlit Lake`, `Ocean`) आए हैं।
@@ -138,7 +138,7 @@ flowchart TD
 #### 1.3 Choose Your Agent: Antigravity, OpenCode, Codex, Claude Code, On-Device (`01:38` – `03:45`)
 
 
-![AntiGem Choose your agents screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_05_choose_agent.jpg)
+![AntiGem Choose your agents screen](screenshots/scene_05_choose_agent.jpg)
 
 
 - 👀 **Available Agents**:
@@ -149,19 +149,19 @@ flowchart TD
   - **On-device** — Phone के GPU/CPU/RAM पर 100% offline चलने वाले local models (Termux mode only)।
 
 
-![Antigravity signed in showing Gemini 4 Hydrogen active model](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_06_antigravity_signed_in.jpg)
+![Antigravity signed in showing Gemini 4 Hydrogen active model](screenshots/scene_06_antigravity_signed_in.jpg)
 
 
 - 🛠️ **Antigravity Sign-In (`02:04`–`02:18`)**: Google account से sign in करने के बाद model picker में **`Gemini 4 Hydrogen`** (`Active`) load होता है (Thinking levels: `Low · Medium · High · Extra High`, साथ में `5h` और `7d` live quota percentages दिखते हैं)। Creator ने बताया कि वे Jio के Plus plan से sign in थे इसलिए केवल Hydrogen model दिख रहा था।
 
 
-![OpenCode CLI Ready v2.4.3 server running screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_07_opencode_setup.jpg)
+![OpenCode CLI Ready v2.4.3 server running screen](screenshots/scene_07_opencode_setup.jpg)
 
 
 - 🛠️ **OpenCode Optional Setup (`02:19`–`02:56`)**: अगर आपके पास Antigravity subscription/Gmail नहीं है तो **OpenCode** (`~122 MB`, screen पर `v2.4.3 · linux-arm64`) install करके `Check for updates` → `Restart OpenCode` करें। इसमें **DeepSeek** जैसे free models और credits मिलते हैं।
 
 
-![On-device offline models list Gemma 4 and Qwen2.5](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_08_on_device_models.jpg)
+![On-device offline models list Gemma 4 and Qwen2.5](screenshots/scene_08_on_device_models.jpg)
 
 
 - 👀 **On-Device Offline Feature (`02:58`–`03:42`)**: यह **Google LiteRT** से जुड़ा local server चलाता है (`GPU` / `CPU` tabs; 10 मिनट idle रहने पर model खुद unload हो जाता है)। सिर्फ एक बार model download करने के लिए internet चाहिए:
@@ -177,7 +177,7 @@ flowchart TD
 #### 2.1 Add Plugin Repositories & Download Core Skills (`03:55` – `04:28`)
 
 
-![Custom AntiGem Plugins screen showing Dipeshkrydv and Santoshkurmi repos](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_09_custom_plugins_skills.jpg)
+![Custom AntiGem Plugins screen showing Dipeshkrydv and Santoshkurmi repos](screenshots/scene_09_custom_plugins_skills.jpg)
 
 
 - 👀 **Speaker ने क्या कहा**: Custom AntiGem Plugins में जाकर दोनों plugin repositories add करें (पुराना Google Flow plugin ignore करें — creator ने बताया उसे हटा दिया जाएगा):
@@ -191,7 +191,7 @@ flowchart TD
 #### 2.2 Latest Update: Keep `agy` Updated + Multi-Account Instant Switcher (`04:28` – `05:03`)
 
 
-![Accounts & CLI screen with agy update and multi-account switcher](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_10_multi_account_switcher.jpg)
+![Accounts & CLI screen with agy update and multi-account switcher](screenshots/scene_10_multi_account_switcher.jpg)
 
 
 - > [!IMPORTANT]
@@ -201,10 +201,10 @@ flowchart TD
 #### 2.3 Connect MCP Servers (CRITICAL Step!) (`05:03` – `05:43`)
 
 
-![MCP Servers Quick Presets & Templates screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_11b_mcp_servers_list.jpg)
+![MCP Servers Quick Presets & Templates screen](screenshots/scene_11b_mcp_servers_list.jpg)
 
 
-![Edit MCP Server SSE dialog for extension_deepx-google-flow](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_11_mcp_connect.jpg)
+![Edit MCP Server SSE dialog for extension_deepx-google-flow](screenshots/scene_11_mcp_connect.jpg)
 
 
 - > [!WARNING]
@@ -220,19 +220,19 @@ flowchart TD
 #### 2.4 Launch `/plu:` & Log In to Google Flow in In-App Browser (`05:43` – `07:00`)
 
 
-![Chat showing /plu: launcher menu and Gemini 4 Hydrogen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_12_plu_launcher.jpg)
+![Chat showing /plu: launcher menu and Gemini 4 Hydrogen](screenshots/scene_12_plu_launcher.jpg)
 
 
 - 🛠️ **Step 1**: Chat में **`/plu:`** type करें (या slash command menu से चुनें)। Video में model **`Gemini 4 Hydrogen`** और mode **`Turbo` + `Thinking · Extra High`** set है।
 
 
-![In-app floating menu icon highlighted in red inside browser](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_13_floating_menu_browser.jpg)
+![In-app floating menu icon highlighted in red inside browser](screenshots/scene_13_floating_menu_browser.jpg)
 
 
 - 🛠️ **Step 2**: Red arrow से दिखाए गए **floating icon** पर tap करें → **Browser** खोलें → **`flow.google.com`** पर अपने Google account से login करें। (इसी floating icon में Notes, To-dos, Termux Browser और File Manager रहते हैं; settings से इसे top पर भी pin कर सकते हैं।)
 
 
-![DeepX Google Flow Studio v1.2.5 verified with autopilot enabled](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_14_dpx_flow_installed.jpg)
+![DeepX Google Flow Studio v1.2.5 verified with autopilot enabled](screenshots/scene_14_dpx_flow_installed.jpg)
 
 
 - 👀 **Step 3 — Verified Result on Screen**:
@@ -248,7 +248,7 @@ flowchart TD
 #### 3.1 Install the Custom Roblox ZIP Skill (`07:00` – `08:00`)
 
 
-![New chat attaching roblox-viral-video-studio 2.1 MB zip and install prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_15_roblox_zip_install.jpg)
+![New chat attaching roblox-viral-video-studio 2.1 MB zip and install prompt](screenshots/scene_15_roblox_zip_install.jpg)
 
 
 - 🛠️ **Steps (`07:01`–`07:22`)**:
@@ -261,7 +261,7 @@ install all zip feature
 ```
 
 
-![Agent installing roblox-viral-video-studio-universal, ffmpeg, python-numpy and checking Termux Chromium](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_16_ffmpeg_chromium_prompt.jpg)
+![Agent installing roblox-viral-video-studio-universal, ffmpeg, python-numpy and checking Termux Chromium](screenshots/scene_16_ffmpeg_chromium_prompt.jpg)
 
 
 - 👀 **Setup के दौरान क्या होता है (One-Time Setup)**:
@@ -276,7 +276,7 @@ install all zip feature
 #### 3.2 Real-Time Viral Topic Research (`08:00` – `08:47`)
 
 
-![Agent running web search for real-time viral Roblox topics](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_17_realtime_topics.jpg)
+![Agent running web search for real-time viral Roblox topics](screenshots/scene_17_realtime_topics.jpg)
 
 
 - 🛠️ **Exact Prompt**:
@@ -288,7 +288,7 @@ lets make a video
 - 👀 **क्या हुआ**: Agent real-time में YouTube (`"In this world" OR "roblox storytime"`) और Reddit (`r/WritingPrompts`) search करके **5 viral topics** लाता है। *(Note: Screen पर एक बार `Agent Execution Error: no summary returned from GenerateContent` आया था जिसे agent ने अपने-आप retry कर लिया।)*
 
 
-![Topic 5 The Zero-Damage Target selected with Reddit proof](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_18_topic_zero_damage.jpg)
+![Topic 5 The Zero-Damage Target selected with Reddit proof](screenshots/scene_18_topic_zero_damage.jpg)
 
 
 - ✅ **Creator की Choice — Topic #5**: **`The Zero-Damage Target [Hidden Status Twist]`**
@@ -299,7 +299,7 @@ lets make a video
 #### 3.3 Choose Render Engine Mode (`08:47` – `09:15`)
 
 
-![Three rendering engine options shown by Antigravity](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_19_render_mode_choice.jpg)
+![Three rendering engine options shown by Antigravity](screenshots/scene_19_render_mode_choice.jpg)
 
 
 - 👀 **Exact 3 Options on Screen**:
@@ -310,10 +310,10 @@ lets make a video
 #### 3.4 Script, Preview Contact Sheet & Generated Deliverables (`09:15` – `09:38`)
 
 
-![Agent validating SHOTS.json, story.json, tts_pack.md and vo_script.txt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_20_copy_script_format.jpg)
+![Agent validating SHOTS.json, story.json, tts_pack.md and vo_script.txt](screenshots/scene_20_copy_script_format.jpg)
 
 
-![Zero-Damage Target 54-Frame Preview Sheet and Hybrid Studio Deliverables](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_20b_preview_contact_sheet.jpg)
+![Zero-Damage Target 54-Frame Preview Sheet and Hybrid Studio Deliverables](screenshots/scene_20b_preview_contact_sheet.jpg)
 
 
 - 👀 **Exact Files Auto-Created**:
@@ -330,10 +330,10 @@ give me script in copy format
 #### 3.5 Human-Like Free Voiceover in Google AI Studio TTS (`09:38` – `11:57`)
 
 
-![Google AI Studio Insert expression tag button screenshot](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_21_ai_studio_expressions.jpg)
+![Google AI Studio Insert expression tag button screenshot](screenshots/scene_21_ai_studio_expressions.jpg)
 
 
-![Agent translating ElevenLabs break tags into native Gemini TTS expression tags](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_21b_expression_script_prompt.jpg)
+![Agent translating ElevenLabs break tags into native Gemini TTS expression tags](screenshots/scene_21b_expression_script_prompt.jpg)
 
 
 - 💡 **Genius Trick (`09:56`–`10:22`)**: Google AI Studio में कौन से expression tags चलते हैं यह याद न रहे तो `< > + Expression` button का screenshot लेकर Antigravity chat में paste करें और कहें:
@@ -345,10 +345,10 @@ add expression in that script in that format
 - 👀 **Agent ने क्या Catch किया (`scene_21b`)**: Script में पहले ElevenLabs के `<break time="0.4s"/>` tags थे, जिन्हें agent ने तुरंत **native Gemini TTS tags** (`<gasp>`, `<short pause>`, `<laugh>`, `<chuckle>`, `<whispers>`) में बदलकर **`tts_gemini_aistudio.txt`** बना दिया!
 
 
-![Google AI Studio Playground with Gemini 3.8 Flash TTS, voice Bodi, Temperature 1.35](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_22_ai_studio_style_prompt.jpg)
+![Google AI Studio Playground with Gemini 3.8 Flash TTS, voice Bodi, Temperature 1.35](screenshots/scene_22_ai_studio_style_prompt.jpg)
 
 
-![Google AI Studio Style instruction pasted and script ready](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_23_ai_studio_voice_temp.jpg)
+![Google AI Studio Style instruction pasted and script ready](screenshots/scene_23_ai_studio_voice_temp.jpg)
 
 
 - 🛠️ **Exact Google AI Studio Settings (`https://aistudio.google.com/generate-speech`)**:
@@ -377,13 +377,13 @@ add expression in that script in that format
 #### 3.6 Upload Audio, Select Render Quality & Handle Low-RAM Disconnects (`11:58` – `13:26`)
 
 
-![Selecting downloaded Generated Audio file to upload in AntiGem](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_24_upload_voice_antigem.jpg)
+![Selecting downloaded Generated Audio file to upload in AntiGem](screenshots/scene_24_upload_voice_antigem.jpg)
 
 
 - 🛠️ **Upload Audio**: AntiGem chat में `+` दबाकर डाउनलोड की हुई audio file (`~2.5–2.65 MB`) attach करें। *(AntiGem में multiple images/files upload करने की कोई artificial limit नहीं है।)*
 
 
-![Antigravity render quality question: 540x960 Preview vs 720x1280 Full-Quality](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_25_quality_resolution_choice.jpg)
+![Antigravity render quality question: 540x960 Preview vs 720x1280 Full-Quality](screenshots/scene_25_quality_resolution_choice.jpg)
 
 
 - 👀 **Agent Auto-Alignment (`bs.py align`)**: `55.23s` voiceover को `18 shots` (`80 caption chunks, 0 warnings`) पर align करके `55.50s -14 LUFS` audio track (`build/mix.wav`) तैयार कर दिया।
@@ -392,7 +392,7 @@ add expression in that script in that format
   - **`Render Full-Quality 720×1280 MP4`** → `--workers 2`, `~25–35 min`, bloom + soft shadows + motion blur।
 
 
-![Connecting to Antigravity reconnect message during background render](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_26_error_reconnect_fix.jpg)
+![Connecting to Antigravity reconnect message during background render](screenshots/scene_26_error_reconnect_fix.jpg)
 
 
 - > [!TIP]
@@ -401,10 +401,10 @@ add expression in that script in that format
 #### 3.7 Video #1 Final Result (`13:26` – `14:45`)
 
 
-![Demo 1 Roblox 3D frame: bounty caption at night](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_27_demo1_zero_damage.jpg)
+![Demo 1 Roblox 3D frame: bounty caption at night](screenshots/scene_27_demo1_zero_damage.jpg)
 
 
-![Demo 1 Mayor at podium frame with star emblem](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_27b_demo1_laser_scene.jpg)
+![Demo 1 Mayor at podium frame with star emblem](screenshots/scene_27b_demo1_laser_scene.jpg)
 
 
 - 🎉 **Result**: 100% free local 3D blocky Roblox video (`55s`, 18 shots, 40 SFX, bold white-black outlined captions, synced `Bodi` voiceover) सीधे Android phone पर तैयार! *(Creator ने end में बताया कि इसमें और बेहतर punch के लिए **background music** + shorter scenes add करें।)*
@@ -416,7 +416,7 @@ add expression in that script in that format
 #### 4.1 Real-Time Reverse-Engineered Viral Topic (`14:46` – `16:35`)
 
 
-![Demo 2 real-time topics: The Custom Rule Lottery and 37M-view reference](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_28_demo2_lottery_topics.jpg)
+![Demo 2 real-time topics: The Custom Rule Lottery and 37M-view reference](screenshots/scene_28_demo2_lottery_topics.jpg)
 
 
 - 👀 **Speaker ने क्या कहा**: अब दूसरा video **Google Flow** से बनाते हैं — पहले character images generate होंगे, फिर उन्हीं को reference मानकर पूरा Hindi 3D Roblox video बनेगा।
@@ -428,7 +428,7 @@ add expression in that script in that format
 #### 4.2 Google Flow Free Credits Trick & Model Cost Math (`15:01` – `16:48`)
 
 
-![Google Flow video model choices and credit costs per scene](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_29_google_flow_omni_flash.jpg)
+![Google Flow video model choices and credit costs per scene](screenshots/scene_29_google_flow_omni_flash.jpg)
 
 
 - 👀 **Exact Model & Credit Costs (Screenshot से verified)**:
@@ -448,7 +448,7 @@ add expression in that script in that format
 #### 4.3 Watch Out for AI Forgetting Character Reference or Voiceover (`17:13` – `18:30`)
 
 
-![AntiGem Pages view showing Chat reminding agent to use character reference and Google Flow Browser generating scenes](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_30_five_scenes_generated.jpg)
+![AntiGem Pages view showing Chat reminding agent to use character reference and Google Flow Browser generating scenes](screenshots/scene_30_five_scenes_generated.jpg)
 
 
 - 👀 **Live Debug Catch #1 (`scene_30`)**: Google Flow Browser tab में scenes बनते समय agent ने character reference attach करना छोड़ दिया था। Creator ने तुरंत chat में याद दिलाया:
@@ -458,7 +458,7 @@ add expression in that script in that format
 - 👀 **Live Debug Catch #2 (`17:18`–`17:42`)**: 5 scenes बनने के बाद Gemini ने **voiceover मांगना ही भूलकर** सीधे render शुरू कर दिया! Creator ने prompt देकर याद दिलाया (*"voiceover कहां गया भाई"*), फिर Google AI Studio से crisp Hindi voiceover generate किया।
 
 
-![Selecting the 3.10 MB Hindi voiceover audio file for Whisper alignment](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_31_upload_hindi_voice.jpg)
+![Selecting the 3.10 MB Hindi voiceover audio file for Whisper alignment](screenshots/scene_31_upload_hindi_voice.jpg)
 
 
 - 🛠️ **Final Hindi Audio Sync (`18:10`–`18:30`)**: **`Generated Audio ... (3.10 MB)`** को chat में upload किया → **Whisper** ने खुद आपकी आवाज़ / AI Hindi voiceover के हिसाब से सारे shots और Hinglish captions auto-sync कर दिए! *(आप चाहें तो खुद की recorded आवाज़ या ElevenLabs API भी दे सकते हैं।)*
@@ -466,16 +466,16 @@ add expression in that script in that format
 #### 4.4 Video #2 Final Cinematic Result (`The Lottery Rule`) (`18:35` – `19:25`)
 
 
-![Demo 2 Leo street sweeper with glowing golden badge at night](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_32_demo2_lottery_rule_1.jpg)
+![Demo 2 Leo street sweeper with glowing golden badge at night](screenshots/scene_32_demo2_lottery_rule_1.jpg)
 
 
-![Demo 2 Billionaire Viktor holding glowing diamond keycard](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_32b_demo2_victor_keycard.jpg)
+![Demo 2 Billionaire Viktor holding glowing diamond keycard](screenshots/scene_32b_demo2_victor_keycard.jpg)
 
 
-![Demo 2 Leo close-up with Hindi Hinglish captions Aankhon mein dekha](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_33_demo2_lottery_rule_2.jpg)
+![Demo 2 Leo close-up with Hindi Hinglish captions Aankhon mein dekha](screenshots/scene_33_demo2_lottery_rule_2.jpg)
 
 
-![Demo 2 Leo holding broom and diamond keycard climax scene](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/roblox_2d_3d_ai_automation_phone_guide/screenshots/scene_33b_demo2_golden_beam.jpg)
+![Demo 2 Leo holding broom and diamond keycard climax scene](screenshots/scene_33b_demo2_golden_beam.jpg)
 
 
 - 🎉 **Result**: Ultra-clean cinematic 3D Roblox Hindi story! Notice **100% character consistency** across every shot — Leo (red backwards cap, teal hoodie, golden badge, broom) और Billionaire Viktor (pinstripe white suit, sunglasses, red tie, glowing blue **`DIAMOND KEYCARD`**) और bold synced Roman Hinglish captions (`AANKHON MEIN DEKHA,`, `PE PAHUNCHA AUR`)।

@@ -69,7 +69,7 @@ flowchart LR
 > [!IMPORTANT]
 > **Arfa Cut realistic AI video (faces/people/places) नहीं बनाता।** यह **motion-graphics animation** (`HTML`, `CSS`, `GSAP`, `SVG`, `Lottie`) render करके MP4 में record/export करता है।
 
-![Arfa Cut Cover Banner — Write a script, Get an animated video](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/arfa_cut_cloudflare_pages_guide/screenshots/og_cover.jpg)
+![Arfa Cut Cover Banner — Write a script, Get an animated video](screenshots/og_cover.jpg)
 
 ### 🔍 Key Specs (Website से Verified)
 - 📱 **Platform:** Android `8.0+` only (iPhone या PC version नहीं है; **Play Store पर नहीं** है — direct APK sideload)
@@ -88,20 +88,20 @@ flowchart LR
    - AI पहले **Video plan · 5 items** (`Review` button) बनाता है, फिर `3 files` (`index.html, style.css, kulhad.svg`) generate करके `Regenerate` option देता है।
    - Bottom navigation: `Chat` | `Plan` | `Preview`।
 
-![Arfa Cut Chat Screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/arfa_cut_cloudflare_pages_guide/screenshots/screen_chat.webp)
+![Arfa Cut Chat Screen](screenshots/screen_chat.webp)
 
 2. **📋 Video Plan Screen (`screen_plan.webp`)**:
    - Header पर `3 scenes · 9 s · 5 of 5 items selected` और `9:16 · 30 fps` badge दिखता है।
    - हर scene का preview card (Scene 1 `2.8 s`, Scene 2 `2.8 s`, Scene 3 `3.4 s`) + checkboxes (`Scenes` & `Style` points) जिन्हें tick/untick कर सकते हैं।
    - नीचे input (`Ask for a change, or add a point`) और `Cancel` / `Retry` / `Approve` buttons हैं।
 
-![Arfa Cut Video Plan Screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/arfa_cut_cloudflare_pages_guide/screenshots/screen_plan.webp)
+![Arfa Cut Video Plan Screen](screenshots/screen_plan.webp)
 
 3. **✏️ Editing by Chat (`screen_edit.webp`)**:
    - बिना manual timeline के chat में बोलो: *"Title ko bada karo aur gold colour me karo."* → AI `style.css` update कर देता है।
    - *"Last scene me confetti bhi daalo."* → instant preview update + `Undo` support।
 
-![Arfa Cut Editing by Chat Screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/arfa_cut_cloudflare_pages_guide/screenshots/screen_edit.webp)
+![Arfa Cut Editing by Chat Screen](screenshots/screen_edit.webp)
 
 4. **🧩 Workspace — Prompt Tab (`screen_prompt.webp`)**:
    - बिना API key के video बनाने के लिए **Claude या किसी भी AI** का flow: `Code` | `Media (3)` | `Prompt` tabs।
@@ -109,21 +109,21 @@ flowchart LR
      > *"You are a world-class motion designer and front-end animator. Your videos look like they were made in After Effects, Alight Motion and Premiere Pro. Write ONE finished short video as web code for the Android app \"Arfa Cut\", which records the page frame by frame into an MP4..."*
    - Reply मिलने पर नीचे **`Import files`** (`ZIP`, folder या file) या **`Paste reply`** से import हो जाता है।
 
-![Arfa Cut Workspace Prompt Tab](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/arfa_cut_cloudflare_pages_guide/screenshots/screen_prompt.webp)
+![Arfa Cut Workspace Prompt Tab](screenshots/screen_prompt.webp)
 
 5. **📁 Workspace — Media Tab (`screen_media.webp`)**:
    - Exported MP4 (e.g., `ArfaCut_Chai_Adda_promo_20261222_183012.mp4`, `2.3 MB`) के लिए **Share**, **Gallery**, और **Delete** buttons।
    - Attached user clips (`Your videos`: `0:03 · 1080×1920 · sound`) और `Pictures` (`photo1`) यहाँ manage होते हैं।
 
-![Arfa Cut Workspace Media Tab](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/arfa_cut_cloudflare_pages_guide/screenshots/screen_media.webp)
+![Arfa Cut Workspace Media Tab](screenshots/screen_media.webp)
 
 6. **🔑 API Setup & Profile Screens (`screen_api.webp`, `screen_profile.webp`)**:
    - `API`: Provider चुनें (`Google Gemini`), **`Log in`** से key लें, paste करें, **`Save`** और **`Test`** दबाएं।
    - `Profile`: Default `Ratio` (`9:16`), `Frame rate` (`30 fps`), `Colours`, `Vibration`, `Auto error fix`, `Custom instructions`, `HTML reference`, `Memory`, और `AI provider and API key`। Bottom में `Arfa Cut 1.3.0` लिखा है।
 
-![Arfa Cut API Setup Screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/arfa_cut_cloudflare_pages_guide/screenshots/screen_api.webp)
+![Arfa Cut API Setup Screen](screenshots/screen_api.webp)
 
-![Arfa Cut Profile Settings Screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/arfa_cut_cloudflare_pages_guide/screenshots/screen_profile.webp)
+![Arfa Cut Profile Settings Screen](screenshots/screen_profile.webp)
 
 ---
 

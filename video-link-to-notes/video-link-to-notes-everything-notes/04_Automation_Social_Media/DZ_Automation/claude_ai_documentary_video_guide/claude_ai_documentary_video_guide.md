@@ -133,7 +133,7 @@ ZAROORI NOTE: Editing bilkul usi channel ki tarah same to same honi chahiye. Apn
 ### 🚀 Step 1: High-Views Documentary Niche & Reference Channel (`00:59`)
 
 
-![Reference Channel The Money Timeline with 1.1M views](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_01_reference_channel_moneytimelinehq.jpg)
+![Reference Channel The Money Timeline with 1.1M views](screenshots/scene_01_reference_channel_moneytimelinehq.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** दानिश ज़हीर समझाते हैं कि यह YouTube automation की ऐसी documentary niche है जहाँ script, voiceover, visuals और editing सब कुछ AI से automate हो जाता है। लोग 15–20 मिनट की documentary videos डालकर millions views ले रहे हैं।
@@ -151,10 +151,10 @@ ZAROORI NOTE: Editing bilkul usi channel ki tarah same to same honi chahiye. Apn
 ### 💻 Step 2: Master Prompt Copy & Claude Code Mode Setup (`01:10 – 02:02`)
 
 
-![Master Prompt Google Doc YouTube Channel Analysis](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_02_master_prompt_google_doc.jpg)
+![Master Prompt Google Doc YouTube Channel Analysis](screenshots/scene_02_master_prompt_google_doc.jpg)
 
 
-![Claude Desktop App Code Mode Setup](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_03_claude_desktop_code_mode.jpg)
+![Claude Desktop App Code Mode Setup](screenshots/scene_03_claude_desktop_code_mode.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** पहले Google Doc से पूरा Master Prompt copy करें। फिर Claude Desktop open करें और yellow-highlighted `[YAHAN LINK PASTE KAREIN]` की जगह अपने reference channel का URL paste कर दें। **सबसे ज़रूरी बात:** यह पूरा काम normal Chat section में नहीं, बल्कि **Claude Code (`</>`)** section के अंदर करना है।
@@ -178,10 +178,10 @@ ZAROORI NOTE: Editing bilkul usi channel ki tarah same to same honi chahiye. Apn
 ### 🔍 Step 3: Automated Channel Analysis & Thumbnail Grid (`02:02 – 02:38`)
 
 
-![Claude Auto-Generated Thumbnail Analysis Grid](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_04_thumbnail_analysis_grid.jpg)
+![Claude Auto-Generated Thumbnail Analysis Grid](screenshots/scene_04_thumbnail_analysis_grid.jpg)
 
 
-![Claude Saved Analysis Reports and Files](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_05_analysis_files_and_report.jpg)
+![Claude Saved Analysis Reports and Files](screenshots/scene_05_analysis_files_and_report.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** Send करते ही Claude खुद channel की एक-एक चीज़ analyze करता है — उसके thumbnails, scripting, editing style — और analysis की files बनाकर सीधे Desktop पर save कर देता है।
@@ -202,7 +202,7 @@ ZAROORI NOTE: Editing bilkul usi channel ki tarah same to same honi chahiye. Apn
 ### 💡 Step 4: Choose Viral Topic & Auto `yt-dlp` Check (`02:38 – 03:00`)
 
 
-![4 Suggested Viral Topics and yt-dlp Update Note](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_06_four_topics_and_ytdlp_note.jpg)
+![4 Suggested Viral Topics and yt-dlp Update Note](screenshots/scene_06_four_topics_and_ytdlp_note.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** Analysis पूरा होने के बाद Claude खुद 4 नए topics देता है। इनमें से सबसे strong topic (#2) copy करके वापस Claude को भेज दो — और कुछ नहीं लिखना।
@@ -222,7 +222,7 @@ ZAROORI NOTE: Editing bilkul usi channel ki tarah same to same honi chahiye. Apn
 ### 📝 Step 5: Voiceover-Ready Script Generation (`03:00 – 03:12`)
 
 
-![Generated Clean 2500 Word Script in Word](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_07_generated_script_docx.jpg)
+![Generated Clean 2500 Word Script in Word](screenshots/scene_07_generated_script_docx.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** Topic भेजते ही Claude उसी channel style में पूरी **~2,500 words** की script लिखकर `.docx` file दे देता है।
@@ -235,10 +235,10 @@ ZAROORI NOTE: Editing bilkul usi channel ki tarah same to same honi chahiye. Apn
 ### 🎙️ Step 6: Google AI Studio TTS Voiceover (`03:12 – 04:14`)
 
 
-![Google AI Studio Audio Models and Deprecation Warning](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_08_google_ai_studio_models.jpg)
+![Google AI Studio Audio Models and Deprecation Warning](screenshots/scene_08_google_ai_studio_models.jpg)
 
 
-![Google AI Studio Achird Voice Settings](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_09_google_ai_studio_achird_voice.jpg)
+![Google AI Studio Achird Voice Settings](screenshots/scene_09_google_ai_studio_achird_voice.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** Google पर **"Google AI Studio"** search करें → first website खोलें → **Playground** → **Audio** tab में जाएँ और एक TTS model चुनें। **सबसे बड़ी गलती जो लोग करते हैं:** पूरी 2,500-word script एक साथ paste कर देते हैं! ऐसा नहीं करना — सिर्फ़ **एक-एक छोटा paragraph** paste करके अलग-अलग `.wav` audio files download करें।
@@ -259,16 +259,16 @@ ZAROORI NOTE: Editing bilkul usi channel ki tarah same to same honi chahiye. Apn
 ### ✂️ Step 7: CapCut Audio Merging, Photo Compound-Clip Trick & `1.20x` Speed (`04:14 – 06:40`)
 
 
-![CapCut Importing Generated WAV Voiceover Clips](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_10_capcut_import_audio_parts.jpg)
+![CapCut Importing Generated WAV Voiceover Clips](screenshots/scene_10_capcut_import_audio_parts.jpg)
 
 
-![CapCut Photo Above Audio for Compound Clip Trick](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_11_capcut_photo_compound_clip.jpg)
+![CapCut Photo Above Audio for Compound Clip Trick](screenshots/scene_11_capcut_photo_compound_clip.jpg)
 
 
-![CapCut Final Speed Set to 1.20x](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_12_capcut_speed_1_20x.jpg)
+![CapCut Final Speed Set to 1.20x](screenshots/scene_12_capcut_speed_1_20x.jpg)
 
 
-![CapCut Export Audio Only MP3 Dialog](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_13_capcut_export_mp3_audio_only.jpg)
+![CapCut Export Audio Only MP3 Dialog](screenshots/scene_13_capcut_export_mp3_audio_only.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** CapCut खोलें (Pro plan हो या न हो, दोनों पर काम करता है)। सारी `.wav` audio files import करें और **Time created** से sort करके (`Earliest to latest`) timeline पर रख दें। अब जब आप audio के बीच से silence cut करते हैं तो audio clips आपस में auto-link नहीं होते। इसका जुगाड़:
@@ -292,10 +292,10 @@ ZAROORI NOTE: Editing bilkul usi channel ki tarah same to same honi chahiye. Apn
 ### 🚀 Step 8: Upload Voiceover `.MP3` to Claude & 15-Second Preview (`06:40 – 07:52`)
 
 
-![Claude 15s Preview Video and Fact Check Notes](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_14_claude_15s_preview_hook.jpg)
+![Claude 15s Preview Video and Fact Check Notes](screenshots/scene_14_claude_15s_preview_hook.jpg)
 
 
-![Claude 15s Preview MBS Documentary Shot](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_15_claude_15s_preview_mbs_shot.jpg)
+![Claude 15s Preview MBS Documentary Shot](screenshots/scene_15_claude_15s_preview_mbs_shot.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** CapCut बंद करें → Claude Code में वापस जाएँ → अपनी exported audio file (`today video.MP3`) attach करके Send कर दें। Master Prompt के rule के अनुसार Claude पहले सिर्फ़ **15 second की preview video** बनाकर भेजता है। Check करके पसंद आने पर उसे कहें: *"Approve, poori banao"*।
@@ -310,7 +310,7 @@ ZAROORI NOTE: Editing bilkul usi channel ki tarah same to same honi chahiye. Apn
 ### 🔌 Step 9: Crucial Plugin Check — `Windsor.ai` (`07:52 – 08:27`)
 
 
-![Claude Plugins Menu Showing Windsor.ai and vidIQ](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_16_claude_windsor_ai_plugins.jpg)
+![Claude Plugins Menu Showing Windsor.ai and vidIQ](screenshots/scene_16_claude_windsor_ai_plugins.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** जब तक पूरी video render हो रही है, दानिश एक ज़रूरी बात बताते हैं: Claude में `+` → **Plugins** में जाकर **`Windsor.ai`** plugin ज़रूर connect कर लेना चाहिए — यह YouTube data को Claude से connect रखता है। *(Auto-transcript ने इसे गलती से `"finser ai"` लिख दिया था — screenshot से exact नाम **`Windsor.ai`** verify हुआ!)*
@@ -325,10 +325,10 @@ ZAROORI NOTE: Editing bilkul usi channel ki tarah same to same honi chahiye. Apn
 ### 🎬 Step 10: Real Images Collection & Full 13.2-Min Video Render (`08:27 – 08:57`)
 
 
-![Wikimedia Real Images Contact Sheet Collected by Claude](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_17_claude_real_images_contact_sheet.jpg)
+![Wikimedia Real Images Contact Sheet Collected by Claude](screenshots/scene_17_claude_real_images_contact_sheet.jpg)
 
 
-![Final 13 Min Documentary Video THE SON vs THE BROTHER](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_18_final_video_comparison_shot.jpg)
+![Final 13 Min Documentary Video THE SON vs THE BROTHER](screenshots/scene_18_final_video_comparison_shot.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** Claude ने खुद Google / **Wikimedia Commons** से सारी real तस्वीरें download करके preview कीं और पूरी **~13 minute** की high-professional documentary video one-click में render कर दी!
@@ -348,16 +348,16 @@ ZAROORI NOTE: Editing bilkul usi channel ki tarah same to same honi chahiye. Apn
 ### 🎨 Step 11: 5 Dark-Style Thumbnails Generated by Code (`08:57 – 09:19`)
 
 
-![Five Generated Thumbnails List and Full Outputs](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_19_five_thumbnails_and_outputs.jpg)
+![Five Generated Thumbnails List and Full Outputs](screenshots/scene_19_five_thumbnails_and_outputs.jpg)
 
 
-![Thumbnail B AI EMPIRE](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_20_thumbnail_b_ai_empire.jpg)
+![Thumbnail B AI EMPIRE](screenshots/scene_20_thumbnail_b_ai_empire.jpg)
 
 
-![Thumbnail D BORROWED vs SAVED](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_21_thumbnail_d_borrowed_saved.jpg)
+![Thumbnail D BORROWED vs SAVED](screenshots/scene_21_thumbnail_d_borrowed_saved.jpg)
 
 
-![Thumbnail C oil chips Economist Style](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_22_thumbnail_c_oil_chips.jpg)
+![Thumbnail C oil chips Economist Style](screenshots/scene_22_thumbnail_c_oil_chips.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** Video complete होते ही Claude ने 5 अलग-अलग thumbnails बना कर दिए (`1280x720`) — उनमें से creator ने अपनी पसंद वाला चुन लिया।
@@ -376,10 +376,10 @@ ZAROORI NOTE: Editing bilkul usi channel ki tarah same to same honi chahiye. Apn
 ### 🏷️ Step 12: Title Options, Description, Tags & Upload (`09:19 – 09:49`)
 
 
-![SEO Document Titles and Description](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_23_seo_title_description_docx.jpg)
+![SEO Document Titles and Description](screenshots/scene_23_seo_title_description_docx.jpg)
 
 
-![SEO Document Complete Tags List](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/DZ_Automation/claude_ai_documentary_video_guide/screenshots/scene_24_seo_tags_list_docx.jpg)
+![SEO Document Complete Tags List](screenshots/scene_24_seo_tags_list_docx.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** Thumbnail के साथ ही Claude एक Word file देता है जिसमें Title options, Description और Tags सब तैयार मिलते हैं — बस channel पर upload करके title, description, tags paste कर दो!

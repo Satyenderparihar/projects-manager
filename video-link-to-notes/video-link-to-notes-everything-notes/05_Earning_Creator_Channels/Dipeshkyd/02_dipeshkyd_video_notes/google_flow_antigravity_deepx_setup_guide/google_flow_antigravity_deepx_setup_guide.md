@@ -90,16 +90,16 @@ flowchart LR
 - **🖥️ स्क्रीन पर क्या दिखा:** Antigravity IDE (`00:14`) में 2 story screenshots attach करके model `Gemini 3.8 Flash High` चुना गया था। Result के रूप में एक 2D animated story **"Sachchai ki Jeet"** चली जिसमें वही गरीब किसान (पीली पगड़ी, सफ़ेद कुर्ता-धोती) और वही राजा हर shot में 100% consistent नज़र आते हैं।
 
 
-![Live Result: Sachchai ki Jeet Farmer Scene](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_01_story_farmer_scene.jpg)
+![Live Result: Sachchai ki Jeet Farmer Scene](screenshots/scene_01_story_farmer_scene.jpg)
 
 
-![Live Result: Sachchai ki Jeet King Announcement Scene](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_02_story_king_announcement.jpg)
+![Live Result: Sachchai ki Jeet King Announcement Scene](screenshots/scene_02_story_king_announcement.jpg)
 
 
 - **💡 Editing Proof (`00:58`):** Creator ने बताया कि पूरी कहानी देखने के लिए description में लिंक ([youtu.be/B8b7hk4YL6E](https://youtu.be/B8b7hk4YL6E)) है, और इसमें कोई भारी editing नहीं की गई — सिर्फ़ voiceover waveform के हिसाब से generated clips को sequence में रखा गया है (`00:41 / 03:23` timeline)।
 
 
-![Minimal CapCut Timeline Editing Proof](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_03_minimal_capcut_editing.jpg)
+![Minimal CapCut Timeline Editing Proof](screenshots/scene_03_minimal_capcut_editing.jpg)
 
 
 > 💡 **TIP:** 
@@ -122,10 +122,10 @@ flowchart LR
   3. अपने Laptop/PC के File Manager में जाएँ, `.zip` file पर right-click करके **Extract / Extract Here** करें ताकि एक unzipped folder (`Deepx extension`) बन जाए।
 
 
-![Google Drive Folder containing Deepx extension.zip and Deepx (2).pdf](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_04_google_drive_deepx_zip.jpg)
+![Google Drive Folder containing Deepx extension.zip and Deepx (2).pdf](screenshots/scene_04_google_drive_deepx_zip.jpg)
 
 
-![File Manager showing extracted Deepx extension folders](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_05_extract_deepx_zip.jpg)
+![File Manager showing extracted Deepx extension folders](screenshots/scene_05_extract_deepx_zip.jpg)
 
 
 ---
@@ -141,7 +141,7 @@ flowchart LR
   5. Top toolbar में Puzzle 🧩 icon पर क्लिक करके **DeepX Flow** extension को **Pin** कर लें ताकि हमेशा सामने दिखे।
 
 
-![Chrome Extensions page with Developer Mode ON and Load unpacked button](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_06_chrome_developer_mode_load_unpacked.jpg)
+![Chrome Extensions page with Developer Mode ON and Load unpacked button](screenshots/scene_06_chrome_developer_mode_load_unpacked.jpg)
 
 
 > ❗ **IMPORTANT:** 
@@ -161,7 +161,7 @@ flowchart LR
   - अगर आपने phone पर पहले से subscribe किया हुआ है, तो नीचे **`Subscribed via YouTube Mobile App? → Tap to Unlock`** button दिया गया है।
 
 
-![DeepX Flow One-Time Subscribe to Unlock screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_07_subscribe_to_unlock.jpg)
+![DeepX Flow One-Time Subscribe to Unlock screen](screenshots/scene_07_subscribe_to_unlock.jpg)
 
 
 ---
@@ -181,7 +181,7 @@ flowchart LR
     - Flow stages: `1. Story Analysis → 2. Alignment Qs → 3. Plan Review → 4. Flow Render`
 
 
-![DeepX Flow Side Panel with ON toggle and Antigravity MCP Hub](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_08_deepx_panel_mcp_hub.jpg)
+![DeepX Flow Side Panel with ON toggle and Antigravity MCP Hub](screenshots/scene_08_deepx_panel_mcp_hub.jpg)
 
 
 ---
@@ -197,7 +197,7 @@ flowchart LR
      - **Browser → Browser Javascript Execution Policy:** **`Always Proceed`** चुनें।
 
 
-![Antigravity General Settings: Turbo Mode and Always Proceed](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_09_antigravity_turbo_permissions.jpg)
+![Antigravity General Settings: Turbo Mode and Always Proceed](screenshots/scene_09_antigravity_turbo_permissions.jpg)
 
 
 > ⚠️ **WARNING:** 
@@ -227,7 +227,7 @@ flowchart LR
   - `GOOGLE ACCOUNT`: Logged-in account detected (`[PRO]` badge दिख रहा था)
 
 
-![Live Session Matrix connected with Google Flow Tab attached](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_10_live_session_matrix_connected.jpg)
+![Live Session Matrix connected with Google Flow Tab attached](screenshots/scene_10_live_session_matrix_connected.jpg)
 
 
 ---
@@ -249,13 +249,13 @@ flowchart LR
   - Chrome के ऊपर banner आया: **`"DeepX - Antigravity Flow Bridge" started debugging this browser`** (इसे `Cancel` न करें!)।
 
 
-![DeepX Flow Video Generation Tab with Parallel Dispatch](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_11_deepx_parallel_video_tab.jpg)
+![DeepX Flow Video Generation Tab with Parallel Dispatch](screenshots/scene_11_deepx_parallel_video_tab.jpg)
 
 
-![DeepX Parallel Image Batch submitting 3 prompts live](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_12_deepx_parallel_image_demo.jpg)
+![DeepX Parallel Image Batch submitting 3 prompts live](screenshots/scene_12_deepx_parallel_image_demo.jpg)
 
 
-![Parallel Images Generated on Google Flow Canvas](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_13_parallel_images_generated.jpg)
+![Parallel Images Generated on Google Flow Canvas](screenshots/scene_13_parallel_images_generated.jpg)
 
 
 > 💡 **TIP:** 
@@ -276,7 +276,7 @@ flowchart LR
   - Antigravity ने अपने आप **4 alignment questions** पूछे, जैसे: *"What aspect ratio would you like for this video?"* → options: `16:9 Landscape`, **`9:16 Portrait` (YouTube Shorts, Reels, TikTok)**, `1:1 Square`, `Other`।
 
 
-![Antigravity asking 4 alignment questions including Aspect Ratio](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_14_antigravity_aspect_ratio_question.jpg)
+![Antigravity asking 4 alignment questions including Aspect Ratio](screenshots/scene_14_antigravity_aspect_ratio_question.jpg)
 
 
 - **📋 Step 9B — Auto-Generated Execution Plan (`04:38`):**
@@ -287,14 +287,14 @@ flowchart LR
   - User से बस **`Proceed`** reply माँगा गया!
 
 
-![Antigravity Step 4 Execution Workflow Plan](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_15_antigravity_execution_plan.jpg)
+![Antigravity Step 4 Execution Workflow Plan](screenshots/scene_15_antigravity_execution_plan.jpg)
 
 
 - **🧒 Step 9C — Auto Master Character Sheet (`04:52`):**
   - `Proceed` लिखते ही बिना हाथ लगाए **`TOBY AGE 5`** की Pixar 3D character model sheet generate हो गई (*"Pixar 3D animation style, character model sheet of Toby, a cheerful curious 5-year-old boy with messy brown hair, friendly..."*)।
 
 
-![Auto-Generated Master Character Sheet: TOBY AGE 5](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_16_master_character_toby.jpg)
+![Auto-Generated Master Character Sheet: TOBY AGE 5](screenshots/scene_16_master_character_toby.jpg)
 
 
 - **🧲 Step 9D — Self-Reference Lock (DeepX का सबसे Crazy Feature — `05:15`):**
@@ -302,7 +302,7 @@ flowchart LR
   - Screenshot में साफ दिख रहा है कि DeepX ने Google Flow का `Search assets` picker खुद खोला, **`toby_boy.jpg`** (`Image`) को select किया, और हर scene में **`Add to prompt`** क्लिक करके एक के बाद एक 5 videos parallel queue में डाल दिए (`Boy hugging puppy`, `Toby strokes ginger kitten`, `Character bouncing...`, `Character picking glowin...`)।
 
 
-![DeepX auto-selecting toby_boy.jpg reference from Flow asset picker](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_17_auto_reference_selection.jpg)
+![DeepX auto-selecting toby_boy.jpg reference from Flow asset picker](screenshots/scene_17_auto_reference_selection.jpg)
 
 
 - **📊 Step 9E — Parallel Scene Table & Final Consistent Results (`05:20` – `05:48`):**
@@ -316,13 +316,13 @@ flowchart LR
 | `#005_elephant` | **E — Elephant** | Toby dances in pure delight under a baby elephant's sparkling rainbow mist | Rendered |
 
 
-![Antigravity Parallel Scene Generation Status Table](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_18_antigravity_parallel_scene_table.jpg)
+![Antigravity Parallel Scene Generation Status Table](screenshots/scene_18_antigravity_parallel_scene_table.jpg)
 
 
-![Consistent Character Result #003_cat (Toby stroking ginger kitten)](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_19_consistent_result_cat.jpg)
+![Consistent Character Result #003_cat (Toby stroking ginger kitten)](screenshots/scene_19_consistent_result_cat.jpg)
 
 
-![Consistent Character Result #005_elephant (Toby with baby elephant rainbow mist)](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_20_consistent_result_elephant.jpg)
+![Consistent Character Result #005_elephant (Toby with baby elephant rainbow mist)](screenshots/scene_20_consistent_result_elephant.jpg)
 
 
 > ℹ️ **NOTE:** 
@@ -335,13 +335,13 @@ flowchart LR
 - **Bonus Live Test (`06:00`):** Antigravity chat में creator ने बस मजाक में **`subscribe karo yaa`** टाइप करके भेजा — और DeepX + Flow ने तुरंत उसी Toby character के साथ **`#006_subscribe`** scene बना दिया जिसमें Toby चमकते 3D red **`SUBSCRIBE`** button और golden bell की तरफ इशारा कर रहा है!
 
 
-![Bonus Live Scene #006_subscribe with consistent Toby character](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_21_bonus_subscribe_scene.jpg)
+![Bonus Live Scene #006_subscribe with consistent Toby character](screenshots/scene_21_bonus_subscribe_scene.jpg)
 
 
 - **1K Subscriber Bonus (`06:12`):** *"वह चीज़ जो आपको shock कर देगी — Google Antigravity + Flow का automation सीधे Android Phone पर! बिना लैपटॉप, बिना PC! 1K subscribers complete करा दो तो next video release होगी।"* (अभी फ़ोन पर Antigravity install करने के लिए पिछली वीडियो [youtu.be/uZJPMTKVs_U](https://youtu.be/uZJPMTKVs_U) देख सकते हैं)।
 
 
-![1K Subscriber Bonus: Google Antigravity + Flow running on Android Phone](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_flow_antigravity_deepx_setup_guide/screenshots/scene_22_1k_bonus_mobile_automation.jpg)
+![1K Subscriber Bonus: Google Antigravity + Flow running on Android Phone](screenshots/scene_22_1k_bonus_mobile_automation.jpg)
 
 
 ---

@@ -93,10 +93,10 @@ flowchart TD
 - 💡 **मुख्य कारण (Why):** Google Flow में वीडियो (Veo) क्रेडिट्स जल्दी ख़त्म हो जाते हैं, जबकि यह वर्कफ़्लो **zero-Veo** यानी **इमेज-बेस्ड कटआउट एनिमेशन** (`Nano Banana 2.1` + Python `render.py`) यूज़ करता है, जिससे लंबे 2–5 मिनट के वीडियो भी आसानी से और लगभग फ्री में बनते हैं।
 
 
-![Intro DeepX plus Antigravity logo combo](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_01_intro_hook.jpg)
+![Intro DeepX plus Antigravity logo combo](screenshots/scene_01_intro_hook.jpg)
 
 
-![Demo preview showing Heritage, Spirituality, and Nature paper cutouts](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_02_demo_preview_places.jpg)
+![Demo preview showing Heritage, Spirituality, and Nature paper cutouts](screenshots/scene_02_demo_preview_places.jpg)
 
 
 ---
@@ -123,16 +123,16 @@ flowchart TD
   4. Toolbar से **DeepX Flow** आइकन खोलें, एक बार `@Dipeshkyd` सब्सक्राइब करके अनलॉक करें।
 
 
-![Selecting the extension directory in Linux file picker](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_03_prev_extension_video.jpg)
+![Selecting the extension directory in Linux file picker](screenshots/scene_03_prev_extension_video.jpg)
 
 
-![Chrome extensions page showing DeepX Antigravity Flow Bridge 1.2.1](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_04_extension_locked.jpg)
+![Chrome extensions page showing DeepX Antigravity Flow Bridge 1.2.1](screenshots/scene_04_extension_locked.jpg)
 
 
-![DeepX Flow locked subscription gate sidebar](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_04b_ext_locked.jpg)
+![DeepX Flow locked subscription gate sidebar](screenshots/scene_04b_ext_locked.jpg)
 
 
-![DeepX Flow Bridge unlocked with Antigravity MCP Hub connected](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_05_extension_unlocked.jpg)
+![DeepX Flow Bridge unlocked with Antigravity MCP Hub connected](screenshots/scene_05_extension_unlocked.jpg)
 
 
 ---
@@ -154,10 +154,10 @@ flowchart TD
 > वीडियो में स्पीकर का Google अकाउंट `[PRO]` बैज वाला दिखता है, लेकिन [Google Flow की आधिकारिक जानकारी](https://labs.google/fx) के अनुसार **Free Google Account** पर भी **50 daily Flow credits** रोज़ रिफ़्रेश होते हैं (बिना rollover)।
 
 
-![Google Flow home tab attached to DeepX Flow Live Session Matrix](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_06_flow_tab_attached.jpg)
+![Google Flow home tab attached to DeepX Flow Live Session Matrix](screenshots/scene_06_flow_tab_attached.jpg)
 
 
-![Google Flow live project ready with Deep Knowledge UI Map](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_07_flow_project_live.jpg)
+![Google Flow live project ready with Deep Knowledge UI Map](screenshots/scene_07_flow_project_live.jpg)
 
 
 ---
@@ -188,19 +188,19 @@ flowchart TD
     5. **Autopilot Production Rules Linked:** `AGENT.md` को प्रोजेक्ट रूट और `.agent/rules/` में लिंक किया गया है (**2-turn zero-Veo autopilot production pipeline** के लिए)।
 
 
-![Open workspace picker showing deepx video studio autopilot mode (free).zip](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_08_zip_folder_select.jpg)
+![Open workspace picker showing deepx video studio autopilot mode (free).zip](screenshots/scene_08_zip_folder_select.jpg)
 
 
-![Typing install all zip feature prompt in Antigravity](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_09_install_zip_features.jpg)
+![Typing install all zip feature prompt in Antigravity](screenshots/scene_09_install_zip_features.jpg)
 
 
-![All 5 core Python self-check suites and AGENT.md rules verified](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_10_installed_python_files.jpg)
+![All 5 core Python self-check suites and AGENT.md rules verified](screenshots/scene_10_installed_python_files.jpg)
 
 
-![All 16 video, animation and audio skills installed globally](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_11_installed_skills_list.jpg)
+![All 16 video, animation and audio skills installed globally](screenshots/scene_11_installed_skills_list.jpg)
 
 
-![Cartesia MCP configuration and core trends/render/mix/key selfchecks](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_12_trends_feature_note.jpg)
+![Cartesia MCP configuration and core trends/render/mix/key selfchecks](screenshots/scene_12_trends_feature_note.jpg)
 
 
 ---
@@ -234,22 +234,22 @@ flowchart TD
     - 👉 यूज़र का जवाब: **`hindi (female)`**
 
 
-![Typing lets create a video prompt in Antigravity](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_13_prompt_create_video.jpg)
+![Typing lets create a video prompt in Antigravity](screenshots/scene_13_prompt_create_video.jpg)
 
 
-![Step 1 Select Your Video Style with 5 visual presets](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_14_style_options.jpg)
+![Step 1 Select Your Video Style with 5 visual presets](screenshots/scene_14_style_options.jpg)
 
 
-![Step 2 Choose Your Topic with trending topics and custom option](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_15_trending_topics.jpg)
+![Step 2 Choose Your Topic with trending topics and custom option](screenshots/scene_15_trending_topics.jpg)
 
 
-![Step 3 Choose Timing and Duration prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_16_duration_options.jpg)
+![Step 3 Choose Timing and Duration prompt](screenshots/scene_16_duration_options.jpg)
 
 
-![Step 4 Choose Aspect Ratio after 2min custom reply](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_17_aspect_ratio.jpg)
+![Step 4 Choose Aspect Ratio after 2min custom reply](screenshots/scene_17_aspect_ratio.jpg)
 
 
-![Step 5 Choose Voiceover Language confirming 16:9 Landscape and typing hindi (female)](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_18_language_voice.jpg)
+![Step 5 Choose Voiceover Language confirming 16:9 Landscape and typing hindi (female)](screenshots/scene_18_language_voice.jpg)
 
 
 ---
@@ -270,16 +270,16 @@ flowchart TD
 > **API Key Security Warning:** वीडियो के `scene_19` / `scene_22` / `scene_23` में क्रिएटर की असली `sk_car_...` API key स्क्रीन पर दिख गई थी। इस गाइड में सुरक्षा के लिए उसे **`sk_car_YOUR_CARTESIA_API_KEY`** से बदल दिया गया है। अपनी निजी API key कभी भी स्क्रीन रिकॉर्डिंग या पब्लिक GitHub पर शेयर न करें!
 
 
-![Antigravity Cartesia AI Free API Key Confirmation screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_19_api_key_prompt.jpg)
+![Antigravity Cartesia AI Free API Key Confirmation screen](screenshots/scene_19_api_key_prompt.jpg)
 
 
-![Google search for cartesia ai voice showing official cartesia.ai site](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_20_cartesia_search.jpg)
+![Google search for cartesia ai voice showing official cartesia.ai site](screenshots/scene_20_cartesia_search.jpg)
 
 
-![Cartesia AI dashboard showing Get API key Create and copy button](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_21_cartesia_dashboard.jpg)
+![Cartesia AI dashboard showing Get API key Create and copy button](screenshots/scene_21_cartesia_dashboard.jpg)
 
 
-![Pasting API key back into Antigravity Video Creation Planning chat](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_22_paste_api_key.jpg)
+![Pasting API key back into Antigravity Video Creation Planning chat](screenshots/scene_22_paste_api_key.jpg)
 
 
 ---
@@ -305,16 +305,16 @@ flowchart TD
   - **Hidden Follow-Up Prompt (`scene_26`):** पहले केवल 10 इमेज बनी थीं, तो क्रिएटर ने एक लाइन का फ़ॉलो-अप दिया: **`"10 image is not enough for this 2 min video"`**! इसके बाद एजेंट ने **31+ assets** (`#21 trophy_20min_rule`, `#22 minimalist_wooden_desk`, `#23 open_journal_diary`, `#24 brass_fountain_pen`, `#25 smartphone_behind_door`, `#26 locked_drawer_padlock`, `#27 browser_tabs_close_x`, `#29 restless_stickman_clock`, `#30 itching_hand_impulse`, `#31 breakthrough_door_15m`) जनरेट किए और फाइनल रेंडर किया: **`20_minute_focus_rule_master.mp4`** (**41 MB**, जो IDE के 20 MB preview लिमिट से बड़ा था, इसलिए **Show in File Manager** से खोला गया)।
 
 
-![Split screen showing Antigravity running align.py and key.py alongside Google Flow](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_23_split_screen_autopilot.jpg)
+![Split screen showing Antigravity running align.py and key.py alongside Google Flow](screenshots/scene_23_split_screen_autopilot.jpg)
 
 
-![Parallel Flow generation using Nano Banana 2.1 and pure magenta #FF00FF background](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_24_parallel_flow_generation.jpg)
+![Parallel Flow generation using Nano Banana 2.1 and pure magenta #FF00FF background](screenshots/scene_24_parallel_flow_generation.jpg)
 
 
-![Ordered batch image downloads 03.jpeg through 10.jpeg in Chrome](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_25_ordered_downloads.jpg)
+![Ordered batch image downloads 03.jpeg through 10.jpeg in Chrome](screenshots/scene_25_ordered_downloads.jpg)
 
 
-![Follow-up prompt 10 image is not enough expanding to 31 assets and 41MB master MP4](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_26_file_manager_scenes.jpg)
+![Follow-up prompt 10 image is not enough expanding to 31 assets and 41MB master MP4](screenshots/scene_26_file_manager_scenes.jpg)
 
 
 ---
@@ -331,13 +331,13 @@ flowchart TD
   - ⚠️ **QA Observation:** `scene_27` और `scene_28` में **कुछ इंग्लिश लेबल इमेज से mismatch हैं** — जैसे `WINNER` ट्रॉफी के नीचे `COGNITIVE OVERLOAD`, घंटे के काँच (hourglass) के नीचे `PREFRONTAL CORTEX`, लकड़ी की डेस्क के नीचे `DISRUPTION SHOCK`, और लॉक ड्राअर के नीचे `ATTENTION RESEARCH STUDY`। ऐसा 10→31 इमेजेज़ दोबारा इंडेक्स करते समय हुआ। **इसे फिक्स करने का तरीका** नीचे *Common Mistakes & Pro Tips* में दिया गया है!
 
 
-![Final video frame showing Hindi header and Trophy/Hourglass doodle cutouts](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_27_final_video_focus_hook.jpg)
+![Final video frame showing Hindi header and Trophy/Hourglass doodle cutouts](screenshots/scene_27_final_video_focus_hook.jpg)
 
 
-![Final video frame illustrating Prof. Gloria Mark UC Irvine research section](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_28_final_video_23min_research.jpg)
+![Final video frame illustrating Prof. Gloria Mark UC Irvine research section](screenshots/scene_28_final_video_23min_research.jpg)
 
 
-![Final video frame showing 15 Minutes Focus Breakthrough glowing door](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_29_final_video_deep_work.jpg)
+![Final video frame showing 15 Minutes Focus Breakthrough glowing door](screenshots/scene_29_final_video_deep_work.jpg)
 
 
 ---
@@ -348,7 +348,7 @@ flowchart TD
 - 💡 **GitHub Live Verification (`antigem/antigem`):** AntiGem एक Android AI coding IDE है जिसमें Kotlin/Compose UI, Go bridge, वास्तविक Linux/Termux terminal, built-in browser और **5 CLI agents** (Antigravity, Claude Code, OpenCode, Codex, DeepSeek Harness) + MCP servers, Plugins और Skills ZIP सपोर्ट शामिल हैं।
 
 
-![Creator outro recommending AntiGem Android setup from description box](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/deepx_google_flow_antigravity_ai_video_guide/screenshots/scene_30_antigem_mobile_outro.jpg)
+![Creator outro recommending AntiGem Android setup from description box](screenshots/scene_30_antigem_mobile_outro.jpg)
 
 
 ---

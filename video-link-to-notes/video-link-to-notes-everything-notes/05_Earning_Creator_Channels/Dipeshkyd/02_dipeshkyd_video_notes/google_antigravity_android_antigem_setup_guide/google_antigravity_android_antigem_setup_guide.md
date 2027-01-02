@@ -105,7 +105,7 @@ flowchart TD
 ### 🚀 Intro Hook: फ़ोन पर Real Google Antigravity (`00:00–00:12`)
 
 
-![Intro Hook showing AntiGem New Chat and Select model sheet with Gemini 3.8 Flash High and quota tracker](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_01_intro_hook.jpg)
+![Intro Hook showing AntiGem New Chat and Select model sheet with Gemini 3.8 Flash High and quota tracker](screenshots/scene_01_intro_hook.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"Right now I am using Google Antigravity completely on my Android phone. No remote desktop, no cloud PC. It has its own terminal, own automated browser, and full MCP connection and plugins. So let's start this setup."*
@@ -120,10 +120,10 @@ flowchart TD
 ### 🌐 Step 1: AntiGem GitHub Repo खोलें और `Releases` सेक्शन पर जाएँ (`00:13–00:35`)
 
 
-![AntiGem GitHub Repository README page showing app, docs, extensions folders](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_02_github_repo.jpg)
+![AntiGem GitHub Repository README page showing app, docs, extensions folders](screenshots/scene_02_github_repo.jpg)
 
 
-![GitHub repo scrolled to License and Releases section showing v1.0.13 Latest and Santoshkurmi contributor](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_03_github_releases_link.jpg)
+![GitHub repo scrolled to License and Releases section showing v1.0.13 Latest and Santoshkurmi contributor](screenshots/scene_03_github_releases_link.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"First step to setup Google Antigravity on phone — उसके लिए आपको सिंपली यह GitHub repo पर क्लिक करना है। इसका लिंक description box, WhatsApp channel या comment box में मिल जाएगा। AntiGem नाम का GitHub repo दिखेगा, नीचे स्क्रॉल करके **Releases** सेक्शन पर क्लिक करना है।"*
@@ -142,10 +142,10 @@ flowchart TD
 ### ⬇️ Step 2: केवल `Latest` बैज वाला Release चुनें और `Assets` से APK डाउनलोड करें (`00:36–01:24`)
 
 
-![GitHub Releases page highlighting v1.0.13 with green Latest pill badge](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_04_latest_release_badge.jpg)
+![GitHub Releases page highlighting v1.0.13 with green Latest pill badge](screenshots/scene_04_latest_release_badge.jpg)
 
 
-![Expanded Assets section showing antiGem-termux-v1.0.13-release.apk 17.7 MB with red arrow highlight](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_05_release_apk_asset.jpg)
+![Expanded Assets section showing antiGem-termux-v1.0.13-release.apk 17.7 MB with red arrow highlight](screenshots/scene_05_release_apk_asset.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"यहाँ बहुत सारे वर्ज़न मिलेंगे, लेकिन हमें हमेशा **Latest** को सेलेक्ट करना है। काफी लोग बोल रहे थे कि इंस्टॉल नहीं हो रहा — क्योंकि उन्होंने लेटेस्ट वर्ज़न डाउनलोड नहीं किया था। यह दिन-ब-दिन अपडेट होता रहेगा, तो जिसमें **`Latest`** टैग लगा है उसी के नीचे **`Assets`** खोलकर APK डाउनलोड करना है।"*
@@ -167,7 +167,7 @@ flowchart TD
 ### 🛡️ Step 3: APK Install करें और Play Protect `Install anyway` दबाएँ (`01:25–01:37`)
 
 
-![Google Play Protect dialog showing Unsafe app blocked for AntiGem with Install anyway option](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_06_install_anyway.jpg)
+![Google Play Protect dialog showing Unsafe app blocked for AntiGem with Install anyway option](screenshots/scene_06_install_anyway.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"APK डाउनलोड होने के बाद सिंपली Install पर क्लिक करते हैं। इसे **`Install anyway`** पर क्लिक करके अपना Fingerprint डाल देना है — यह सबके फ़ोन में शो करेगा। फाइनली हमारी इंस्टॉलेशन कंप्लीट हो चुकी है।"*
@@ -186,7 +186,7 @@ flowchart TD
 ### 📲 Step 4: Home Screen पर बने दोनों Apps पहचानें — `AntiGem` vs `AntiTerm` (`01:38–01:50`)
 
 
-![Android home screen showing both AntiGem and AntiTerm app icons](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_07_two_app_icons.jpg)
+![Android home screen showing both AntiGem and AntiTerm app icons](screenshots/scene_07_two_app_icons.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"बैक करने के बाद आपको दो वर्ज़न (icons) दिखेंगे — एक **AntiGem** और एक **AntiTerm**। AntiTerm हमारा टर्मिनल है और **AntiGem हमारा असली Antigravity प्लेटफ़ॉर्म है**।"*
@@ -200,16 +200,16 @@ flowchart TD
 ### 🐧 Step 5: Local Linux Environment डाउनलोड करें — `Auto Download from GitHub` (`01:51–02:30`)
 
 
-![AntiGem Environment setup screen listing Auto Download from GitHub, Select Local ZIP Archive, and Base Minimum Termux](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_08_bootstrap_options.jpg)
+![AntiGem Environment setup screen listing Auto Download from GitHub, Select Local ZIP Archive, and Base Minimum Termux](screenshots/scene_08_bootstrap_options.jpg)
 
 
-![Auto Download from GitHub option selected with Official badge and hardware capabilities panel](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_08b_auto_download_btn.jpg)
+![Auto Download from GitHub option selected with Official badge and hardware capabilities panel](screenshots/scene_08b_auto_download_btn.jpg)
 
 
-![Downloading Toolchain screen showing aarch64, 39-bit VA39, LSE Atomics Not Supported, and 0 B / 350 MB progress](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_09_downloading_351mb.jpg)
+![Downloading Toolchain screen showing aarch64, 39-bit VA39, LSE Atomics Not Supported, and 0 B / 350 MB progress](screenshots/scene_09_downloading_351mb.jpg)
 
 
-![Local Linux Tools Ready screen showing green Installation Complete card and orange Get Started button](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_10_get_started.jpg)
+![Local Linux Tools Ready screen showing green Installation Complete card and orange Get Started button](screenshots/scene_10_get_started.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"AntiGem खोलने पर तीन ऑप्शन दिखेंगे — पहला **`Auto Download from GitHub`**, दूसरा Local ZIP, और तीसरा **`Base Minimum Termux`**। हमें सिंपली **`Auto Download from GitHub`** सेलेक्ट करना है। यह **351 MB** का one-time setup है। डाउनलोड पूरा होते ही यह अपने-आप extract करेगा और फिर **`Get Started`** पर क्लिक कर देना है।"*
@@ -237,7 +237,7 @@ flowchart TD
 ### 🤖 Step 6: अपना AI Agent चुनें (`Antigravity` / `Claude Code` / `Both`) (`02:31–02:50`)
 
 
-![Choose your agent modal showing Antigravity, Claude Code, and Both options](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_11_choose_agent.jpg)
+![Choose your agent modal showing Antigravity, Claude Code, and Both options](screenshots/scene_11_choose_agent.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"ऐसा इंटरफ़ेस आएगा — **`Choose your agent`**। यहाँ दोनों फ़ीचर हैं: **Claude Code** और **Antigravity**। Claude Code की वीडियो बाद में बनाएँगे; अभी **Antigravity** को सेलेक्ट करके **`Continue`** पर क्लिक कर देना है।"*
@@ -253,13 +253,13 @@ flowchart TD
 ### 🔐 Step 7: Google Account से Sign In करें (`02:51–03:24`)
 
 
-![Sign In with Browser modal asking to open browser for Google authentication](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_11b_signin_prompt.jpg)
+![Sign In with Browser modal asking to open browser for Google authentication](screenshots/scene_11b_signin_prompt.jpg)
 
 
-![Google Antigravity You have successfully authenticated browser confirmation page](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_12_auth_success.jpg)
+![Google Antigravity You have successfully authenticated browser confirmation page](screenshots/scene_12_auth_success.jpg)
 
 
-![AntiGem New Chat ready home screen with green status dot, Browser, Terminal, and Editor icons](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_13_server_ready_home.jpg)
+![AntiGem New Chat ready home screen with green status dot, Browser, Terminal, and Editor icons](screenshots/scene_13_server_ready_home.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"अब अपने अकाउंट को साइन-इन करते हैं। **`Open Browser`** करें, अपना Google अकाउंट चुनें और साइन-इन करें। **`You have successfully authenticated`** दिखते ही बैक आकर AntiGem पर आएँ — यह सर्वर स्टार्ट होने में थोड़ा टाइम लेगा, फिर सर्वर रेडी हो जाएगा!"*
@@ -273,10 +273,10 @@ flowchart TD
 ### 🧠 Step 8: Model Picker, Free Jio Offer vs Paid Plans & Quota Limits (`03:25–04:10`)
 
 
-![Google Gemini model list showing Gemini 3.8 Flash High/Medium/Low and GPT-OSS 120B Medium](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_14_model_picker_1.jpg)
+![Google Gemini model list showing Gemini 3.8 Flash High/Medium/Low and GPT-OSS 120B Medium](screenshots/scene_14_model_picker_1.jpg)
 
 
-![Select model overview showing Google Gemini 4 models and Anthropic Claude 2 models with 5h and 7d quotas](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_15_model_picker_2.jpg)
+![Select model overview showing Google Gemini 4 models and Anthropic Claude 2 models with 5h and 7d quotas](screenshots/scene_15_model_picker_2.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"मॉडल सेक्शन बिल्कुल PC Antigravity जैसा है। मैं अभी **Jio SIM offer** यूज़ कर रहा हूँ, इसलिए मेरे में केवल **`Gemini 3.8 Flash`** मॉडल दिख रहा है। काफी लोग कमेंट में पूछते हैं कि **Opus 5.5** और **Argon 4** क्यों नहीं दिख रहा — भाई वो तभी दिखेंगे जब आप ऑफिशियल वेबसाइट से प्लान खरीदोगे। फ्री प्रमोशनल या स्टूडेंट ट्रायल में आपको `Sonnet 4.6` और `Opus 4.6` दिखेंगे, और उनसे भी मैक्सिमम काम चल जाता है।"*
@@ -297,10 +297,10 @@ flowchart TD
 ### 📎 Step 9: File Upload & Built-in Slash Commands (`/boost`, `/browser`, `/goal`, `/grill-me`) (`04:10–04:31`)
 
 
-![Chat input box showing plus attach button, active model badge, voice mode, and mic icon](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_15b_ide_attach.jpg)
+![Chat input box showing plus attach button, active model badge, voice mode, and mic icon](screenshots/scene_15b_ide_attach.jpg)
 
 
-![Slash command autocomplete menu showing /boost, /browser, /goal, and /grill-me](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_16_slash_commands.jpg)
+![Slash command autocomplete menu showing /boost, /browser, /goal, and /grill-me](screenshots/scene_16_slash_commands.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"साइड के `+` बटन से आप फ़ाइल और डॉक्यूमेंट अपलोड कर सकते हो। इसमें **Antigravity IDE** और **Antigravity 2.0** दोनों के फ़ीचर हैं — जैसे slash skills: **`/boost`**, **`/browser`**।"*
@@ -317,7 +317,7 @@ flowchart TD
 ### 🌍 Step 10: Built-in Automated Browser Demo (`04:31–05:03`)
 
 
-![Built-in AntiGem automated browser loading m.youtube.com with inspect, tap, refresh, and AI sparkle icons](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_17_builtin_browser.jpg)
+![Built-in AntiGem automated browser loading m.youtube.com with inspect, tap, refresh, and AI sparkle icons](screenshots/scene_17_builtin_browser.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"यहाँ से **Browser** खुलता है — इधर हम `YouTube` सर्च करते हैं। इसका मतलब है कि Antigravity सीधे ब्राउज़र को एक्सेस कर रहा है। अगर हम कोई लिंक दें या Facebook पोस्ट जैसा कोई ऑटोमेशन चलाएँ, तो किसी बाहरी ब्राउज़र पर जाने की ज़रूरत नहीं — सारा काम यहीं से होगा।"*
@@ -330,7 +330,7 @@ flowchart TD
 ### 💻 Step 11: Built-in Linux Terminal & Multi-Session (`05:03–05:13`)
 
 
-![Built-in dark Linux terminal showing session dropdown, New Session button, and extra ESC/CTRL/ALT keys bar](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_18_builtin_terminal.jpg)
+![Built-in dark Linux terminal showing session dropdown, New Session button, and extra ESC/CTRL/ALT keys bar](screenshots/scene_18_builtin_terminal.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"ब्राउज़र के ठीक बगल में **Terminal** का ऑप्शन है। यहाँ से आप नए **Session** भी चालू कर सकते हैं।"*
@@ -343,7 +343,7 @@ flowchart TD
 ### 📝 Step 12: Code Editor, Explorer/Git Panel & `deepx-mcp` (`05:14–06:02`)
 
 
-![Code editor file explorer showing antigravity-flow-bridge project containing deepx-mcp folder with Explorer and Git tabs](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_19_code_editor_deepx_mcp.jpg)
+![Code editor file explorer showing antigravity-flow-bridge project containing deepx-mcp folder with Explorer and Git tabs](screenshots/scene_19_code_editor_deepx_mcp.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"साइड में **Code Editor** का ऑप्शन है जहाँ से आप कोड एडिट व सेव कर सकते हैं। यहाँ **`deepx-mcp`** दिख रहा है — यह मेरे पिछले वीडियो वाले **DeepX Extension** के फ़ीचर्स हैं (Antigravity + Google Flow कनेक्ट करके पैरेलल इमेज/वीडियो व कैरेक्टर कंसिस्टेंसी)। यही फ़ीचर हम मोबाइल में भी लाने वाले हैं!"*
@@ -357,7 +357,7 @@ flowchart TD
 ### 💬 Step 13: Chats Drawer & `.antigem` Chat Share Feature (`06:03–06:26`)
 
 
-![Chats sidebar drawer with Android share sheet exporting hii_20261024_135913.antigem file](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_20_chats_and_share.jpg)
+![Chats sidebar drawer with Android share sheet exporting hii_20261024_135913.antigem file](screenshots/scene_20_chats_and_share.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"यहाँ से सारी **Chats** दिखती हैं और आप अपनी चैट **दोस्त को Share** भी कर सकते हैं। सामने वाला व्यक्ति वहीं से चैट स्टार्ट करके री-एडिट या नए फ़ीचर जोड़ सकता है — जैसे Claude में होता है।"*
@@ -371,13 +371,13 @@ flowchart TD
 ### ⚙️ Step 14: Settings Overview — `Agents` & `Servers & Connectivity` (`06:27–06:50`)
 
 
-![Settings & Preferences main screen listing Agents, Servers & Connectivity Online, WebView Extensions, MCP Servers 5 Active, Skills & Plugins 9 Skills](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_20b_settings_overview.jpg)
+![Settings & Preferences main screen listing Agents, Servers & Connectivity Online, WebView Extensions, MCP Servers 5 Active, Skills & Plugins 9 Skills](screenshots/scene_20b_settings_overview.jpg)
 
 
-![Settings Agents page with Antigravity selected](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_21_settings_agent.jpg)
+![Settings Agents page with Antigravity selected](screenshots/scene_21_settings_agent.jpg)
 
 
-![Servers & Connectivity page showing 127.0.0.1, AGY Hub Port 1235, IDE Bridge Port 1234, Test Hub, Test Bridge, and binary paths](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_22_settings_server_grpc.jpg)
+![Servers & Connectivity page showing 127.0.0.1, AGY Hub Port 1235, IDE Bridge Port 1234, Test Hub, Test Bridge, and binary paths](screenshots/scene_22_settings_server_grpc.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"सबसे पहले **Agents** है जहाँ Antigravity कनेक्टेड है (Claude Code बाद में)। फिर **Servers & Connectivity** — यह एंटीग्रैविटी के प्रोटोकॉल से जुड़ा है जिससे बिल्कुल सेम फ़ीचर्स मिलते हैं।"*
@@ -397,7 +397,7 @@ flowchart TD
 ### 🧩 Step 15: WebView Extensions (`google-flow` 2.0.0 · 65 MCP tools) (`06:50–07:14`)
 
 
-![WebView Extensions screen showing Install ZIP button and enabled google-flow Google Flow Extension 2.0.0 with 65 MCP tools](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_23_settings_webview_ext.jpg)
+![WebView Extensions screen showing Install ZIP button and enabled google-flow Google Flow Extension 2.0.0 with 65 MCP tools](screenshots/scene_23_settings_webview_ext.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"यह हमारा एकदम प्रीमियम फ़ीचर है — **WebView Extension**। मान लो Google Flow को Antigravity से जोड़कर वीडियो जनरेट करना हो, कंपाइल करके अपलोड-रेडी बनाना हो या YouTube पोस्टिंग ऑटोमेट करनी हो — सारी चीज़ें इसमें ZIP एक्सटेंशन के रूप में ऐड कर सकते हैं।"*
@@ -414,10 +414,10 @@ flowchart TD
 ### 🔌 Step 16: MCP Servers (`Cascade MCP Catalog`) & `Skills & Plugins` (`07:14–07:38`)
 
 
-![Cascade MCP Catalog modal with search box for Firebase, BigQuery, Firestore and Trusted remote MCP servers](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_24_settings_mcp_tools.jpg)
+![Cascade MCP Catalog modal with search box for Firebase, BigQuery, Firestore and Trusted remote MCP servers](screenshots/scene_24_settings_mcp_tools.jpg)
 
 
-![Skills & Plugins screen showing Skills 9, Plugins 0, Store tabs and built-in skills list](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_25_settings_skills_plugins.jpg)
+![Skills & Plugins screen showing Skills 9, Plugins 0, Store tabs and built-in skills list](screenshots/scene_25_settings_skills_plugins.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"इसके नीचे **MCP Server & Tool** है — जैसे मुझे Firebase चाहिए तो यहाँ से 1-क्लिक में MCP जोड़ सकता हूँ। फिर **Skills & Plugins** में आप अपने कस्टमाइज़्ड स्किल्स भी बना सकते हैं और पहले से मौजूद बिल्ट-इन स्किल्स भी यूज़ कर सकते हैं।"*
@@ -435,7 +435,7 @@ flowchart TD
 ### 🤖 Step 17: Automation & Device Tools (`07:38–08:00`)
 
 
-![Automation & Device Tools screen showing MCP Server Required warning, Browser Automation ACTIVE, and Terminal Automation ACTIVE](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/google_antigravity_android_antigem_setup_guide/screenshots/scene_26_settings_automation.jpg)
+![Automation & Device Tools screen showing MCP Server Required warning, Browser Automation ACTIVE, and Terminal Automation ACTIVE](screenshots/scene_26_settings_automation.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** *"सबसे नीचे है **Automation & Device Tools** — यह बिल्कुल MCP की तरह काम करता है। जैसे Facebook पर पोस्ट अपलोड करने जैसा ऑटोमेशन। इसे आप अपने हिसाब से यूज़ या कस्टमाइज़ कर सकते हैं। आज के लिए बस इतना ही!"*

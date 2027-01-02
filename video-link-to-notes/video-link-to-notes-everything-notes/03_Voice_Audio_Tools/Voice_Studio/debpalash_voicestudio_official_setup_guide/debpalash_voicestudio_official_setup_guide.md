@@ -170,7 +170,7 @@ printf 'API key: %s\n' "$OMNIVOICE_API_KEY"
 
 ### 🏠 1. Workspace Overview & Main Modules
 
-![VoiceStudio Workspace Overview](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/debpalash_voicestudio_official_setup_guide/screenshots/scene_01_voicestudio_overview.png)
+![VoiceStudio Workspace Overview](screenshots/scene_01_voicestudio_overview.png)
 
 - 👀 **Home Dashboard Modules:**
   - **Voice cloning:** `5–15 seconds` की साफ आवाज से किसी भी आवाज का clone बनाएँ।
@@ -184,7 +184,7 @@ printf 'API key: %s\n' "$OMNIVOICE_API_KEY"
 
 ### 🧬 2. Voice Cloning Studio
 
-![VoiceStudio Voice Cloning Workspace](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/debpalash_voicestudio_official_setup_guide/screenshots/scene_02_voice_cloning_workspace.png)
+![VoiceStudio Voice Cloning Workspace](screenshots/scene_02_voice_cloning_workspace.png)
 
 - 🛠️ **Steps:**
   1. Left panel में अपना saved voice (`Demo Voice` या नई `5–15s` recording) चुनें।
@@ -196,7 +196,7 @@ printf 'API key: %s\n' "$OMNIVOICE_API_KEY"
 
 ### 🎬 3. Video Dubbing Studio (`MP4 · MOV · MKV · WEBM · MP3 · WAV · FLAC · M4A`)
 
-![VoiceStudio Video Dubbing Workspace](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/debpalash_voicestudio_official_setup_guide/screenshots/scene_03_video_dubbing_workspace.png)
+![VoiceStudio Video Dubbing Workspace](screenshots/scene_03_video_dubbing_workspace.png)
 
 - 🛠️ **Dubbing Workflow (On-Screen Features):**
   1. **Upload and transcribe:** Local file drag/choose करें या सीधे **video URL paste** करें; Spoken language (`Auto`) और Speakers (`Auto` + optional **Diarisation**) detect होता है।
@@ -208,7 +208,7 @@ printf 'API key: %s\n' "$OMNIVOICE_API_KEY"
 
 ### 🎨 4. Voice Design Studio
 
-![VoiceStudio Voice Design Workspace](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/debpalash_voicestudio_official_setup_guide/screenshots/scene_04_voice_design_workspace.png)
+![VoiceStudio Voice Design Workspace](screenshots/scene_04_voice_design_workspace.png)
 
 - 🛠️ **Text Prompt से नई Voice बनाएँ:**
   - `Describe your voice` box में लिखें (e.g., `"A middle-aged British male narrator with a low pitch."`) या built-in **Starting points** चुनें (`Narrator`, `Casual`, `News Anchor`, `Storyteller`, `Corporate`, `Energetic`, `Authoritative`, `Excited child`, `Whisper`, `Surprised`, `Elder`, `Sichuan`)।
@@ -218,9 +218,9 @@ printf 'API key: %s\n' "$OMNIVOICE_API_KEY"
 
 ## 🧠 Step 4: Model Manager (`VoxCPM2`), Model Packs & Licensing
 
-![VoiceStudio Local Models Manager Including VoxCPM2](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/debpalash_voicestudio_official_setup_guide/screenshots/scene_05_local_models_manager.png)
+![VoiceStudio Local Models Manager Including VoxCPM2](screenshots/scene_05_local_models_manager.png)
 
-![VoiceStudio Model Packs Tiers](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/debpalash_voicestudio_official_setup_guide/screenshots/scene_06_model_packs_catalog.png)
+![VoiceStudio Model Packs Tiers](screenshots/scene_06_model_packs_catalog.png)
 
 App कभी भी बिना पूछे model download नहीं करता — आप **Settings → Models** से जरूरत के हिसाब से **`Fast` / `Balanced` / `Quality` / `Max` Model Packs** (या individual models + Hugging Face mirror toggle) डाउनलोड कर सकते हैं:
 

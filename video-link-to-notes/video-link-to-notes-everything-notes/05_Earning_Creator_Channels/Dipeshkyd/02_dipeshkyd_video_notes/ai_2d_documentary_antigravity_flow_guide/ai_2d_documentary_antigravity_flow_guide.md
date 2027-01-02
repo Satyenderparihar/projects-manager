@@ -102,7 +102,7 @@ flowchart TD
 ### 🎬 Intro & Hook: Final Result Preview (`00:00 – 01:00`)
 
 
-![2D Documentary intro frame showing 48-year-old Raghav under dining table lamp](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_01_hook_2d_intro.jpg)
+![2D Documentary intro frame showing 48-year-old Raghav under dining table lamp](screenshots/scene_01_hook_2d_intro.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** वीडियो की शुरुआत सीधे AI-generated 2D documentary hook से होती है — *“अगर कोई अनजान आदमी आपके सामने आए और कहे सारा पैसा तुम लगाओ, 100% नुकसान का खतरा तुम उठाओ, लेकिन मुनाफा हुआ तो 70% हिस्सा मैं रख लूंगा...”* — 48 साल के **राघव** की कहानी (बैंक सलाहकार विक्रम और पत्नी मीरा के साथ)। इसके बाद creator बताते हैं कि आप भी ऐसा पूरा 2D documentary channel **completely free** और **automatic (autopilot)** चला सकते हैं।
@@ -114,7 +114,7 @@ flowchart TD
 ### 📚 Step 1 — Niche & Book PDF Select Karna (`01:01 – 01:39`)
 
 
-![Telegram Books database showing MONEY Master the Game Tony Robbins PDF download](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_02_book_selection.jpg)
+![Telegram Books database showing MONEY Master the Game Tony Robbins PDF download](screenshots/scene_02_book_selection.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** Creator का कहना है कि storytelling के लिए **books सबसे best source** होती हैं क्योंकि उनमें गहरा और structured data होता है। उन्होंने *Money Mastery* book (Tony Robbins की **“MONEY: Master the Game”**) चुनी। साथ ही स्पष्ट किया कि जिनके पास paid subscription नहीं है वे **free Gemini / ChatGPT / OpenCode** use कर सकते हैं — सिर्फ prompting के लिए Gemini चुना गया है, जबकि visual generation, editing, compiling और rendering सब **AntiGem** के अंदर होगा।
@@ -128,7 +128,7 @@ flowchart TD
 ### 🤖 Step 2 — Google Gemini Se 5-Min Script & Every 1.5s Visuals Banana (`01:40 – 01:56`)
 
 
-![Google Gemini chat showing Tony Robbins PDF attached and full 5-minute documentary prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_03_gemini_prompt.jpg)
+![Google Gemini chat showing Tony Robbins PDF attached and full 5-minute documentary prompt](screenshots/scene_03_gemini_prompt.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** Gemini में book upload करके उन्होंने simple prompt दिया: पूरे book को analyse करके एक **5-minute relatable और meaningful story** बनाओ, जिसमें **हर 1.5 सेकंड पर नया visual** आए। उन्होंने 4–5 चीज़ें generate करने को बोला: **voiceover script, character sheets, style lock, हर scene का visual prompt, और motion graphic cues**।
@@ -163,7 +163,7 @@ Generate in the exact same format as above style:
 ### 🎨 Step 3 — Pinterest Se 2D Art Style Reference Chunna (`01:57 – 02:14`)
 
 
-![Pinterest search results for 2d animated story video showing visual style options](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_04_pinterest_style.jpg)
+![Pinterest search results for 2d animated story video showing visual style options](screenshots/scene_04_pinterest_style.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** Art style चुनने के लिए उन्होंने **Pinterest** खोला, `2d animated story video` search किया, और ऊपर वाले sample का screenshot लेकर Gemini को भेज दिया। उन्होंने कहा कि आप यहाँ से **Stickman**, flat vector, comic, या कोई भी style choose करके उसी look में पूरी documentary बना सकते हैं।
@@ -178,10 +178,10 @@ Generate in the exact same format as above style:
 ### 💻 Step 4 — VS Code Mein AntiGem Extension Setup (`02:15 – 03:07`)
 
 
-![VS Code Extensions marketplace showing AntiGem VSCode Extension by santoshkurmi](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_05_vscode_antigem_install.jpg)
+![VS Code Extensions marketplace showing AntiGem VSCode Extension by santoshkurmi](screenshots/scene_05_vscode_antigem_install.jpg)
 
 
-![AntiGem sidebar in VS Code showing Antigravity, Claude Code, and OpenCode tabs](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_06_antigem_ui_models.jpg)
+![AntiGem sidebar in VS Code showing Antigravity, Claude Code, and OpenCode tabs](screenshots/scene_06_antigem_ui_models.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** अब **VS Code** खोलकर एक **नया project folder** open करना है (video में `try` नाम का folder) ताकि सारा chat, data, images और rendered assets उसी folder में सेव हो। फिर Extensions tab में **AntiGem** search करके install और login कर लें। उन्होंने यह भी बताया कि यह UI बिल्कुल **AntiGem Android app** जैसा ही है (जिसका detailed login guide उनके पिछले Facebook Automation वीडियो में है)।
@@ -199,13 +199,13 @@ Generate in the exact same format as above style:
 ### 🧩 Step 5 — Custom AntiGem Plugins & Skills Store Se Install Karna (`03:08 – 03:53`)
 
 
-![AntiGem Plugin repositories screen showing dipeshkrydv/antigem_plugins and Santoshkurmi/antigem_plugins](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_07_antigem_plugin_store.jpg)
+![AntiGem Plugin repositories screen showing dipeshkrydv/antigem_plugins and Santoshkurmi/antigem_plugins](screenshots/scene_07_antigem_plugin_store.jpg)
 
 
-![AntiGem Plugin store showing 2D Video Editing Studio, Facebook Automation, Meta Suite, DeepX Google Flow Studio](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_07b_store_plugins.jpg)
+![AntiGem Plugin store showing 2D Video Editing Studio, Facebook Automation, Meta Suite, DeepX Google Flow Studio](screenshots/scene_07b_store_plugins.jpg)
 
 
-![Custom AntiGem Plugins overview showing 8 of 8 enabled and 4 workers running](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_08_installed_skills.jpg)
+![Custom AntiGem Plugins overview showing 8 of 8 enabled and 4 workers running](screenshots/scene_08_installed_skills.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** AntiGem → **Custom AntiGem Plugins → Repositories → Store** में जाकर ज़रूरी skills एक-एक करके install करनी हैं। इस पूरे वीडियो के लिए **3 main skills** सबसे ज़रूरी हैं: **Browser**, **2D Video Editing Studio**, और **DeepX Google Flow**। (Facebook Automation, Meta Suite Automation, REA, App Dev अपनी ज़रूरत के हिसाब से install कर सकते हैं।)
@@ -227,10 +227,10 @@ Generate in the exact same format as above style:
 ### 🔌 Step 6 — Har Agent Ke MCP Servers Connect Karna (`03:54 – 04:39`)
 
 
-![AntiGem MCP Servers Quick add panel showing Custom Plugin MCP, Browser, Notes & To-dos, Google Flow](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_09_mcp_servers_connect.jpg)
+![AntiGem MCP Servers Quick add panel showing Custom Plugin MCP, Browser, Notes & To-dos, Google Flow](screenshots/scene_09_mcp_servers_connect.jpg)
 
 
-![AntiGem Settings showing Antigravity agy 1.5.17, Claude Code 2.1.330, and OpenCode 2.3.2](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_10_claude_opencode_mcp.jpg)
+![AntiGem Settings showing Antigravity agy 1.5.17, Claude Code 2.1.330, and OpenCode 2.3.2](screenshots/scene_10_claude_opencode_mcp.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** **बहुत ज़रुरी चेतावनी!** अगर MCP servers connect नहीं होंगे तो installed skills बिल्कुल काम नहीं करेंगी। जो भी agent आप use कर रहे हैं (**Antigravity**, **Claude Code**, या **OpenCode**), *उसी* के settings → **MCP servers** में जाकर सभी plugin MCPs और **Browser** MCP connect करना ज़रूरी है।
@@ -256,10 +256,10 @@ Generate in the exact same format as above style:
 ### 🌐 Step 7 — Chrome AntiGem Browser Bridge Connect Karna (`04:40 – 05:31`)
 
 
-![Chrome Web Store popup showing Add AntiGem Browser Bridge dialog](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_11_chrome_bridge_install.jpg)
+![Chrome Web Store popup showing Add AntiGem Browser Bridge dialog](screenshots/scene_11_chrome_bridge_install.jpg)
 
 
-![AntiGem Browser settings showing Connected Chrome 158 extension 0.1.0](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_12_browser_connected.jpg)
+![AntiGem Browser settings showing Connected Chrome 158 extension 0.1.0](screenshots/scene_12_browser_connected.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** Phone AntiGem app में built-in browser होता है, लेकिन PC पर **VS Code AntiGem** को Chrome से जोड़ने के लिए **AntiGem Browser Bridge** extension चाहिए। Step 1 से Chrome में extension add करो, फिर AntiGem में वापस आकर **Step 2: Register with Chrome** दबाओ — browser automatically connect हो जाएगा।
@@ -282,7 +282,7 @@ Generate in the exact same format as above style:
 ### 📝 Step 8 — AntiGem Notes & To-dos Mein Prompt Save Karna (`05:32 – 05:48`)
 
 
-![AntiGem Notes and To-dos editor ready to paste the full script prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_13_note_todo_save.jpg)
+![AntiGem Notes and To-dos editor ready to paste the full script prompt](screenshots/scene_13_note_todo_save.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** Gemini से copy किया हुआ पूरा script/prompt AntiGem के built-in **Notes & To-dos** section में save कर दें — इसका फायदा यह है कि **Notes & To-dos MCP** connect करके आप chat में सीधे saved text या prompts reuse कर सकते हैं।
@@ -293,10 +293,10 @@ Generate in the exact same format as above style:
 ### ⚡ Step 9 — `/plu:deepx-google-flow` Plugin Feature Install (`05:49 – 06:27`)
 
 
-![Typing /plu: in AntiGem chat showing all installed plugins including deepx-google-flow](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_14_plu_deepx_flow.jpg)
+![Typing /plu: in AntiGem chat showing all installed plugins including deepx-google-flow](screenshots/scene_14_plu_deepx_flow.jpg)
 
 
-![Typing /plu:deepx-google-flow install feature and check their mcp connection](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_15_deepx_install_prompt.jpg)
+![Typing /plu:deepx-google-flow install feature and check their mcp connection](screenshots/scene_15_deepx_install_prompt.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** Chat में **`/plu:`** type करने पर सारी installed skills दिख जाएँगी। **DeepX Google Flow** के अंदर कई sub-skills हैं — आपको **top वाला main skill** select करना है क्योंकि उसमें character consistency, Agent Mode सहित सारे features cover होते हैं।
@@ -318,10 +318,10 @@ their mcp connection
 ### 📦 Step 10 — DeepX Flow Bridge Chrome Extension Load Unpacked (`06:28 – 07:02`)
 
 
-![Chrome Load unpacked file picker selecting extracted deepx extension folder](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_16_chrome_load_unpacked.jpg)
+![Chrome Load unpacked file picker selecting extracted deepx extension folder](screenshots/scene_16_chrome_load_unpacked.jpg)
 
 
-![Chrome extensions page showing AntiGem Browser Bridge and DeepX Antigravity Flow Bridge 1.7.1](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_17_deepx_extension_popup.jpg)
+![Chrome extensions page showing AntiGem Browser Bridge and DeepX Antigravity Flow Bridge 1.7.1](screenshots/scene_17_deepx_extension_popup.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** Fast-to-fast Google Flow execution के लिए **DeepX Chrome Extension** भी Chrome में add करना पड़ता है। इसका `.zip` creator के **WhatsApp Channel** से download करें, **extract** करें, और **`.zip` नहीं बल्कि extracted folder** को `chrome://extensions` में **Load unpacked** से select करें!
@@ -342,7 +342,7 @@ their mcp connection
 ### 🔗 Step 11 — DeepX Master Setup Prompt & Live Connection Check (`07:03 – 07:24`)
 
 
-![DeepX Flow Chrome side panel showing MCP Connected, Copy Master Setup Prompt, and Live Session Matrix](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_18_deepx_connect_prompt.jpg)
+![DeepX Flow Chrome side panel showing MCP Connected, Copy Master Setup Prompt, and Live Session Matrix](screenshots/scene_18_deepx_connect_prompt.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** यह **one-time setup** है — पहली बार DeepX extension popup से **Copy Master Setup Prompt** copy करके AntiGem/Antigravity chat में paste कर दें। यह automatically Chrome extension से link हो जाएगा और live connection + logged-in email verify दिखाएगा।
@@ -358,13 +358,13 @@ their mcp connection
 ### 🎞️ Step 12 — `/plu:2d-video-editing-studio` Install & 6 Official Styles (`07:25 – 08:29`)
 
 
-![AntiGem showing verified DeepX WebSocket bridge status and typing /plu:2d-video-editing-studio install](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_19_plu_2d_editing_skill.jpg)
+![AntiGem showing verified DeepX WebSocket bridge status and typing /plu:2d-video-editing-studio install](screenshots/scene_19_plu_2d_editing_skill.jpg)
 
 
-![AntiGem style selection popup showing Vox Paper Collage, Stickman, Sticker Hybrid, and Suspense Noir](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_20_five_trending_styles.jpg)
+![AntiGem style selection popup showing Vox Paper Collage, Stickman, Sticker Hybrid, and Suspense Noir](screenshots/scene_20_five_trending_styles.jpg)
 
 
-![AntiGem style selection popup scrolled down showing Hand-Drawn Doodle, Retro 8-Bit Arcade, and Other paste box](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_20b_style_other_option.jpg)
+![AntiGem style selection popup scrolled down showing Hand-Drawn Doodle, Retro 8-Bit Arcade, and Other paste box](screenshots/scene_20b_style_other_option.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** DeepX के verify होते ही ठीक उसी तरह **`/plu:2d-video-editing-studio`** install करें। इसके अंदर popular trending 2D styles पहले से built-in हैं — और अगर आप अपना custom style बनाना चाहते हैं (जैसे हमने Gemini + Pinterest से बनाया), तो **`Other...`** select करके पूरा prompt paste कर दें।
@@ -389,16 +389,16 @@ their mcp connection
 ### 🤖 Step 13 — Agent Mode Choice & Free Cartesia TTS Voiceover (`08:30 – 09:48`)
 
 
-![AntiGem planning 222 visual assets, 5 character reference sheets, and checking Cartesia API key](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_21_agent_mode_choice.jpg)
+![AntiGem planning 222 visual assets, 5 character reference sheets, and checking Cartesia API key](screenshots/scene_21_agent_mode_choice.jpg)
 
 
-![AntiGem interactive popup asking Agent Mode vs Standard mode for 222 visual assets](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_21b_agent_mode_popup.jpg)
+![AntiGem interactive popup asking Agent Mode vs Standard mode for 222 visual assets](screenshots/scene_21b_agent_mode_popup.jpg)
 
 
-![Chrome address bar showing play.cartesia.ai/text-to-speech alongside DeepX Flow panel](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_22_cartesia_tts_voices.jpg)
+![Chrome address bar showing play.cartesia.ai/text-to-speech alongside DeepX Flow panel](screenshots/scene_22_cartesia_tts_voices.jpg)
 
 
-![AntiGem Cartesia voice selector showing Anuj, Rohan, Dev, edge-tts fallback, and custom prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_23_voice_speed_emotion_prompt.jpg)
+![AntiGem Cartesia voice selector showing Anuj, Rohan, Dev, edge-tts fallback, and custom prompt](screenshots/scene_23_voice_speed_emotion_prompt.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** Custom prompt submit करते ही पूरा काम autopilot पर चला जाता है — बस agent आपसे **2 questions** पूछता है:
@@ -434,7 +434,7 @@ meaningful friendly storytelling and calm.
 ### 🚀 Step 14 — Side-by-Side Parallel Generation (20 Images / Batch) (`09:49 – 10:14`)
 
 
-![Side-by-side Google Flow generating 20 images in parallel and AntiGem running DeepX MCP tools](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_24_side_by_side_agent_mode.jpg)
+![Side-by-side Google Flow generating 20 images in parallel and AntiGem running DeepX MCP tools](screenshots/scene_24_side_by_side_agent_mode.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** Submit दबाते ही पूरा pipeline automatic शुरू हो जाता है — MCP call करके Google Flow Agent Mode में parallel images बनती हैं। आप **1000 images** भी बनवाना चाहें तो agent उन्हें ≤24 के groups में तोड़कर खुद पूरा कर देता है।
@@ -447,7 +447,7 @@ meaningful friendly storytelling and calm.
 ### 🎯 Step 15 — Live Character Consistency Fix (`10:15 – 11:00`)
 
 
-![Side-by-side Google Flow Nano Banana 2.1 batch completed and AntiGem queued prompt take character as refernce](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_25_character_consistency_fix.jpg)
+![Side-by-side Google Flow Nano Banana 2.1 batch completed and AntiGem queued prompt take character as refernce](screenshots/scene_25_character_consistency_fix.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** Autopilot को आंख बंद करके मत छोड़ो — बीच-बीच में check करते रहो कि कोई mistake तो नहीं हो रही। Run के दौरान creator ने notice किया कि AI character को reference लेना भूल गया था। उन्होंने तुरंत एक single prompt queue कर दिया: **`take character as refernce`** — इसके बाद agent ने हर shot में character turnaround sheets को lock कर दिया! साथ ही एक **Pro Tip** दिया: **Long videos के लिए SFX और background music (BGM) खुद से add करो** ताकि retention बढ़े, जबकि Shorts के लिए इस skill के built-in SFX presets काफी हैं।
@@ -460,10 +460,10 @@ meaningful friendly storytelling and calm.
 ### 🏆 Step 16 — Final Rendered 2D Documentary Output (`11:01 – 11:55`)
 
 
-![AntiGem Production Summary showing master.mp4 1080p 30fps 147MB 5:34 rendered with 200 shots](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_26_rendered_timeline.jpg)
+![AntiGem Production Summary showing master.mp4 1080p 30fps 147MB 5:34 rendered with 200 shots](screenshots/scene_26_rendered_timeline.jpg)
 
 
-![Final 2D documentary crisp output frame showing 100% YOUR RISK stamp over contract and rupee coins](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/ai_2d_documentary_antigravity_flow_guide/screenshots/scene_27_final_2d_output.jpg)
+![Final 2D documentary crisp output frame showing 100% YOUR RISK stamp over contract and rupee coins](screenshots/scene_27_final_2d_output.jpg)
 
 
 - 🎙️ **Speaker ने क्या कहा:** Rendering और editing के बाद **5 मिनट 34 सेकंड** का पूरा 2D documentary (`master.mp4`) ready हो गया जिसमें characters पूरी तरह consistent हैं! इसी वीडियो को उन्होंने अपने नए YouTube channel **Shelf Brand (`@shelfbrand`)** पर **`5:25`** final version के रूप में upload किया है।

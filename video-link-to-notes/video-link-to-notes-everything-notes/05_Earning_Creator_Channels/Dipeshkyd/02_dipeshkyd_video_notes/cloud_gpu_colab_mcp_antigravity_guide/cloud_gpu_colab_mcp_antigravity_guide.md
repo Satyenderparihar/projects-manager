@@ -81,7 +81,7 @@ flowchart LR
 ### 🔥 Problem & Solution: Hidden 15 GB Cloud GPU (`00:00`)
 
 
-![15 GB NVIDIA Tesla T4 Cloud GPU Intro](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/screenshots/scene_01_15gb_gpu_intro.jpg)
+![15 GB NVIDIA Tesla T4 Cloud GPU Intro](screenshots/scene_01_15gb_gpu_intro.jpg)
 
 
 - 👀 **मुख्य समस्या:** Android phone में Claude Code, OpenCode, Codex, और Google Antigravity तो चल रहे हैं और 2D/3D/documentary videos बन रहे हैं, **लेकिन भारी video rendering से phone बहुत गरम (heat) होता है और slow चलता है।**
@@ -93,7 +93,7 @@ flowchart LR
 ### 🌐 Step 1: AntiGem Browser में Google Colab खोलकर Sign In करें (`00:47`)
 
 
-![Open Google Colab in AntiGem Browser](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/screenshots/scene_02_open_colab_browser.jpg)
+![Open Google Colab in AntiGem Browser](screenshots/scene_02_open_colab_browser.jpg)
 
 
 - 👀 **Steps:** AntiGem खोलें → floating icon पर tap करके built-in **Browser** खोलें → `Google Colab` search करें (या सीधे `https://colab.research.google.com` खोलें)।
@@ -105,7 +105,7 @@ flowchart LR
 ### 🤖 Step 2: Multiple AI Agents Support (`01:09`)
 
 
-![Supported AI Agents - Antigravity, Claude Code, OpenCode](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/screenshots/scene_03_multi_cli_agents.jpg)
+![Supported AI Agents - Antigravity, Claude Code, OpenCode](screenshots/scene_03_multi_cli_agents.jpg)
 
 
 - 👀 Video में **Google Antigravity** (Gemini models) use हुआ है, **लेकिन अगर आपके पास Antigravity subscription नहीं है**, तब भी बिल्कुल यही setup **Claude Code, OpenCode, और Codex** पर भी बराबर काम करता है।
@@ -115,7 +115,7 @@ flowchart LR
 ### 🧩 Step 3: Browser Automation MCP Plugin Install & Enable करें (`01:26`)
 
 
-![Browser MCP Plugin & SSE Checklist](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/screenshots/scene_04_browser_mcp_plugin.jpg)
+![Browser MCP Plugin & SSE Checklist](screenshots/scene_04_browser_mcp_plugin.jpg)
 
 
 - 🛠️ **Plugin Installation Steps:**
@@ -133,7 +133,7 @@ flowchart LR
 ### 🔌 Step 4: GitHub से Official `colab-mcp` Connect करें (`02:01`)
 
 
-![Connect Google Colab MCP Prompt in Chat](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/screenshots/scene_05_colab_mcp_github.jpg)
+![Connect Google Colab MCP Prompt in Chat](screenshots/scene_05_colab_mcp_github.jpg)
 
 
 - 🔍 Browser में `Google Colab MCP GitHub` search करें या सीधे official repo link copy करें:
@@ -164,7 +164,7 @@ connect google colab mcp and install all features
 ### 🎮 Step 5: T4 GPU Select करें और Hardware Specs Verify करें (`02:36`)
 
 
-![Free T4 GPU Hardware & India Colab Plans](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/screenshots/scene_06_t4_gpu_specs_plans.jpg)
+![Free T4 GPU Hardware & India Colab Plans](screenshots/scene_06_t4_gpu_specs_plans.jpg)
 
 
 - 🛠️ Google Colab notebook में ऊपर **Runtime → Change runtime type** में जाएँ:
@@ -188,7 +188,7 @@ connect google colab mcp and install all features
 ### 🔄 Step 6: App Restart Fix & Verify 7 Live `colab-mcp` Tools (`03:16`)
 
 
-![Verify 7 Active colab-mcp Tools After Restart](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/screenshots/scene_07_restart_7_mcp_tools.jpg)
+![Verify 7 Active colab-mcp Tools After Restart](screenshots/scene_07_restart_7_mcp_tools.jpg)
 
 
 - ⚠️ **Common Glitch:** Installation के तुरंत बाद Settings → MCP Servers में `colab-mcp` नहीं दिख सकता।
@@ -210,7 +210,7 @@ check our MCP connection
 ### 🎬 Cloud Rendering Demo: 3D Roblox Skill (`04:06`)
 
 
-![3D Video Skill on Colab Cloud Disk - 0 MB Phone Storage](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/screenshots/scene_08_roblox_3d_cloud_render.jpg)
+![3D Video Skill on Colab Cloud Disk - 0 MB Phone Storage](screenshots/scene_08_roblox_3d_cloud_render.jpg)
 
 
 - 🛠️ YouTube से downloadable **3D Roblox Video Automation Skill** (`.zip`/plugin, `~2.3 MB`) को chat में attach करके prompt दिया गया:
@@ -227,7 +227,7 @@ of this roblox skill without anything missing
 ### 🖼️ Live Frame Preview & Chat में Instant Edit (`04:58`)
 
 
-![Live QA Frame Preview in Chat](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/screenshots/scene_09_live_frame_preview.jpg)
+![Live QA Frame Preview in Chat](screenshots/scene_09_live_frame_preview.jpg)
 
 
 - 🛠️ फिर 4–5 Pinterest character reference images के साथ cinematic 3D Roblox story का prompt दिया गया।
@@ -238,10 +238,10 @@ of this roblox skill without anything missing
 ### 🎙️ Cloud TTS Voiceover, BGM, 45 SFX & Honest CPU Benchmark (`05:46`)
 
 
-![Cloud Audio Ducking, 45 SFX and CPU Fallback Benchmark](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/screenshots/scene_10_cloud_tts_45_sfx.jpg)
+![Cloud Audio Ducking, 45 SFX and CPU Fallback Benchmark](screenshots/scene_10_cloud_tts_45_sfx.jpg)
 
 
-![Exact 1080p T4 Re-render Command & CPU 245.3s Output](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/screenshots/scene_11_cpu_fallback_benchmark.jpg)
+![Exact 1080p T4 Re-render Command & CPU 245.3s Output](screenshots/scene_11_cpu_fallback_benchmark.jpg)
 
 
 - 🔊 **Zero-Mic Audio Setup:** इस skill में free **Cloud TTS voiceover** built-in है, जो Colab cloud PC में ही run होता है। BGM track attach करके prompt दिया गया:
@@ -265,7 +265,7 @@ node scripts/render.mjs fast \
 ### 🏆 Final Output (`The 2027 Portal`) & Direct Chat Download (`06:48`)
 
 
-![Final Output - The 2027 Portal 3D Roblox Video](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/screenshots/scene_12_final_2027_portal_3d.jpg)
+![Final Output - The 2027 Portal 3D Roblox Video](screenshots/scene_12_final_2027_portal_3d.jpg)
 
 
 - 🎬 Final file **`/content/projects/portal-2027/out/the_2027_portal_720p_v2.mp4`** (`36.5s`, `10 shots`, `21 lines`, `45 SFX`, `-16.0 LUFS`) तैयार हुई।
@@ -284,7 +284,7 @@ open here
 ### 🛑 Final Critical Step: Disconnect & Delete Runtime (`07:32`)
 
 
-![Disconnect and Delete Runtime Warning](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/cloud_gpu_colab_mcp_antigravity_guide/screenshots/scene_13_disconnect_runtime_warning.jpg)
+![Disconnect and Delete Runtime Warning](screenshots/scene_13_disconnect_runtime_warning.jpg)
 
 
 > 🚨 **CAUTION:** 

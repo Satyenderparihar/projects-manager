@@ -84,10 +84,10 @@ flowchart LR
 - 💡 **हिंदी में आसान समझ:** Creator `@AIPLUS_TECH` का दावा है कि आप जिस शैली की Reel देख रहे हैं (big/small Hinglish captions + phone mockups + motion graphics), वैसा video अब सीधे ChatGPT mobile app से prompt देकर बनाया जा सकता है।
 
 
-![Intro Hook — Ab ChatGPT aapka POORA VIDEO edit karke dega](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/screenshots/scene_01_intro_hook.jpg)
+![Intro Hook — Ab ChatGPT aapka POORA VIDEO edit karke dega](screenshots/scene_01_intro_hook.jpg)
 
 
-![Demo Claim — EDITED BY AI](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/screenshots/scene_02_edited_by_ai_demo.jpg)
+![Demo Claim — EDITED BY AI](screenshots/scene_02_edited_by_ai_demo.jpg)
 
 
 ---
@@ -113,7 +113,7 @@ flowchart LR
 > अगर आपके ChatGPT mobile app में **`Plugins`** option नहीं दिख रहा, तो Play Store / App Store से app को **latest version** में update करें। OpenAI समय-समय पर इसे **`Apps` / `Connectors` / `Explore`** नाम से रोलआउट करता है।
 
 
-![Step 01 — ChatGPT Sidebar Hamburger Menu](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/screenshots/scene_03_step1_sidebar_menu.jpg)
+![Step 01 — ChatGPT Sidebar Hamburger Menu](screenshots/scene_03_step1_sidebar_menu.jpg)
 
 
 ---
@@ -134,10 +134,10 @@ flowchart LR
   3. सबसे ऊपर आने वाले **blue play icon** वाले **`Remotion`** plugin के आगे **`+`** icon पर tap करके उसे install कर लें।
 
 
-![Step 02 — ChatGPT Plugins Directory](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/screenshots/scene_04_step2_plugins_directory.jpg)
+![Step 02 — ChatGPT Plugins Directory](screenshots/scene_04_step2_plugins_directory.jpg)
 
 
-![Step 02 — Search Results for remotion](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/screenshots/scene_05_step2_search_remotion.jpg)
+![Step 02 — Search Results for remotion](screenshots/scene_05_step2_search_remotion.jpg)
 
 
 ---
@@ -160,10 +160,10 @@ flowchart LR
   4. **`Files`** (या **`Photos`**) चुनकर अपनी raw video और अगर कोई screen recording overlay में डालनी है तो वह भी चुनें।
 
 
-![Step 03 — Remotion Plugin Detail Page & Try in chat](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/screenshots/scene_06_step3_remotion_try_in_chat.jpg)
+![Step 03 — Remotion Plugin Detail Page & Try in chat](screenshots/scene_06_step3_remotion_try_in_chat.jpg)
 
 
-![Step 03 — ChatGPT Plus (+) Menu to Add Video](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/screenshots/scene_07_step3_add_video_plus_menu.jpg)
+![Step 03 — ChatGPT Plus (+) Menu to Add Video](screenshots/scene_07_step3_add_video_plus_menu.jpg)
 
 
 ---
@@ -197,10 +197,10 @@ and badhiya motion graphics use karna
 > 5. **Export Quality:** `1080p MP4` format में export करके download link दें
 
 
-![Step 04 — Add Files / Upload Videos Picker](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/screenshots/scene_08_step4_upload_files_picker.jpg)
+![Step 04 — Add Files / Upload Videos Picker](screenshots/scene_08_step4_upload_files_picker.jpg)
 
 
-![Step 04 — Exact Verbatim Hinglish Prompt with 2 Attachments](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/screenshots/scene_09_step4_exact_hinglish_prompt.jpg)
+![Step 04 — Exact Verbatim Hinglish Prompt with 2 Attachments](screenshots/scene_09_step4_exact_hinglish_prompt.jpg)
 
 
 ---
@@ -233,16 +233,16 @@ and badhiya motion graphics use karna
 > - **Security Popup:** `"Check this link is safe"` केवल standard third-party link warning है — `descriptusercontent.com` Descript का official media CDN domain है।
 
 
-![Processing — Searching for Remotion video editing plugins](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/screenshots/scene_10_processing_searching_plugins.jpg)
+![Processing — Searching for Remotion video editing plugins](screenshots/scene_10_processing_searching_plugins.jpg)
 
 
-![Processing (10:08) — Open project in Descript Connector Running](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/screenshots/scene_11_descript_editor_running.jpg)
+![Processing (10:08) — Open project in Descript Connector Running](screenshots/scene_11_descript_editor_running.jpg)
 
 
-![Done (10:14) — Edited video export successful & Download Link](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/screenshots/scene_12_done_download_1080p_mp4.jpg)
+![Done (10:14) — Edited video export successful & Download Link](screenshots/scene_12_done_download_1080p_mp4.jpg)
 
 
-![Download Popup — Check this link is safe (descriptusercontent.com)](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/chatgpt_remotion_descript_video_edit_guide/screenshots/scene_13_descript_download_link_popup.jpg)
+![Download Popup — Check this link is safe (descriptusercontent.com)](screenshots/scene_13_descript_download_link_popup.jpg)
 
 
 ---

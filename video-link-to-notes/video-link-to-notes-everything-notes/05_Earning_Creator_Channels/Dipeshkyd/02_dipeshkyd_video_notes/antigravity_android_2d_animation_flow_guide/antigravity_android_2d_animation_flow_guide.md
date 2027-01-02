@@ -100,7 +100,7 @@ flowchart TD
 ### 📥 Step 1: AntiGem APK डाउनलोड और इंस्टॉल करें ([00:58](https://youtu.be/I6KoJ7zpaN4?t=58))
 
 
-![AntiGem GitHub Releases Page v1.0.19 APK](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_01_antigem_github_release.jpg)
+![AntiGem GitHub Releases Page v1.0.19 APK](screenshots/scene_01_antigem_github_release.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** ब्राउज़र में `github.com/Santoshkurmi/antigem` का Releases पेज खुला है जहाँ लेटेस्ट टैग **`v1.0.19`** दिख रहा है (ऑटो-ट्रांसक्रिप्ट में इसे गलती से "v1.0.9" सुना गया था)। Assets सेक्शन में **`antiGem-termux-v1.0.19-release.apk`** (`18.8 MB`) मौजूद है।
@@ -111,7 +111,7 @@ flowchart TD
   3. Android प्रॉम्प्ट आने पर **Install anyway** दबाएँ और इंस्टॉल पूरा होने पर **Done** पर टैप करें।
 
 
-![AntiGem and AntiTerm App Icons on Android](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_02_app_icons_antiterm_antigem.jpg)
+![AntiGem and AntiTerm App Icons on Android](screenshots/scene_02_app_icons_antiterm_antigem.jpg)
 
 
 > ⚠️ **WARNING:** 
@@ -122,7 +122,7 @@ flowchart TD
 ### 🐧 Step 2: Built-in Linux / Termux Environment इनिशियलाइज़ करें ([02:24](https://youtu.be/I6KoJ7zpaN4?t=144))
 
 
-![AntiGem Initialize Linux Environment Auto Download](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_03_antigem_auto_download_git.jpg)
+![AntiGem Initialize Linux Environment Auto Download](screenshots/scene_03_antigem_auto_download_git.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** **AntiGem Environment — Initialize Linux Environment** स्क्रीन, जहाँ डिवाइस हार्डवेयर कार्ड (`aarch64`, `39-bit (VA39)`, `LSE Atomics: Supported`) और तीन ऑप्शन दिखते हैं:
@@ -137,21 +137,21 @@ flowchart TD
 ### 🔐 Step 3: Agent चुनें, Sign In करें और UI समझें ([03:16](https://youtu.be/I6KoJ7zpaN4?t=196))
 
 
-![Choose your agent: Antigravity vs Claude Code](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_04_antigem_onboarding_signin.jpg)
+![Choose your agent: Antigravity vs Claude Code](screenshots/scene_04_antigem_onboarding_signin.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** **`Choose your agent`** पॉपअप में तीन विकल्प: **Antigravity** (*"Google's coding agent through the agy hub: Gemini and Claude models on your Google plan"*), **Claude Code**, और **Both**।
 - 🗣️ **स्पीकर ने क्या कहा:** पहले थीम आइकॉन के लिए `Termux` कलर चुनें (क्योंकि ज़्यादातर यूज़र वही पहचानते हैं)। फिर **Antigravity** सिलेक्ट करके **Continue** करें और अपने Google अकाउंट से **Sign In** करें।
 
 
-![Select Model and Quota Status inside AntiGem](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_05_antigem_model_plan.jpg)
+![Select Model and Quota Status inside AntiGem](screenshots/scene_05_antigem_model_plan.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** **Select model** शीट में `Google Gemini (4)` (यहाँ **`Gemini 3.8 Flash (High)`** सिलेक्टेड है) और `Anthropic Claude (2)` दिखते हैं — साथ में `5h · 100%` और `7d · 100%` लाइव कोटा बार।
 - 💡 **स्पीकर का प्लान नोट:** वीडियो बनाते समय क्रिएटर **Jio वाला Google प्लान** यूज़ कर रहे थे, इसलिए कुछ टॉप मॉडल (जैसे उन्होंने Gemini/Opus टियर के लिए कहा) नहीं दिख रहे थे; अनलॉक करने के लिए डायरेक्ट Google Gemini सब्सक्रिप्शन की बात बताई।
 
 
-![AntiGem Floating Toolbar Icons](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_06_antigem_floating_icons.jpg)
+![AntiGem Floating Toolbar Icons](screenshots/scene_06_antigem_floating_icons.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** बीच में एक फ्लोटिंग टूलबार पिल दिखती है जिसमें मुख्य आइकॉन हैं: **Chat/Agent**, **Code Editor (`<>`)**, **Gallery/Media**, **In-App Browser (Globe)**, और **Notes & To-dos (`≡✓`)**।
@@ -170,7 +170,7 @@ flowchart TD
 ### 🔌 Step 5: MCP Servers & Google Flow Extension चालू करें ([05:10](https://youtu.be/I6KoJ7zpaN4?t=310))
 
 
-![MCP Servers Settings and Custom AntiGem Plugin MCP](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_07_mcp_presets_settings.jpg)
+![MCP Servers Settings and Custom AntiGem Plugin MCP](screenshots/scene_07_mcp_presets_settings.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** **Settings → MCP Servers** (डार्क मोड ऑन करने के बाद) के अंदर **`Custom AntiGem Plugin MCP`** पॉपअप में **`google-flow` ("Google Flow Extension · 65 tools · 1 skills")** दिख रहा है।
@@ -183,7 +183,7 @@ flowchart TD
   3. वापस **Custom AntiGem Plugins → Installed** टैब में जाकर चेक करें कि `google-flow` का टॉगल **ON (ऑरेंज)** है:
 
 
-![Custom AntiGem Plugins Installed Tab showing google-flow enabled](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_08_custom_plugin_flow_check.jpg)
+![Custom AntiGem Plugins Installed Tab showing google-flow enabled](screenshots/scene_08_custom_plugin_flow_check.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** **`google-flow` — `Google Flow Extension · v2.1.0 · 65 MCP tools · 1 skills`** इनेबल्ड है। नीचे लिखा नोट बताता है: *"In chat, type `/plu:` to point the model at a plugin or one of its skills."*
@@ -193,7 +193,7 @@ flowchart TD
 ### 🧪 Step 6: `/plu` कमांड से Google Flow कनेक्शन टेस्ट करें ([06:10](https://youtu.be/I6KoJ7zpaN4?t=370))
 
 
-![Typing /plu:google-flow command in AntiGem chat](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_09_plu_command_flow_mcp.jpg)
+![Typing /plu:google-flow command in AntiGem chat](screenshots/scene_09_plu_command_flow_mcp.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** चैट बॉक्स में **`/plu:google-flow:`** टाइप करने पर दो ऑप्शन आते हैं:
@@ -212,10 +212,10 @@ the video.
 ```
 
 
-![Google Flow in-app browser generating Nepal Flag](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_10_flow_test_nepal_flag.jpg)
+![Google Flow in-app browser generating Nepal Flag](screenshots/scene_10_flow_test_nepal_flag.jpg)
 
 
-![Nepal Flag generated photo returned directly inside AntiGem chat](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_10b_nepal_in_chat.jpg)
+![Nepal Flag generated photo returned directly inside AntiGem chat](screenshots/scene_10b_nepal_in_chat.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:**
@@ -227,7 +227,7 @@ the video.
 ### 🎬 Step 7: `2D Video Editing Studio` प्लगइन इंस्टॉल करें ([08:35](https://youtu.be/I6KoJ7zpaN4?t=515))
 
 
-![Custom AntiGem Plugins Repositories Tab showing dipeshkrydv/antigem_plugins](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_11_repo_2d_video_studio.jpg)
+![Custom AntiGem Plugins Repositories Tab showing dipeshkrydv/antigem_plugins](screenshots/scene_11_repo_2d_video_studio.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** **Custom AntiGem Plugins → Repositories** टैब में **`GitHub repository`** इनपुट बॉक्स है, और नीचे **`dipeshkrydv/antigem_plugins`** जोड़ा हुआ है जहाँ **`2D Video Editing Studio · v3.1.1`** (लेटेस्ट लाइव वर्जन: **`v4.6.0`**) और ऑरेंज **`Install`** बटन दिखता है।
@@ -239,7 +239,7 @@ the video.
 ### 📝 Step 8: 2D डॉक्यूमेंट्री प्रोजेक्ट शुरू करें और स्क्रिप्ट बनाएँ ([09:50](https://youtu.be/I6KoJ7zpaN4?t=590))
 
 
-![Selecting /plu:2d-video-editing-studio in chat](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_12_plu_2d_studio_select.jpg)
+![Selecting /plu:2d-video-editing-studio in chat](screenshots/scene_12_plu_2d_studio_select.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** चैट में `/plu:` लिखने पर अब दोनों प्लगइन दिखते हैं:
@@ -250,19 +250,19 @@ the video.
   2. **Style Selection:** क्रिएटर ने पॉपअप से **`Other...`** में **`crime documentary`** लिखा (ऊपर **`Suspense Noir / Crime Documentary`** और **`Retro 8-Bit Arcade`** जैसे प्रीसेट भी दिख रहे थे)।
 
 
-![Style selection interactive popup in Antigravity](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_13_style_selection_crime.jpg)
+![Style selection interactive popup in Antigravity](screenshots/scene_13_style_selection_crime.jpg)
 
 
   3. **Topic Selection:** यह इंजन रियल-टाइम ट्रेंड भी सर्च करता है, या आप **`Other...`** चुनकर अपना कस्टम टॉपिक व रिसर्च निर्देश दे सकते हैं। क्रिएटर ने **"The Binance Scam 2026 October 29"** (Google/Wikipedia से रियल डेटा, Hook, Rising Action, CTR फॉर्मेट के साथ) चुना:
 
 
-![Custom topic prompt for Binance Scam documentary](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_14_topic_prompt_binance.jpg)
+![Custom topic prompt for Binance Scam documentary](screenshots/scene_14_topic_prompt_binance.jpg)
 
 
   4. **Duration, Ratio & Language:** क्रिएटर ने **3 मिनट**, **16:9 Landscape** (YouTube), और **Hindi** भाषा चुनी।
 
 
-![Generated Spoken Narration Script in LINES.tsv format](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_15_generated_hindi_script.jpg)
+![Generated Spoken Narration Script in LINES.tsv format](screenshots/scene_15_generated_hindi_script.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** एजेंट ने पूरा फ्लोचार्ट (`Scene 06` → `Scene 07`) और **`LINES.tsv` Format** में **41 लाइनों की हिंदी स्क्रिप्ट** बना दी:
@@ -276,14 +276,14 @@ the video.
 ### 🎙️ Step 9: वॉइसओवर विकल्प #1 — Cartesia AI (`Sonic` + Voice Clone) ([12:06](https://youtu.be/I6KoJ7zpaN4?t=726))
 
 
-![Cartesia AI Dashboard showing Get API key and TTS](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_16_cartesia_ai_dashboard.jpg)
+![Cartesia AI Dashboard showing Get API key and TTS](screenshots/scene_16_cartesia_ai_dashboard.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** **`https://play.cartesia.ai/dashboard`** — इसमें `Text to Speech`, `Speech to Text (Ink)`, `Read the docs`, और **`Get API key → Create & copy`** बटन मौजूद हैं। नीचे Featured voices (Skylar, Daniel, Gemma, Parker) दिखते हैं।
 - 🛠️ **वॉइस क्लोनिंग स्क्रीन:**
 
 
-![Cartesia AI Instant Clone Record or Upload screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_17_cartesia_voice_clone.jpg)
+![Cartesia AI Instant Clone Record or Upload screen](screenshots/scene_17_cartesia_voice_clone.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** **`play.cartesia.ai/voices/create`** → **Instant Clone** (`Record` या `Upload`), **`3–60 seconds`** की साफ़ ऑडियो क्लिप (बिना लंबे पज़ या साइलेंस के)।
@@ -295,10 +295,10 @@ the video.
 ### 🗣️ Step 10: वॉइसओवर विकल्प #2 — HeyGen Voice Turbo API (`Crisp Kumar`) ([13:22](https://youtu.be/I6KoJ7zpaN4?t=802))
 
 
-![HeyGen Blog announcement: Voice Turbo free in API](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_18a_heygen_free_banner.jpg)
+![HeyGen Blog announcement: Voice Turbo free in API](screenshots/scene_18a_heygen_free_banner.jpg)
 
 
-![HeyGen Platform Create API Key page](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_18_free_tts_api_dashboard.jpg)
+![HeyGen Platform Create API Key page](screenshots/scene_18_free_tts_api_dashboard.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** *(ऑटो-ट्रांसक्रिप्ट में इसे "हज़न / hyzen" सुना गया था — स्क्रीनशॉट से सही नाम मिला!)* यह **`HeyGen`** है:
@@ -308,10 +308,10 @@ the video.
   > **Live API Quota Update (HeyGen):** नवंबर 2026 के लॉन्च पर क्रिएटर ने इसे फ्री बताया था, लेकिन लाइव HeyGen API डॉक्स के अनुसार अब डायरेक्ट API वर्कस्पेस में **`heygen-voice-1-turbo-free`** से कुल **3 free TTS generations** (एक बार, हर महीने रिन्यू नहीं) मिलती हैं। पेड `heygen-voice-1-turbo` की कीमत लगभग **$4 प्रति 1 मिलियन कैरेक्टर** है। इसलिए रेगुलर फ्री इस्तेमाल के लिए **Cartesia AI Free Tier** (20k credits/mo) या `edge-tts` बेहतर विकल्प रहेगा।
 
 
-![Pasting HeyGen voice selection prompt in chat](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_19_tts_api_prompt_chat.jpg)
+![Pasting HeyGen voice selection prompt in chat](screenshots/scene_19_tts_api_prompt_chat.jpg)
 
 
-![HeyGen heygen-voice-1-turbo-free generating VO.wav VO.tsv WORDS.tsv](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_19b_crisp_kumar_voice.jpg)
+![HeyGen heygen-voice-1-turbo-free generating VO.wav VO.tsv WORDS.tsv](screenshots/scene_19b_crisp_kumar_voice.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:**
@@ -324,7 +324,7 @@ the video.
 ### 🖼️ Step 11: 162 Visual Assets (Scenes + Cutouts) & Custom Style Training ([15:03](https://youtu.be/I6KoJ7zpaN4?t=903))
 
 
-![Python script planning 162 total image beats: 91 scenes and 71 assets](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_20_image_gen_162_assets.jpg)
+![Python script planning 162 total image beats: 91 scenes and 71 assets](screenshots/scene_20_image_gen_162_assets.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:** टर्मिनल आउटपुट में **`Total image beats: 162`** → **`Scenes: 91, Assets: 71`** दिख रहा है! साथ में एजेंट खुद `build_clean_shots.py` लिखकर हर सीन के लिए यूनिक लोकेशन, लाइटिंग, एक्शन और कटआउट प्रॉम्प्ट बना रहा है।
@@ -337,10 +337,10 @@ the video.
 ### 🛠️ Step 12: Google Flow Anti-Bot Error (`PUBLIC_ERROR_UNUSUAL_ACTIVITY`) कैसे ठीक करें ([16:22](https://youtu.be/I6KoJ7zpaN4?t=982))
 
 
-![Google Flow anti-bot unusual activity error](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_21_flow_antibot_error.jpg)
+![Google Flow anti-bot unusual activity error](screenshots/scene_21_flow_antibot_error.jpg)
 
 
-![Chat showing PUBLIC_ERROR_UNUSUAL_ACTIVITY and uploading proof screenshot](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_22_account_switch_test_bus.jpg)
+![Chat showing PUBLIC_ERROR_UNUSUAL_ACTIVITY and uploading proof screenshot](screenshots/scene_22_account_switch_test_bus.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा:**
@@ -358,10 +358,10 @@ the video.
 ### ✅ Step 13: Final 1080p Render & 3 Live Output Showcases ([19:03](https://youtu.be/I6KoJ7zpaN4?t=1143))
 
 
-![Final 1080p Master Video Output: Binance Documentary 75MB](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_23_final_binance_doc_video.jpg)
+![Final 1080p Master Video Output: Binance Documentary 75MB](screenshots/scene_23_final_binance_doc_video.jpg)
 
 
-![Binance Documentary Scene 02: 6.4 Billion Dollar Multi-Chain](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_23b_binance_fullscreen.jpg)
+![Binance Documentary Scene 02: 6.4 Billion Dollar Multi-Chain](screenshots/scene_23b_binance_fullscreen.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिखा (Video #1 — Binance Crime Documentary):**
@@ -371,13 +371,13 @@ the video.
 #### 🎞️ इसी स्किल से बने 2 और लाइव डेमो (वीडियो के अंत में दिखाए गए):
 
 
-![Showcase 2: AI Deepfake Romance Scam Noir Video](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_24_showcase_deepfake_scam.jpg)
+![Showcase 2: AI Deepfake Romance Scam Noir Video](screenshots/scene_24_showcase_deepfake_scam.jpg)
 
 
 - 🕵️ **Demo #2 — AI Deepfake Romance Scam (`20:31`):** डार्क साइबर-नॉयर विजुअल्स और सिंक्ड हिंदी सबटाइटल्स (*"लेकिन यह नया साइबर अपराध आपके बैंक..."*)।
 
 
-![Showcase 3: Assets vs Liabilities 2D Stickman Finance Explainer](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/antigravity_android_2d_animation_flow_guide/screenshots/scene_25_showcase_assets_liabilities.jpg)
+![Showcase 3: Assets vs Liabilities 2D Stickman Finance Explainer](screenshots/scene_25_showcase_assets_liabilities.jpg)
 
 
 - 💰 **Demo #3 — Assets vs Liabilities Finance Explainer (`21:13`):** 2D स्टिकमैन कैरेक्टर + बोल्ड हिंदी टाइपोग्राफी (*"THE SILENT DRAIN — हर महीने कैश खाली / लेकिन असल में ये लायबिलिटीज़ हैं"*)।

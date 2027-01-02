@@ -79,10 +79,10 @@ flowchart LR
 - 👀 **Screen पर क्या दिख रहा है:** `Client_4K_Final.mp4` (`18.2 GB`) व `50 GB Folder` पर WhatsApp **`2 GB LIMIT ×`** दिखाता है, Google Drive **`15 / 15 GB FULL ×`**, जबकि `LocalSend` पर `Same Wi-Fi Only ×` और `AirDrop` पर `Apple Only ×` दिखता है।
 
 
-![WhatsApp 2 GB and Storage Limits](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/altersend_unlimited_p2p_file_transfer_guide/screenshots/scene_01_whatsapp_drive_limit.jpg)
+![WhatsApp 2 GB and Storage Limits](screenshots/scene_01_whatsapp_drive_limit.jpg)
 
 
-![Direct P2P Unlimited Zero Cloud Concept](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/altersend_unlimited_p2p_file_transfer_guide/screenshots/scene_02_unlimited_p2p_intro.jpg)
+![Direct P2P Unlimited Zero Cloud Concept](screenshots/scene_02_unlimited_p2p_intro.jpg)
 
 
 ---
@@ -94,7 +94,7 @@ flowchart LR
 - 🛠️ **कैसे डाउनलोड करें:** [altersend.com](https://altersend.com/) या सीधे [github.com/denislupookov/altersend/releases/latest](https://github.com/denislupookov/altersend/releases/latest) से अपने दोनों devices का app install करें।
 
 
-![GitHub denislupookov altersend Repository](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/altersend_unlimited_p2p_file_transfer_guide/screenshots/scene_03_github_altersend_repo.jpg)
+![GitHub denislupookov altersend Repository](screenshots/scene_03_github_altersend_repo.jpg)
 
 
 ---
@@ -108,10 +108,10 @@ flowchart LR
   3. एक ही laptop से simultaneously `macOS`, `Android`, और `iOS` पर files (`Video_4K`, `50GB.zip`, `Photos`) transfer होते दिखती हैं, और नीचे **`PAIRED ONCE · NO CODE NEXT TIME`** लिखा है।
 
 
-![AlterSend Drag and Drop QR Join Code](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/altersend_unlimited_p2p_file_transfer_guide/screenshots/scene_04_drag_drop_qr_code.jpg)
+![AlterSend Drag and Drop QR Join Code](screenshots/scene_04_drag_drop_qr_code.jpg)
 
 
-![Simultaneous P2P Transfer to macOS Android and iOS](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/altersend_unlimited_p2p_file_transfer_guide/screenshots/scene_05_multi_device_transfer.jpg)
+![Simultaneous P2P Transfer to macOS Android and iOS](screenshots/scene_05_multi_device_transfer.jpg)
 
 
 ---
@@ -122,7 +122,7 @@ flowchart LR
 - 👀 **Screen पर क्या दिख रहा है:** **`AlterSend Web`** (`https://app.altersend.com/s/...`) Chrome में खुला है जहाँ **`E2E · 1 GB FREE`**, file card **`Client_Reel_Edit.mp4 (850 MB · No App Needed)`**, और नीला **`Download All`** button (`No Account · No Cloud | Web Free Limit: 1 GB`) दिख रहा है।
 
 
-![AlterSend Web 1 GB Free Encrypted Download in Browser](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/altersend_unlimited_p2p_file_transfer_guide/screenshots/scene_06_browser_1gb_free.jpg)
+![AlterSend Web 1 GB Free Encrypted Download in Browser](screenshots/scene_06_browser_1gb_free.jpg)
 
 
 ---
@@ -135,10 +135,10 @@ flowchart LR
   2. 📦 **`1 GB Web · ∞ App`:** Browser link से max `1 GB`; **`50 GB+`** बड़ी files के लिए **दोनों devices पर AlterSend app** install रहना ज़रूरी है।
 
 
-![Two Things To Know Before Transferring](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/altersend_unlimited_p2p_file_transfer_guide/screenshots/scene_07_two_things_to_know.jpg)
+![Two Things To Know Before Transferring](screenshots/scene_07_two_things_to_know.jpg)
 
 
-![Creator TechOut Official Profile and Bio CTA](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/File_Transfer/altersend_unlimited_p2p_file_transfer_guide/screenshots/scene_08_techout_follow_cta.jpg)
+![Creator TechOut Official Profile and Bio CTA](screenshots/scene_08_techout_follow_cta.jpg)
 
 
 ---

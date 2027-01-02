@@ -116,7 +116,7 @@ flowchart LR
 - 🛠️ **कैसे इस्तेमाल करें:** हर card पर module ID (जैसे `T013 ACCENT TRAINER`, `T026 ANIMAL TRACKS`, `T001 BONE ATLAS`, `T011 BLACKJACK TRAINER`), status tag (`BETA`, `ONLINE`, `FACT`), और एक **`LAUNCH`** button दिया गया है। किसी भी card के `LAUNCH` पर click करते ही module खुल जाता है।
 
 
-![Tools Grid and Categories](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/samplesize1_3d_learning_tools_guide/screenshots/scene_01_tools_grid.jpg)
+![Tools Grid and Categories](screenshots/scene_01_tools_grid.jpg)
 
 
 ---
@@ -128,7 +128,7 @@ flowchart LR
 - 🛠️ **कैसे इस्तेमाल करें:** Mouse या touch से drag कर के आप 3D skeleton को 360° घुमा सकते हैं, scroll से zoom in/out कर सकते हैं, और किसी भी हड्डी पर click कर के उसका नाम और position तुरंत देख सकते हैं।
 
 
-![3D Bone Atlas View](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/samplesize1_3d_learning_tools_guide/screenshots/scene_02_bone_atlas_3d.jpg)
+![3D Bone Atlas View](screenshots/scene_02_bone_atlas_3d.jpg)
 
 
 ---
@@ -142,10 +142,10 @@ flowchart LR
   2. 💡 किसी specific bone को खोजना हो तो नीचे **`Find a bone`** box में नाम लिखें (जैसे `T4` या `rib`) या **`Peel mode`** से बाहरी layers हटाकर अंदर की structure देखें।
 
 
-![Bone Atlas Left Sidebar Controls](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/samplesize1_3d_learning_tools_guide/screenshots/scene_03_bone_atlas_controls.jpg)
+![Bone Atlas Left Sidebar Controls](screenshots/scene_03_bone_atlas_controls.jpg)
 
 
-![Spine X-Ray Highlighted View](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/samplesize1_3d_learning_tools_guide/screenshots/scene_04_spine_3d.jpg)
+![Spine X-Ray Highlighted View](screenshots/scene_04_spine_3d.jpg)
 
 
 ---
@@ -160,7 +160,7 @@ flowchart LR
 - 🛠️ **कैसे इस्तेमाल करें:** `EXPLORE` चुनने पर पूरा 3D car engine खुलता है (`EXPLORE · WHOLE ENGINE — Valve cover, 1 of 44`), जहाँ आप belts, pulleys, manifold, oil filter, और valve cover को अलग-अलग inspect कर सकते हैं।
 
 
-![3D Car Engine Atlas View](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/samplesize1_3d_learning_tools_guide/screenshots/scene_05_engine_atlas_3d.jpg)
+![3D Car Engine Atlas View](screenshots/scene_05_engine_atlas_3d.jpg)
 
 
 ---
@@ -172,10 +172,10 @@ flowchart LR
 - 🛠️ **कैसे इस्तेमाल करें:** `Muscle Atlas` में भी आप `Head`, `Neck`, `Torso`, `Arm`, और `Leg` filters से हर muscle group को layer by layer देख सकते हैं और `Voice` toggle से pronunciation सुन सकते हैं।
 
 
-![More Training Modules on SampleSize_1](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/samplesize1_3d_learning_tools_guide/screenshots/scene_06_more_tools_list.jpg)
+![More Training Modules on SampleSize_1](screenshots/scene_06_more_tools_list.jpg)
 
 
-![3D Muscle Atlas Frontalis View](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/samplesize1_3d_learning_tools_guide/screenshots/scene_07_muscle_atlas_3d.jpg)
+![3D Muscle Atlas Frontalis View](screenshots/scene_07_muscle_atlas_3d.jpg)
 
 
 ---
@@ -187,7 +187,7 @@ flowchart LR
 - 🛠️ **कैसे इस्तेमाल करें:** किसी DM का इंतज़ार करने की ज़रूरत नहीं — नीचे दिए गए direct URLs को browser में खोलकर अभी bookmark कर लें।
 
 
-![Browser URL Bar samplesize1.com/tools](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/samplesize1_3d_learning_tools_guide/screenshots/scene_08_website_url_bar.jpg)
+![Browser URL Bar samplesize1.com/tools](screenshots/scene_08_website_url_bar.jpg)
 
 
 ---

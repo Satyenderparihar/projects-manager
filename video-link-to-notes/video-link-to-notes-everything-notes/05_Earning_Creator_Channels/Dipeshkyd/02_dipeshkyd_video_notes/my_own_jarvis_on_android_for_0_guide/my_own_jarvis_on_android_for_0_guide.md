@@ -71,7 +71,7 @@ flowchart LR
 - 💡 **मुख्य तुलना:** OpenAI का ChatGPT Skydive (`Dec 2026`, macOS/Windows) `$100/month` Pro plan के पीछे है और Android पर उपलब्ध नहीं है, जबकि **Deepx** पूरी तरह **Android-native व `$0` Free** है।
 
 
-![Live Visual Explain in Hindi on Deepx HUD](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/screenshots/scene_01_live_demo_jarvis.jpg)
+![Live Visual Explain in Hindi on Deepx HUD](screenshots/scene_01_live_demo_jarvis.jpg)
 
 
 ---
@@ -87,10 +87,10 @@ flowchart LR
   2. 🔑 **`Get Gemini API key`** पर tap कर के browser (`aistudio.google.com/apikey`) खोलें, **`Create API key`** से key copy करें, और app में paste कर के **`Connect Gemini API`** दबाएँ।
 
 
-![Pick Deepx Avatar and Paste Gemini API Key](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/screenshots/scene_02_meet_deepx_skydive_rival.jpg)
+![Pick Deepx Avatar and Paste Gemini API Key](screenshots/scene_02_meet_deepx_skydive_rival.jpg)
 
 
-![Open Google AI Studio API Key Page](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/screenshots/scene_03_google_ai_studio_api_setup.jpg)
+![Open Google AI Studio API Key Page](screenshots/scene_03_google_ai_studio_api_setup.jpg)
 
 
 ---
@@ -102,7 +102,7 @@ flowchart LR
 - 🛠️ **कैसे करें:** अपनी मनपसंद आवाज़ (`Puck` या `Zephyr`) Preview कर के **`Confirm & Use`** दबाएँ। MCP screen को standalone phone उपयोग के लिए **`Skip`** करें।
 
 
-![30 Google AI Studio Voices Selector](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/screenshots/scene_04_voices_puck_setup.jpg)
+![30 Google AI Studio Voices Selector](screenshots/scene_04_voices_puck_setup.jpg)
 
 
 ---
@@ -114,7 +114,7 @@ flowchart LR
 - 🛠️ **क्यों ज़रूरी है:** Android `13/14/15+` sideloaded APKs पर Accessibility (`Screen Control`) को default block रखता है; जब तक आप `App Info → ⋮ → Allow restricted settings` नहीं करेंगे, `Deepx Screen Control` toggle grey/disabled रहेगा।
 
 
-![Allow Restricted Settings App Info Steps](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/screenshots/scene_04_allow_restricted_permissions.jpg)
+![Allow Restricted Settings App Info Steps](screenshots/scene_04_allow_restricted_permissions.jpg)
 
 
 ---
@@ -128,7 +128,7 @@ flowchart LR
   3. **Auto WhatsApp:** WhatsApp chat खोलकर message box में टेक्स्ट type करता है और खुद **`Send`** button दबाकर `"Please wait"` भी भेज देता है।
 
 
-![Hands-Free Auto WhatsApp Draft and Send](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/screenshots/scene_05_whatsapp_auto_reply.jpg)
+![Hands-Free Auto WhatsApp Draft and Send](screenshots/scene_05_whatsapp_auto_reply.jpg)
 
 
 ---
@@ -140,7 +140,7 @@ flowchart LR
 - 💡 **Real-World Use:** Students और readers बिना text copy-paste किए सीधे अपनी PDF या E-book screen पर खोलकर किसी भी अध्याय को हिंदी/उर्दू/बंगाली/नेपाली में सुनकर समझ सकते हैं।
 
 
-![Full PDF Book Reader Line by Line Explanation](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/screenshots/scene_06_pdf_book_reader_languages.jpg)
+![Full PDF Book Reader Line by Line Explanation](screenshots/scene_06_pdf_book_reader_languages.jpg)
 
 
 ---
@@ -151,7 +151,7 @@ flowchart LR
 - 👀 **Screen पर क्या दिख रहा है:** Instagram खुला है और ऊपर से `Swiping` badge व floating cursor से Deepx खुद screen scroll करके post caption व creator पढ़कर बताता है।
 
 
-![Instagram Live Scroll and Screen Scan](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/screenshots/scene_07_live_instagram_scroll_scan.jpg)
+![Instagram Live Scroll and Screen Scan](screenshots/scene_07_live_instagram_scroll_scan.jpg)
 
 
 ---
@@ -162,10 +162,10 @@ flowchart LR
 - 👀 **Screen पर क्या दिख रहा है:** `Deepx APK (WhatsApp / Android app)` card और **`Deepx × Muse (personal agent mode)`** roadmap दिखाया गया है (`Listen → Plan → Act`)।
 
 
-![Download Deepx APK from WhatsApp or Telegram](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/screenshots/scene_08_apk_whatsapp_telegram.jpg)
+![Download Deepx APK from WhatsApp or Telegram](screenshots/scene_08_apk_whatsapp_telegram.jpg)
 
 
-![Deepx x Muse Personal Agent Mode Roadmap](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/my_own_jarvis_on_android_for_0_guide/screenshots/scene_09_deepx_muse_agent_mode.jpg)
+![Deepx x Muse Personal Agent Mode Roadmap](screenshots/scene_09_deepx_muse_agent_mode.jpg)
 
 
 ---

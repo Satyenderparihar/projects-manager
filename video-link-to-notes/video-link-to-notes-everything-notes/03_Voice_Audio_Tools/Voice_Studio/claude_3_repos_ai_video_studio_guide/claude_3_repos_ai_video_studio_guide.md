@@ -97,7 +97,7 @@ flowchart LR
 ### 🎯 Step 1: Hook — Claude Abhi Andha, Behra aur Goonga Hai (`00:00–00:05`)
 
 
-![Claude abhi andha, behra aur goonga hai](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/claude_3_repos_ai_video_studio_guide/screenshots/scene_01_hook_claude_blind_deaf_mute.jpg)
+![Claude abhi andha, behra aur goonga hai](screenshots/scene_01_hook_claude_blind_deaf_mute.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha (Verbatim):** *"Sach bataun toh aapka Claude abhi andha, behra aur goonga hai kyunki woh sirf text likhta hai,"*
@@ -109,7 +109,7 @@ flowchart LR
 ### 🧩 Step 2: 3 Free GitHub Repos Ka Intro (`00:06–00:08`)
 
 
-![3 free GitHub repos add to Claude](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/claude_3_repos_ai_video_studio_guide/screenshots/scene_02_three_free_github_repos.jpg)
+![3 free GitHub repos add to Claude](screenshots/scene_02_three_free_github_repos.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha (Verbatim):** *"par bas teen free GitHub repos add karte hi aapka Claude akele ek poora..."*
@@ -124,7 +124,7 @@ flowchart LR
 ### 🎬 Step 3: Akela Claude Banega AI Video Studio (`00:09–00:12`)
 
 
-![Akela Claude AI video studio dashboard](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/claude_3_repos_ai_video_studio_guide/screenshots/scene_03_ai_video_studio_overview.jpg)
+![Akela Claude AI video studio dashboard](screenshots/scene_03_ai_video_studio_overview.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha (Verbatim):** *"...akele ek poora AI video studio ban jayega!"*
@@ -139,7 +139,7 @@ flowchart LR
 ### 👁️ Step 4: Repo 1 — Aankhein (01 Vision) (`00:13–00:15`)
 
 
-![Repo 1 aankhein 01 vision](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/claude_3_repos_ai_video_studio_guide/screenshots/scene_04_repo_01_aankhein_vision.jpg)
+![Repo 1 aankhein 01 vision](screenshots/scene_04_repo_01_aankhein_vision.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha (Verbatim):** *"Pehla repo Claude ko aankhein deta hai jisme koi bhi viral reel link..."*
@@ -153,7 +153,7 @@ flowchart LR
 ### 🔍 Step 5: Reel Ka Style Reverse-Engineer Karna (`00:16–00:20`)
 
 
-![Reel ka style reverse engineer decoded](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/claude_3_repos_ai_video_studio_guide/screenshots/scene_05_reel_style_reverse_engineer.jpg)
+![Reel ka style reverse engineer decoded](screenshots/scene_05_reel_style_reverse_engineer.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha (Verbatim):** *"...daalte hi yeh usko dekh kar poora style reverse engineer kar deta hai!"*
@@ -184,7 +184,7 @@ flowchart LR
 ### 🎙️ Step 6: Repo 2 — Awaaz (02 Voice + SFX) (`00:21–00:27`)
 
 
-![Repo 2 awaaz voiceover voice clone heavy sfx](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/claude_3_repos_ai_video_studio_guide/screenshots/scene_06_repo_02_awaaz_voice_sfx.jpg)
+![Repo 2 awaaz voiceover voice clone heavy sfx](screenshots/scene_06_repo_02_awaaz_voice_sfx.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha (Verbatim):** *"Doosra repo deta hai awaaz jo studio level voiceover, voice cloning aur heavy SFX khud layer kar deta hai!"*
@@ -208,7 +208,7 @@ flowchart LR
 ### 👂 Step 7: Repo 3 — Kaan (03 Audio Check) (`00:28–00:30`)
 
 
-![Repo 3 kaan 03 audio check](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/claude_3_repos_ai_video_studio_guide/screenshots/scene_07_repo_03_kaan_audio_check.jpg)
+![Repo 3 kaan 03 audio check](screenshots/scene_07_repo_03_kaan_audio_check.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha (Verbatim):** *"Aur teesra repo deta hai kaan jo..."*
@@ -220,7 +220,7 @@ flowchart LR
 ### 🛠️ Step 8: Khud Sune, Khud Fix — Audio QA (`00:31–00:35`)
 
 
-![Audio QA khud sune khud fix VOICEOVER.WAV](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/claude_3_repos_ai_video_studio_guide/screenshots/scene_08_audio_qa_auto_fix.jpg)
+![Audio QA khud sune khud fix VOICEOVER.WAV](screenshots/scene_08_audio_qa_auto_fix.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha (Verbatim):** *"...apni hi banayi hui audio ko khud sun ke saare glitches aur mistakes turant fix karta hai!"*
@@ -242,7 +242,7 @@ flowchart LR
 ### 📦 Step 9: Ek Hi Jagah — Alag Tools Ka Jhanjhat Khatam (`00:36–00:38`)
 
 
-![Ek hi jagah 6 tools consolidated](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/claude_3_repos_ai_video_studio_guide/screenshots/scene_09_all_tools_in_one_place.jpg)
+![Ek hi jagah 6 tools consolidated](screenshots/scene_09_all_tools_in_one_place.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha (Verbatim):** *"Matlab ghanton ki editing aur alag alag tools ka jhanjhat khatam,"*
@@ -260,7 +260,7 @@ flowchart LR
 ### 💸 Step 10: Bilkul Free — ₹0 Cost (`00:39–00:40`)
 
 
-![Bilkul free zero rupees](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/claude_3_repos_ai_video_studio_guide/screenshots/scene_10_cost_zero_rupees_free.jpg)
+![Bilkul free zero rupees](screenshots/scene_10_cost_zero_rupees_free.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha (Verbatim):** *"woh bhi bilkul free!"*
@@ -272,7 +272,7 @@ flowchart LR
 ### 📩 Step 11: Save, Share & Comment "REPO" CTA (`00:41–00:48`)
 
 
-![Comment REPO for direct links](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/claude_3_repos_ai_video_studio_guide/screenshots/scene_11_comment_repo_cta.jpg)
+![Comment REPO for direct links](screenshots/scene_11_comment_repo_cta.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha (Verbatim):** *"Ab jaldi se is reel ko save kar lo aur apne creator dost ko share karo. Teeno repos ke direct links chahiye toh comments mein REPO likh do,"*
@@ -284,7 +284,7 @@ flowchart LR
 ### 🏁 Step 12: Creator Outro — `vcthezica.` (`00:49–00:56`)
 
 
-![Creator outro vcthezica](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/claude_3_repos_ai_video_studio_guide/screenshots/scene_12_creator_vcthezica_outro.jpg)
+![Creator outro vcthezica](screenshots/scene_12_creator_vcthezica_outro.jpg)
 
 
 - 🗣️ **Speaker ne kya kaha (Verbatim):** *"aur aise hi free AI hacks ke liye The Zica ko follow zaroor kar lena!"*

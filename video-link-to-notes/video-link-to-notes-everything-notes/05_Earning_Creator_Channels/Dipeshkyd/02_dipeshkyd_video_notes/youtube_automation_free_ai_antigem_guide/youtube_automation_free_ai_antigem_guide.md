@@ -91,7 +91,7 @@ flowchart TD
 ### 🎬 Step 0: Live Proof — 3 AI Videos Preview (`00:00` – `01:39`)
 
 
-![Live Proof: 3 AI Videos side-by-side](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_01_live_proof_3_videos.jpg)
+![Live Proof: 3 AI Videos side-by-side](screenshots/scene_01_live_proof_3_videos.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिख रहा है:** 3 अलग-अलग AI styles के vertical (9:16) videos एक साथ:
@@ -101,7 +101,7 @@ flowchart TD
 - 🗣️ **स्पीकर ने क्या कहा:** Internet पर YouTube automation के बहुत videos हैं, पर practical कोई नहीं दिखाता। आज ₹1 भी invest किए बिना open-source **AntiGem** platform में scripting, voiceover, consistent image/video generation, editing, YouTube channel creation, और automatic upload — सब कुछ live करके दिखाएँगे।
 
 
-![Aarav Metro Moral Story Preview](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_02_aarav_metro_preview.jpg)
+![Aarav Metro Moral Story Preview](screenshots/scene_02_aarav_metro_preview.jpg)
 
 
 - 💡 **Demo Story Line (Hook):** *"सिर्फ 30 सेकंड और आरव की जिंदगी का सबसे बड़ा मौका हाथ से निकल गया..."* — आरव सुबह 8:30 बजे dream job interview के लिए भाग रहा होता है, सीढ़ियों पर बुजुर्ग की दवाइयाँ गिरती हैं, वो रुककर मदद करता है और मेट्रो छूट जाती है। इंटरव्यू कैंसिल होता है, पर 2 घंटे बाद कैफे टीवी पर न्यूज़ आती है कि वही 8:30 वाली मेट्रो derail हो गई और **front coach C1** क्रैश हो गया। *(मोरल: हर देरी हार नहीं होती, कभी-कभी किस्मत आपको बचाने के लिए रोकती है।)*
@@ -111,7 +111,7 @@ flowchart TD
 ### 💻 Step 1: VS Code Setup & AntiGem Extension Install (`01:39` – `03:19`)
 
 
-![Searching AntiGem in VS Code Extensions Marketplace](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_03_vscode_antigem_extension.jpg)
+![Searching AntiGem in VS Code Extensions Marketplace](screenshots/scene_03_vscode_antigem_extension.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** पूरा automation **VS Code** के अंदर चलेगा। Browser में `VS Code download` सर्च करके अपने **Windows / macOS / Linux** के लिए install करें। पहली बार खोलने पर एक **नया खाली folder** बनाकर select करें (जैसे वीडियो में `moral story` नाम से folder बनाया गया है), ताकि सारे videos, scripts, और assets उसी folder में cleanly save हों।
@@ -122,7 +122,7 @@ flowchart TD
   4. **`AntiGem VSCode Extension`** (publisher: `santoshkurmi`, identifier: `santoshkurmi.antigem-vscode-extension`) के **Install** बटन पर क्लिक करें।
 
 
-![AntiGem Unified Agent Interface inside VS Code](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_04_antigem_interface.jpg)
+![AntiGem Unified Agent Interface inside VS Code](screenshots/scene_04_antigem_interface.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिख रहा है:** Left sidebar में **AntiGem** का diamond icon खुल गया है। नीचे 4 agent pills हैं:
@@ -152,7 +152,7 @@ flowchart TD
 ### 🌐 Step 2: Connect AntiGem Browser Bridge & DeepX Google Flow Connector (`03:20` – `06:48`)
 
 
-![AntiGem Browser Bridge Chrome Web Store Prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_05_browser_bridge_setup.jpg)
+![AntiGem Browser Bridge Chrome Web Store Prompt](screenshots/scene_05_browser_bridge_setup.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** Automation browser से होगा, इसलिए **Settings → Browser** में जाकर 2-step **one-time setup** पूरा करें:
@@ -167,7 +167,7 @@ flowchart TD
 > **Official Repo Compatibility Note (`antigem-browser-extension`):** GitHub README के अनुसार AntiGem Browser Bridge फिलहाल Chrome/Chromium/Brave/Edge (v120+) पर **Linux और macOS** को officially support करता है (*"Windows is not supported yet"*). Android पर **AntiGem Mobile App** को इसकी ज़रूरत नहीं होती क्योंकि उसमें built-in browser पहले से होता है।
 
 
-![Chrome Extensions Load Unpacked DeepX Extension](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_06_chrome_load_unpacked_flow.jpg)
+![Chrome Extensions Load Unpacked DeepX Extension](screenshots/scene_06_chrome_load_unpacked_flow.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिख रहा है:** `chrome://extensions` खुला है, ऊपर दाईं तरफ **`Developer mode`** ON है, **`Load unpacked`** से निकाला हुआ `deepx extension` folder select किया जा रहा है (जहाँ `bg`, `icons`, `mcp-server`, `skills`, `agent-switch.js`, `bulk-parser.js` आदि दिख रहे हैं)।
@@ -177,7 +177,7 @@ flowchart TD
   3. Extension popup खोलें (lock unlock करने के लिए channel subscribe step follow करें) → **`Connect to AntiGravity Studio`** / **`Connect Google Flow`** पर क्लिक करें।
 
 
-![DeepX Google Flow Connector Popup & Setup Prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_07_flow_setup_prompt.jpg)
+![DeepX Google Flow Connector Popup & Setup Prompt](screenshots/scene_07_flow_setup_prompt.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिख रहा है:** DeepX extension popup:
@@ -188,7 +188,7 @@ flowchart TD
 - 🗣️ **स्पीकर ने क्या कहा:** **`Copy Setup Prompt`** पर क्लिक करें और इसे अपने active AI agent chat (Antigravity / Claude Code / OpenCode / Codex) में paste कर दें। *(Visible snippet: `"Set up DeepX Flow Bridge on my machine so you (any MCP-capable AI agent: Antigravity, Claude Code, Cursor, Windsurf, Cline, Gemini CLI, Codex, etc.) can generate images and videos through my own logged-in Google Flow session..."`)*
 
 
-![DeepX Flow Bridge Connected Summary inside AntiGem](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_09_google_flow_connected.jpg)
+![DeepX Flow Bridge Connected Summary inside AntiGem](screenshots/scene_09_google_flow_connected.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिख रहा है:** Agent ने अपने आप setup check पूरा किया:
@@ -205,7 +205,7 @@ flowchart TD
 ### 🧩 Step 3: Custom AntiGem Plugins & Skills Install (`05:10` – `07:34`)
 
 
-![Custom AntiGem Plugin Repositories & Store](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_08_custom_antigem_plugin_store.jpg)
+![Custom AntiGem Plugin Repositories & Store](screenshots/scene_08_custom_antigem_plugin_store.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिख रहा है:** AntiGem → Settings → **Custom AntiGem Plugins** में 2 exact public GitHub repositories added हैं:
@@ -214,7 +214,7 @@ flowchart TD
 - 🛠️ **Exact Clicks:** **Custom AntiGem Plugins** → **`+ Add repository`** → दोनों GitHub repos add करें → नीचे **`Store`** बटन खोलें।
 
 
-![Installing 3 Main Skills from Dipeshkrydv/antigem_plugins](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_10_install_3_main_skills.jpg)
+![Installing 3 Main Skills from Dipeshkrydv/antigem_plugins](screenshots/scene_10_install_3_main_skills.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिख रहा है:** वीडियो में दिखाई गए 3 main plugins (+ live verified Dec 19 versions):
@@ -223,7 +223,7 @@ flowchart TD
   3. **`YouTube Automation`** — Video: `v2.0.4` | Live GitHub: `v3.2.2` (56 MCP tools, 7-step Upload Rulebook, Channel Branding, A/B Thumbnails, real-time SEO!)
 
 
-![Installing Browser Automation Skill](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_11_browser_automation_skill.jpg)
+![Installing Browser Automation Skill](screenshots/scene_11_browser_automation_skill.jpg)
 
 
 - 🛠️ **4th Required Skill:** नीचे स्क्रॉल करके **`antigem/antigem_plugins`** के अंदर से **`Browser Automation`** (`v1.0.0`) को भी **Install** करें।
@@ -237,13 +237,13 @@ flowchart TD
 > **Critical Rule (स्पीकर ने दो बार ज़ोर दिया):** *Custom AntiGem Plugin* एक बार install करने पर **सारे agents** में आ जाता है, लेकिन **MCP servers** आपको **हर उस agent में अलग से add करने होते हैं** जिसे आप इस्तेमाल कर रहे हैं (OpenCode, Antigravity, Claude Code, या Codex)। अगर skill install करके MCP add नहीं किया तो skill काम नहीं करेगी!
 
 
-![OpenCode Custom Plugin MCP Setup Modal](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_12_opencode_mcp_setup.jpg)
+![OpenCode Custom Plugin MCP Setup Modal](screenshots/scene_12_opencode_mcp_setup.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिख रहा है:** `MCP servers (Tools OpenCode can call)` के अंदर **`Custom Plugin MCP`** modal खुला है जहाँ एक-एक करके plugin MCP tiles दिख रही हैं: `2d-video-editing-studio`, `3d-video-editing-studio`, `android-dev`, `blender-forge`, `bridger`, `browser_skill`, `clippolish`, `deepdoc`, `deepx-google-flow`, `facebook-automation`, `meta-suite-automation`, `rea`, `video-project`, `youtube-automation`।
 
 
-![Antigravity MCP Servers Connected List](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_13_antigravity_mcp_servers.jpg)
+![Antigravity MCP Servers Connected List](screenshots/scene_13_antigravity_mcp_servers.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिख रहा है:** `AntiGem → Settings → Antigravity → MCP Servers` (config: `~/.gemini/config/mcp_config.json`, 26 servers connected):
@@ -262,13 +262,13 @@ flowchart TD
 ### 🚀 Step 5: Launch DeepDoc Skill & Install All Features (`09:30` – `10:30`)
 
 
-![Using /plu Menu inside AntiGem Chat](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_14_plu_menu_deep_doc.jpg)
+![Using /plu Menu inside AntiGem Chat](screenshots/scene_14_plu_menu_deep_doc.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** Chat box में **`/plu`** टाइप करें → आपको अपने सारे installed plugins दिखने लगेंगे। *(अगर नहीं दिख रहे हैं तो समझिए MCP या skill सही से add नहीं हुए।)* List में हमेशा **top वाला main skill** select करें जो सारे sub-features cover करता है।
 
 
-![Typing /plu:deepdoc install all features Prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_15_install_all_features_prompt.jpg)
+![Typing /plu:deepdoc install all features Prompt](screenshots/scene_15_install_all_features_prompt.jpg)
 
 
 - ⌨️ **Exact Prompt (Verbatim):**
@@ -282,10 +282,10 @@ flowchart TD
 ### 🎨 Step 6: Pinterest Color Palette Trick & Viral Topic Research (`10:31` – `13:10`)
 
 
-![Attaching Pinterest Reference Images in VS Code](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_16_pinterest_style_prompt.jpg)
+![Attaching Pinterest Reference Images in VS Code](screenshots/scene_16_pinterest_style_prompt.jpg)
 
 
-![Exact Style Reference Prompt Overlay](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_16b_pinterest_style_prompt_text.jpg)
+![Exact Style Reference Prompt Overlay](screenshots/scene_16b_pinterest_style_prompt_text.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** पहली बार prompt देने पर AI default templates देगा, लेकिन भीड़ से अलग दिखने के लिए **Pinterest** पर जाएँ और कोई unique **color palette / aesthetic** वाली 3–4 images download करें।
@@ -306,10 +306,10 @@ flowchart TD
      ```
 
 
-![AI Extracted Exact Hex Palette & Top 3 Viral Topics](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_17_five_researched_topics.jpg)
+![AI Extracted Exact Hex Palette & Top 3 Viral Topics](screenshots/scene_17_five_researched_topics.jpg)
 
 
-![Remaining Researched Topics 2 to 5](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_17b_five_topics_bottom.jpg)
+![Remaining Researched Topics 2 to 5](screenshots/scene_17b_five_topics_bottom.jpg)
 
 
 - 👀 **स्क्रीन पर AI ने exact Pinterest Hex Palette extract किया:**
@@ -326,7 +326,7 @@ flowchart TD
 ### ⚙️ Step 7: Generation Pipeline, Language & Voice Prompts (`13:11` – `15:55`)
 
 
-![Generation Pipeline Q1: Nano Banana 3 vs Image+Video](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_18_nano_banana3_vs_video.jpg)
+![Generation Pipeline Q1: Nano Banana 3 vs Image+Video](screenshots/scene_18_nano_banana3_vs_video.jpg)
 
 
 - 👀 **Antigravity ke 6 Quick Setup Questions (`Q1`–`Q6`):**
@@ -336,7 +336,7 @@ flowchart TD
   - **Q3 — Language (Spoken Advice):** **`Hinglish`** लेकिन script **Devanagari Hindi** में माँगें — इससे Google AI Studio TTS में pronunciation बहुत साफ आती है!
 
 
-![Voiceover Provider Custom Prompt](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_19_voice_style_prompt.jpg)
+![Voiceover Provider Custom Prompt](screenshots/scene_19_voice_style_prompt.jpg)
 
 
 - 🗣️ **Voice Provider Options (Screen):** `Google AI Studio (expressive script + silence trim)` | `Cartesia Neural TTS` | `Edge TTS (free)` | `Own audio file` | `Other...`
@@ -351,7 +351,7 @@ flowchart TD
 - 💡 **Agent Mode vs Extended Mode:** स्पीकर **Agent Mode** recommend करते हैं क्योंकि यह fast है और आप बीच में instructions modify भी कर सकते हैं।
 
 
-![Scene Gap Custom Prompt Q6 of 6](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_20_scene_gap_prompt.jpg)
+![Scene Gap Custom Prompt Q6 of 6](screenshots/scene_20_scene_gap_prompt.jpg)
 
 
 - ⌨️ **Scene Gap Prompt (`Q6 of 6`, Verbatim):**
@@ -363,7 +363,7 @@ flowchart TD
   *(Preset choices थे: `1.2s`, `2.0s`, `3.0s`, `4.5s` — पर स्पीकर ने `Other...` चुनकर dynamic engaging pacing माँगी।)*
 
 
-![Generated Google AI Studio Script with Expression Tags](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_21_script_with_expressions.jpg)
+![Generated Google AI Studio Script with Expression Tags](screenshots/scene_21_script_with_expressions.jpg)
 
 
 - 👀 **AI ने दोनों बॉक्स ready दिए (`aistudio_script.txt` और `script.txt` में भी save हुए):**
@@ -391,7 +391,7 @@ flowchart TD
 ### 🎙️ Step 8: Free Hindi Voiceover (Google AI Studio) + Silence Removal (`15:56` – `18:45`)
 
 
-![Google AI Studio Voice Library Selection](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_22b_google_ai_studio_temp_voice.jpg)
+![Google AI Studio Voice Library Selection](screenshots/scene_22b_google_ai_studio_temp_voice.jpg)
 
 
 - 🛠️ **Google AI Studio TTS Exact Settings:**
@@ -402,7 +402,7 @@ flowchart TD
   5. **Voice Library** (2,000+ voices — screen पर `Fola`, `Bodi`, `Lumi`, `Sola`, `Koda`, `Nika` दिख रहे हैं) से polite voice चुनें — स्पीकर ने वीडियो में **Enzo** जैसा polite voice चुना और `.wav` generate करके download किया।
 
 
-![Hugging Face NeuralFalcon Remove Silence From Audio](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_23_hf_silence_remover.jpg)
+![Hugging Face NeuralFalcon Remove Silence From Audio](screenshots/scene_23_hf_silence_remover.jpg)
 
 
 - 🔗 **Exact Tool URL (screen से extracted):** [https://huggingface.co/spaces/NeuralFalcon/Remove-Silence-From-Audio](https://huggingface.co/spaces/NeuralFalcon/Remove-Silence-From-Audio)
@@ -420,7 +420,7 @@ flowchart TD
 ### 🎬 Step 9: Auto-Generate Consistent Scenes & Final Video (`18:46` – `24:03`)
 
 
-![Attaching 65.wav with Audio-Matching Prompt in AntiGem](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_24_audio_matching_prompt.jpg)
+![Attaching 65.wav with Audio-Matching Prompt in AntiGem](screenshots/scene_24_audio_matching_prompt.jpg)
 
 
 - 🛠️ **Step:** **`65.wav`** file को AntiGem chat में attach करें (`+` button या drag-and-drop) और नीचे का prompt दें:
@@ -434,7 +434,7 @@ flowchart TD
 - 🗣️ **स्पीकर ने क्यों कहा यह prompt ज़रूरी है:** कभी-कभी Gemini/AI लंबा होने पर skill के rules भूल जाता है — इसलिए यह छोटा reminder prompt audio sync और character consistency को 100% lock रखता है।
 
 
-![Google Flow Generating Consistent Characters & Scenes Live](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_25_google_flow_consistent_scenes.jpg)
+![Google Flow Generating Consistent Characters & Scenes Live](screenshots/scene_25_google_flow_consistent_scenes.jpg)
 
 
 - 👀 **स्क्रीन पर क्या दिख रहा है:** बाईं तरफ Chrome में `flow.google.com` project खुला है जिसमें **Nano Banana 3** ने एक जैसे faces और exact same sage-teal + sunlit cream palette में **character sheet (Aarav + elderly man)** और **metro station / stairs / cafe scenes** बना दिए हैं! दाईं तरफ AntiGem लगातार MCP tools चला रहा है:
@@ -448,7 +448,7 @@ flowchart TD
 - 💡 Google Flow को साइड-बाय-साइड खुला रखना ज़रूरी नहीं है — आप उसे background में रख सकते हैं और rendering पूरी होने पर **`final_master.mp4`** आपके project folder (`output/final_master.mp4`) में तैयार मिल जाएगा!
 
 
-![Final Rendered Aarav Metro Moral Story Video](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_26_final_aarav_video_result.jpg)
+![Final Rendered Aarav Metro Moral Story Video](screenshots/scene_26_final_aarav_video_result.jpg)
 
 
 - 👀 **Final Result:** Bold readable Hindi captions (*"तभी सीढ़ियों पर एक"*), smooth Ken Burns / motion transitions, background music, sound effects, और perfect voiceover sync के साथ पूरा **38-second 9:16 Short** तैयार!
@@ -458,7 +458,7 @@ flowchart TD
 ### 📺 Step 10: Automated Thumbnail, Real-Time SEO & YouTube Upload (`24:04` – `26:24`)
 
 
-![Running /plu:youtube-automation Skill with Final Master Video](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_27_youtube_automation_skill.jpg)
+![Running /plu:youtube-automation Skill with Final Master Video](screenshots/scene_27_youtube_automation_skill.jpg)
 
 
 - 🗣️ **स्पीकर ने क्या कहा:** YouTube upload के 2 तरीके हैं — या तो लंबा manual prompt लिखकर Browser Bridge से कराएँ, या फिर सीधे **`/plu:youtube-automation`** skill चलाएँ (recommended — क्योंकि इसमें YouTube SEO engine, competitor research, और algorithm rules पहले से built-in हैं)।
@@ -468,7 +468,7 @@ flowchart TD
   3. **DeepX Google Flow MCP** से AI high-CTR 9:16/16:9 thumbnail generate करेगा, real-time trending keywords और competitors research करेगा, और approval माँगेगा।
 
 
-![Approval Prompt for SEO Package, Thumbnail & AI Disclosure](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_28b_seo_output_details.jpg)
+![Approval Prompt for SEO Package, Thumbnail & AI Disclosure](screenshots/scene_28b_seo_output_details.jpg)
 
 
 - 👀 **AntiGem के 3 Pre-Upload Approval Questions (`scene_28b` & `scene_28c`):**
@@ -477,10 +477,10 @@ flowchart TD
   3. **SEO & Disclosures:** `(Recommended) Approve full SEO, .srt captions, and disclosures (AI Altered Content: Yes, Made for Kids: No, Paid Promo: No)`
 
 
-![Generated 30 SEC LATE Thumbnail & YouTube Studio Dashboard](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_28_auto_generated_seo_upload.jpg)
+![Generated 30 SEC LATE Thumbnail & YouTube Studio Dashboard](screenshots/scene_28_auto_generated_seo_upload.jpg)
 
 
-![AI Lock Step 3 Copyright Checks & Tags Field in YouTube Studio](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_28c_seo_channel_upload.jpg)
+![AI Lock Step 3 Copyright Checks & Tags Field in YouTube Studio](screenshots/scene_28c_seo_channel_upload.jpg)
 
 
 - 👀 **स्क्रीन पर Live Upload Automation:** Chrome में **`AI Lock · Step 3: Copyright Checks`** pill दिख रहा है और `Video language: Hindi`, `License: Standard YouTube License`, generated `30 SEC LATE?` cover thumbnail, और **Upload complete → Processing** सब अपने आप हो रहा है!
@@ -494,13 +494,13 @@ flowchart TD
 ### 🌾 Step 11: Second Demo — Realistic Village & Anime Workflow (`26:25` – `28:40`)
 
 
-![Second Demo: Hari Kaka Village Moral Story](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_29_hari_kaka_second_demo.jpg)
+![Second Demo: Hari Kaka Village Moral Story](screenshots/scene_29_hari_kaka_second_demo.jpg)
 
 
 - 👀 **Second Demo Story (*Hari Kaka & Thirsty Birds*):** *"जब पूरा गांव गहरी नींद में होता था, हरि काका अपने खेत का पुराना नलकूप चलाते थे..."* — speech bubble (`"Paani mat bahao!"`), realistic lighting, consistent dhoti-kurta/gamchha character, और animated shots!
 
 
-![Second Demo Workflow: Trending Topics & Selection](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_30_second_demo_workflow.jpg)
+![Second Demo Workflow: Trending Topics & Selection](screenshots/scene_30_second_demo_workflow.jpg)
 
 
 - 🗣️ **Difference kya hai:** पूरा setup, Pinterest reference, skill install, voiceover, और auto-upload **100% same** है — बस Step 7 (Q1) में **`Image-Only`** की जगह **`Image + Video (3:1 cadence via Omni Flash 1.2 / Veo 3.1 Lite)`** select करना होता है।
@@ -678,7 +678,7 @@ https://chat.whatsapp.com/COHgedqcwPq1HvtdOpSrPf?s=sw&p=a&iam=2
 
 ### Scene 22 Google Ai Studio Tts
 
-![Scene 22 Google Ai Studio Tts](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/youtube_automation_free_ai_antigem_guide/screenshots/scene_22_google_ai_studio_tts.jpg)
+![Scene 22 Google Ai Studio Tts](screenshots/scene_22_google_ai_studio_tts.jpg)
 
 ---
 

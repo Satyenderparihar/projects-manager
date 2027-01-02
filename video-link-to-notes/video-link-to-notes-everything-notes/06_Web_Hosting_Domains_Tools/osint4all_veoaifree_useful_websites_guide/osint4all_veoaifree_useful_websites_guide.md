@@ -73,10 +73,10 @@ flowchart LR
   3. 🖱️ जिस category (जैसे Image/Video/Audio tools या Domain search) की ज़रूरत हो, उसके link पर click कर के बिना किसी sign-up के इस्तेमाल करें।
 
 
-![Google Search Result for OSINT4ALL](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/osint4all_veoaifree_useful_websites_guide/screenshots/scene_01_google_osint4all.jpg)
+![Google Search Result for OSINT4ALL](screenshots/scene_01_google_osint4all.jpg)
 
 
-![OSINT4ALL Categorized Websites Dashboard](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/osint4all_veoaifree_useful_websites_guide/screenshots/scene_02_osint4all_directory.jpg)
+![OSINT4ALL Categorized Websites Dashboard](screenshots/scene_02_osint4all_directory.jpg)
 
 
 ---
@@ -92,10 +92,10 @@ flowchart LR
   3. नीचे **`Google Veo Video Generator`** prompt box (*Enter Your Prompt Below*) दिखाई देता है।
 
 
-![Google Search for veoaifree.com](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/osint4all_veoaifree_useful_websites_guide/screenshots/scene_03_google_veoaifree.jpg)
+![Google Search for veoaifree.com](screenshots/scene_03_google_veoaifree.jpg)
 
 
-![VeoAIFree Listed AI Chat Models](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/osint4all_veoaifree_useful_websites_guide/screenshots/scene_04_veoaifree_ai_models.jpg)
+![VeoAIFree Listed AI Chat Models](screenshots/scene_04_veoaifree_ai_models.jpg)
 
 
 ---
@@ -111,10 +111,10 @@ flowchart LR
   - 📚 **Education & Tools:** `Video Transcribe`, `Training Video Generator`, `AI Historical Video Generator`, `Football Video Generator`
 
 
-![VeoAIFree Video Generators Categories Dropdown](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/osint4all_veoaifree_useful_websites_guide/screenshots/scene_05_veoaifree_video_generators.jpg)
+![VeoAIFree Video Generators Categories Dropdown](screenshots/scene_05_veoaifree_video_generators.jpg)
 
 
-![Creator Outro Follow Reminder](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/osint4all_veoaifree_useful_websites_guide/screenshots/scene_06_creator_outro.jpg)
+![Creator Outro Follow Reminder](screenshots/scene_06_creator_outro.jpg)
 
 
 ---

@@ -80,7 +80,7 @@ flowchart LR
 ### Scene 1: Hook — Apni Awaaz, Apne Laptop Par (`00:00 – 00:04`)
 
 
-![Hook — Apni awaaz apne laptop par bina subscription ke](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voicestudio_free_local_elevenlabs_guide/screenshots/scene_01_hook_laptop_voice.jpg)
+![Hook — Apni awaaz apne laptop par bina subscription ke](screenshots/scene_01_hook_laptop_voice.jpg)
 
 
 - **🗣️ Speaker ne kya kaha (Verbatim):** *"Apni awaaz ab tumhare laptop par hi clone ho sakti hai, bina kisi subscription ke!"*
@@ -98,7 +98,7 @@ flowchart LR
 ### Scene 2: 1 Studio, 6 Bade Kaam (App Tour) (`00:04 – 00:10`)
 
 
-![1 studio 6 bade kaam — App Tour](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voicestudio_free_local_elevenlabs_guide/screenshots/scene_02_6_bade_kaam_tour.jpg)
+![1 studio 6 bade kaam — App Tour](screenshots/scene_02_6_bade_kaam_tour.jpg)
 
 
 - **🗣️ Speaker ne kya kaha (Verbatim):** *"Ek free open-source studio jisme 6 bade kaam milte hain, aur teesra wala sabse zyada paisa bachayega."*
@@ -118,7 +118,7 @@ flowchart LR
 ### Scene 3: Voice Cloning aur Voice Design (`00:10 – 00:21`)
 
 
-![Voice Cloning aur Voice Design — shabdon se awaaz](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voicestudio_free_local_elevenlabs_guide/screenshots/scene_03_clone_and_design.jpg)
+![Voice Cloning aur Voice Design — shabdon se awaaz](screenshots/scene_03_clone_and_design.jpg)
 
 
 - **🗣️ Speaker ne kya kaha (Verbatim):** *"Pehla, voice cloning. Ek saaf reference recording do, phir apni awaaz mein kuch bhi bulwao. Dusra, voice design. Sirf shabdon mein batao, nayi awaaz ban jayegi."*
@@ -148,7 +148,7 @@ flowchart LR
 ### Scene 4: Video Dubbing aur Translation Studio (`00:21 – 00:26`)
 
 
-![Video Dubbing Studio — English to Hindi aur dusri languages](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voicestudio_free_local_elevenlabs_guide/screenshots/scene_04_dubbing_english_hindi.jpg)
+![Video Dubbing Studio — English to Hindi aur dusri languages](screenshots/scene_04_dubbing_english_hindi.jpg)
 
 
 - **🗣️ Speaker ne kya kaha (Verbatim):** *"Teesra, video dubbing. Video doosri language mein, awaaz original timing ke saath."*
@@ -169,7 +169,7 @@ flowchart LR
 ### Scene 5: Dictation aur Local Transcription (`00:26 – 00:31`)
 
 
-![Dictation aur Local Transcription — sab kuch local bina cloud bheje](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voicestudio_free_local_elevenlabs_guide/screenshots/scene_05_dubbing_dictation_local.jpg)
+![Dictation aur Local Transcription — sab kuch local bina cloud bheje](screenshots/scene_05_dubbing_dictation_local.jpg)
 
 
 - **🗣️ Speaker ne kya kaha (Verbatim):** *"Chautha aur paanchva, dictation aur transcription, sab kuch local, bina cloud bheje."*
@@ -188,7 +188,7 @@ flowchart LR
 ### Scene 6: 6 Features aur 646 Languages Save List (`00:31 – 00:45`)
 
 
-![Ye list save kar lo — 6 features aur 646 languages](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voicestudio_free_local_elevenlabs_guide/screenshots/scene_06_6_features_646_languages.jpg)
+![Ye list save kar lo — 6 features aur 646 languages](screenshots/scene_06_6_features_646_languages.jpg)
 
 
 - **🗣️ Speaker ne kya kaha (Verbatim):** *"Chhatha, audiobook aur narration. Ye list save kar lo: clone, design, dub, dictate, transcribe, audiobook. Kul 646 languages ke support ke saath."*
@@ -208,7 +208,7 @@ flowchart LR
 ### Scene 7: VoiceStudio Reveal, Live Stars aur Home Dashboard (`00:45 – 00:57`)
 
 
-![VoiceStudio reveal — ElevenLabs ka FREE local alternative aur 131,844 GitHub stars](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voicestudio_free_local_elevenlabs_guide/screenshots/scene_07_voicestudio_reveal_stars.jpg)
+![VoiceStudio reveal — ElevenLabs ka FREE local alternative aur 131,844 GitHub stars](screenshots/scene_07_voicestudio_reveal_stars.jpg)
 
 
 - **🗣️ Speaker ne kya kaha (Verbatim):** *"Tool ka naam hai VoiceStudio. GitHub par 1,31,000 se zyada stars, open-source, Windows, Mac aur Linux par chalta hai. Shart bas itni — awaaz clone sirf permission se karo."*
@@ -236,7 +236,7 @@ flowchart LR
 ### Scene 8: Reel CTA vs Direct Official Access (`00:57 – 01:11`)
 
 
-![Reel CTA — Guide kaise milegi](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/voicestudio_free_local_elevenlabs_guide/screenshots/scene_08_cta_guide_steps.jpg)
+![Reel CTA — Guide kaise milegi](screenshots/scene_08_cta_guide_steps.jpg)
 
 
 - **🗣️ Speaker ne kya kaha (Verbatim):** *"Guide chahiye to pehle follow karo, phir comment mein GUIDE likho, DM mein Link Bhejo dabao, phir Repo Kholo ya Guide Kit PDF button milega. Ek baar aur, shuru se suno is kamaal ko."*

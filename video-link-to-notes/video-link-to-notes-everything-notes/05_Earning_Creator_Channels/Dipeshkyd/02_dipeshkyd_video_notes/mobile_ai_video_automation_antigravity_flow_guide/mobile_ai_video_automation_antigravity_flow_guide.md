@@ -90,13 +90,13 @@ flowchart TD
 - 🗣️ **स्पीकर ने क्या कहा**: *"YouTube का सबसे पहला Android फोन इंजन — Google Antigravity + Google Flow को connect करके unlimited videos। ये पूरा वीडियो 100% automated है — ना editing, ना SFX, ना BGM, ना cutting, ना compiling मैंने खुद की है। Trending idea ढूंढने के लिए भी इसमें real-time trend engine built-in है जो YouTube, Instagram, Twitter आदि से data लेता है।"*
 
 
-![Vox-style Infinite Scroll Demo — Aza Raskin's code](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_01_demo_infinite_scroll.jpg)
+![Vox-style Infinite Scroll Demo — Aza Raskin's code](screenshots/scene_01_demo_infinite_scroll.jpg)
 
 
-![Ice Age 2D Documentary Demo — No Jacket, No Blanket](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_02_demo_ice_age_doc.jpg)
+![Ice Age 2D Documentary Demo — No Jacket, No Blanket](screenshots/scene_02_demo_ice_age_doc.jpg)
 
 
-![3-Step Workflow Slide — Step 2 Google Flow Extension](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_03_three_step_workflow.jpg)
+![3-Step Workflow Slide — Step 2 Google Flow Extension](screenshots/scene_03_three_step_workflow.jpg)
 
 
 ---
@@ -115,10 +115,10 @@ flowchart TD
   5. **Choose your agent** पॉपअप में 3 विकल्प मिलेंगे: **`Antigravity`**, `Claude Code`, और `Both`। यहाँ **`Antigravity`** चुनकर **`Continue`** दबाएँ और अपने Google account से sign-in करें।
 
 
-![AntiGem Initialize Linux Environment — 3 Setup Options](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_05_antigem_3_options.jpg)
+![AntiGem Initialize Linux Environment — 3 Setup Options](screenshots/scene_05_antigem_3_options.jpg)
 
 
-![Choose your agent — Antigravity, Claude Code, or Both](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_06_antigravity_login.jpg)
+![Choose your agent — Antigravity, Claude Code, or Both](screenshots/scene_06_antigravity_login.jpg)
 
 
 > 💡 **TIP:** 
@@ -146,22 +146,22 @@ flowchart TD
      - **`Flow Automation` (legacy switch)** → इसे **DISABLED** ही रहने दें! स्क्रीन पर साफ लिखा है कि यह केवल legacy endpoint के लिए है; वर्तमान `google-flow` extension **Settings → WebView Extensions** से चलता है।
 
 
-![AntiGem Built-in Browser Start Screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_07_browser_google_login.jpg)
+![AntiGem Built-in Browser Start Screen](screenshots/scene_07_browser_google_login.jpg)
 
 
-![WebView Extensions — Enable google-flow v2.0.0 (65 MCP tools)](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_08_webview_flow_extension.jpg)
+![WebView Extensions — Enable google-flow v2.0.0 (65 MCP tools)](screenshots/scene_08_webview_flow_extension.jpg)
 
 
-![MCP Servers — Quick Presets & Templates](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_09_mcp_server_tools.jpg)
+![MCP Servers — Quick Presets & Templates](screenshots/scene_09_mcp_server_tools.jpg)
 
 
-![Edit MCP Server — google_flow_mcp SSE Endpoint & X-Device-Id](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_10_google_flow_mcp_connect.jpg)
+![Edit MCP Server — google_flow_mcp SSE Endpoint & X-Device-Id](screenshots/scene_10_google_flow_mcp_connect.jpg)
 
 
-![Both MCP Servers Ready — 65 + 12 = 77 Discovered Tools](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_10b_mcp_connected.jpg)
+![Both MCP Servers Ready — 65 + 12 = 77 Discovered Tools](screenshots/scene_10b_mcp_connected.jpg)
 
 
-![Automation & Device Tools — Browser & Terminal ACTIVE, Legacy Flow OFF](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_11_automation_toggle.jpg)
+![Automation & Device Tools — Browser & Terminal ACTIVE, Legacy Flow OFF](screenshots/scene_11_automation_toggle.jpg)
 
 
 > ❗ **IMPORTANT:** 
@@ -198,13 +198,13 @@ install all feature of deepesh mobile studio zip
 - Plus: **Google Flow Guard** hook (`hooks/flow_guard_hook.py` → `~/.claude/settings.json`) rate-limit flags रोकने के लिए, और self-check scripts `scripts/test_all_features.py`, `core/render.py`, `core/mix.py`!
 
 
-![File Manager Full Screenshot Trick — deepesh_mobile_studio.zip (32.0 MB)](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_12_zip_screenshot_tip.jpg)
+![File Manager Full Screenshot Trick — deepesh_mobile_studio.zip (32.0 MB)](screenshots/scene_12_zip_screenshot_tip.jpg)
 
 
-![Exact Prompt in AntiGem — install all feature of deepesh mobile studio zip](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_13_install_prompt.jpg)
+![Exact Prompt in AntiGem — install all feature of deepesh mobile studio zip](screenshots/scene_13_install_prompt.jpg)
 
 
-![All 9 Feature Modules Installed & Self-Checks Passed](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_14_skills_installed.jpg)
+![All 9 Feature Modules Installed & Self-Checks Passed](screenshots/scene_14_skills_installed.jpg)
 
 
 ---
@@ -231,25 +231,25 @@ install all feature of deepesh mobile studio zip
      - **3. English** *(Authoritative International Vox Documentary Style)*
 
 
-![MCP Auto-Connect & AGENT.md Execution](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_15_create_video_mcp_start.jpg)
+![MCP Auto-Connect & AGENT.md Execution](screenshots/scene_15_create_video_mcp_start.jpg)
 
 
-![Google Flow Dashboard — 50 Additional Daily Credits & Cutout Assets](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_16a_styles_1_2.jpg)
+![Google Flow Dashboard — 50 Additional Daily Credits & Cutout Assets](screenshots/scene_16a_styles_1_2.jpg)
 
 
-![Video Style Selection Popup — Styles 3, 4 & 5](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_16_style_selection.jpg)
+![Video Style Selection Popup — Styles 3, 4 & 5](screenshots/scene_16_style_selection.jpg)
 
 
-![Real-Time Trend Search Engine — 3 Trending Topics](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_17_trend_search_topics.jpg)
+![Real-Time Trend Search Engine — 3 Trending Topics](screenshots/scene_17_trend_search_topics.jpg)
 
 
-![Submitted Preferences — Vox Style, Topic & 3 min](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_18_duration_ratio_language.jpg)
+![Submitted Preferences — Vox Style, Topic & 3 min](screenshots/scene_18_duration_ratio_language.jpg)
 
 
-![Voiceover Language Selection — Hindi, Hinglish or English](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_18b_language_ratio.jpg)
+![Voiceover Language Selection — Hindi, Hinglish or English](screenshots/scene_18b_language_ratio.jpg)
 
 
-![Narrative Breakdown, Visual Storyboard & 1-Click Hindi Script](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_19_script_and_voice_step.jpg)
+![Narrative Breakdown, Visual Storyboard & 1-Click Hindi Script](screenshots/scene_19_script_and_voice_step.jpg)
 
 
 ---
@@ -268,19 +268,19 @@ install all feature of deepesh mobile studio zip
   4. Cartesia dashboard से **API Key** copy करें और Antigravity chat में paste करके अपना **voice name** बता दें। *(वीडियो के `11:27` पर सुरक्षा के लिए API Key को blur किया गया था।)*
 
 
-![Cartesia AI Text-to-Speech Dashboard](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_20_cartesia_dashboard.jpg)
+![Cartesia AI Text-to-Speech Dashboard](screenshots/scene_20_cartesia_dashboard.jpg)
 
 
-![Cartesia Instant Clone — Record Best Practices](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_21_cartesia_instant_clone.jpg)
+![Cartesia Instant Clone — Record Best Practices](screenshots/scene_21_cartesia_instant_clone.jpg)
 
 
-![Cartesia Voice Clone Form — Name Deeptech & Description](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_22_cartesia_clone_details.jpg)
+![Cartesia Voice Clone Form — Name Deeptech & Description](screenshots/scene_22_cartesia_clone_details.jpg)
 
 
-![Cartesia My Voices Library — Deeptech, Deepesh, Deepx](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_23_cartesia_cloned_voices.jpg)
+![Cartesia My Voices Library — Deeptech, Deepesh, Deepx](screenshots/scene_23_cartesia_cloned_voices.jpg)
 
 
-![Cartesia Free ($0) vs Pro ($5/mo) Subscription Screen](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_24_cartesia_free_vs_pro.jpg)
+![Cartesia Free ($0) vs Pro ($5/mo) Subscription Screen](screenshots/scene_24_cartesia_free_vs_pro.jpg)
 
 
 > ⚠️ **WARNING:** 
@@ -306,19 +306,19 @@ install all feature of deepesh mobile studio zip
   3. ज़रूरत हो तो कुछ घंटे wait करके **Google Chrome** में भी वही account confirm कर लें, फिर वापस AntiGem पर आएँ — `Nano Banana 2.1` तुरंत नए cutout images जनरेट करने लगेगा!
 
 
-![Voice Lines Synthesizing — VO.wav 178.8s, 26 Lines, 455 Words](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_26_voice_lines_generating.jpg)
+![Voice Lines Synthesizing — VO.wav 178.8s, 26 Lines, 455 Words](screenshots/scene_26_voice_lines_generating.jpg)
 
 
-![Google Flow Error — "We noticed some unusual activity"](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_27_google_flow_limit_error.jpg)
+![Google Flow Error — "We noticed some unusual activity"](screenshots/scene_27_google_flow_limit_error.jpg)
 
 
-![Android App Info — AntiGem Storage Usage (2.05 GB)](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_28_clear_cache_fix.jpg)
+![Android App Info — AntiGem Storage Usage (2.05 GB)](screenshots/scene_28_clear_cache_fix.jpg)
 
 
-![AntiGem Space Manager — Tap Clear Temporary Cache Only!](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_28b_clear_cache_button.jpg)
+![AntiGem Space Manager — Tap Clear Temporary Cache Only!](screenshots/scene_28b_clear_cache_button.jpg)
 
 
-![Google Flow Announcement — Nano Banana 2.1 Model](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_29_chrome_relogin.jpg)
+![Google Flow Announcement — Nano Banana 2.1 Model](screenshots/scene_29_chrome_relogin.jpg)
 
 
 ---
@@ -336,28 +336,28 @@ install all feature of deepesh mobile studio zip
   - Output Preview Sheet: **`infinite_scroll_sheet.jpg`**
 
 
-![Automated Editing — studio.py & render.py Running in Termux](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_30_cutout_editing_timeline.jpg)
+![Automated Editing — studio.py & render.py Running in Termux](screenshots/scene_30_cutout_editing_timeline.jpg)
 
 
-![Master 1080p Render — python3 studio.py render (12 Chunks)](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_31_compiling_12_scenes.jpg)
+![Master 1080p Render — python3 studio.py render (12 Chunks)](screenshots/scene_31_compiling_12_scenes.jpg)
 
 
-![Final Render Summary — Cutouts, Contour Shadows, Raqm Hindi & -14 LUFS](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_32a_output_summary_text.jpg)
+![Final Render Summary — Cutouts, Contour Shadows, Raqm Hindi & -14 LUFS](screenshots/scene_32a_output_summary_text.jpg)
 
 
-![Full Storyboard Contact Sheet — infinite_scroll_sheet.jpg](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_32_final_result_summary.jpg)
+![Full Storyboard Contact Sheet — infinite_scroll_sheet.jpg](screenshots/scene_32_final_result_summary.jpg)
 
 
 #### 📺 Final Rendered Vox-Style Video Frames ([14:09–17:06](https://youtu.be/faAj5PCkcjY?t=849))
 
 
-![Final Output Frame 1 — Stopping Cue & Psychological Weapon](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_33_output_stopping_cue.jpg)
+![Final Output Frame 1 — Stopping Cue & Psychological Weapon](screenshots/scene_33_output_stopping_cue.jpg)
 
 
-![Final Output Frame 2 — Pull-to-Refresh Variable Reward Slot Machine](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_34_output_slot_machine.jpg)
+![Final Output Frame 2 — Pull-to-Refresh Variable Reward Slot Machine](screenshots/scene_34_output_slot_machine.jpg)
 
 
-![Final Output Frame 3 — Counter-Measure // Intentional Friction](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/mobile_ai_video_automation_antigravity_flow_guide/screenshots/scene_35_output_friction_grayscale.jpg)
+![Final Output Frame 3 — Counter-Measure // Intentional Friction](screenshots/scene_35_output_friction_grayscale.jpg)
 
 
 ---

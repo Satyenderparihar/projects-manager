@@ -57,7 +57,7 @@ flowchart LR
 
 अपने स्मार्टफोन के Chrome ब्राउज़र में **Desktop Mode** एनेबल करके `colab.research.google.com` ओपन करें। एक नई नोटबुक तैयार करें और `Runtime -> Change runtime type` में जाकर **T4 GPU** सेलेक्ट करें।
 
-![scene_01_thumb](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/02_dipeshkyd_video_notes/your_phone_just_unlocked_a_cloud_gpu_guide/screenshots/scene_01_thumb.jpg)
+![scene_01_thumb](screenshots/scene_01_thumb.jpg)
 
 **मुख्य स्पेसिफिकेशन्स (ऑन-स्क्रीन डिस्प्ले के अनुसार):**
 - **System RAM:** 1.1 GB / 12.7 GB

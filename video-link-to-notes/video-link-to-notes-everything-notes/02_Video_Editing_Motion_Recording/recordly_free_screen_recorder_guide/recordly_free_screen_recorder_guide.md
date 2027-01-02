@@ -80,10 +80,10 @@ flowchart LR
 ### Step 1: Intro & Auto-Polished Screen Recording (`00:00–00:05`)
 
 
-![Recordly Intro Hook](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_00_intro_hook.jpg)
+![Recordly Intro Hook](screenshots/scene_00_intro_hook.jpg)
 
 
-![Recordly Screen Recording Demo](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_01_screen_recording.jpg)
+![Recordly Screen Recording Demo](screenshots/scene_01_screen_recording.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा (Verbatim):**
@@ -100,7 +100,7 @@ flowchart LR
 ### Step 2: Dynamic Camera Motion (`00:06–00:09`)
 
 
-![Recordly Camera Motion Demo](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_02_camera_motion.jpg)
+![Recordly Camera Motion Demo](screenshots/scene_02_camera_motion.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा (Verbatim):**
@@ -115,10 +115,10 @@ flowchart LR
 ### Step 3: Recordly GitHub Repo & Open-Source Verification (`00:09–00:12`)
 
 
-![Recordly GitHub Repository](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_03_github_repo.jpg)
+![Recordly GitHub Repository](screenshots/scene_03_github_repo.jpg)
 
 
-![Recordly GitHub Stars and Forks](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_04_github_stars.jpg)
+![Recordly GitHub Stars and Forks](screenshots/scene_04_github_stars.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा (Verbatim):**
@@ -148,7 +148,7 @@ flowchart LR
 ### Step 4: Automatic Zoom (Activity Tracking) (`00:12–00:17`)
 
 
-![Recordly Automatic Zoom](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_05_automatic_zoom.jpg)
+![Recordly Automatic Zoom](screenshots/scene_05_automatic_zoom.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा (Verbatim):**
@@ -166,10 +166,10 @@ flowchart LR
 ### Step 5: Smooth Cursor & Backgrounds (`00:18–00:20`)
 
 
-![Recordly Smooth Cursor](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_06_smooth_cursor.jpg)
+![Recordly Smooth Cursor](screenshots/scene_06_smooth_cursor.jpg)
 
 
-![Recordly Backgrounds Panel](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_07_backgrounds.jpg)
+![Recordly Backgrounds Panel](screenshots/scene_07_backgrounds.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा (Verbatim):**
@@ -187,7 +187,7 @@ flowchart LR
 ### Step 6: Dynamic Webcam Overlay (`00:21–00:23`)
 
 
-![Recordly Webcam Overlay](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_08_webcam.jpg)
+![Recordly Webcam Overlay](screenshots/scene_08_webcam.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा (Verbatim):**
@@ -204,10 +204,10 @@ flowchart LR
 ### Step 7: Built-in Video Editor & Timeline (`00:24–00:30`)
 
 
-![Recordly Video Editor](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_09_video_editor.jpg)
+![Recordly Video Editor](screenshots/scene_09_video_editor.jpg)
 
 
-![Recordly Timeline Editor](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_10_timeline.jpg)
+![Recordly Timeline Editor](screenshots/scene_10_timeline.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा (Verbatim):**
@@ -232,13 +232,13 @@ flowchart LR
 ### Step 8: Best Use Cases (Creators, Developers & Product Demos) (`00:30–00:36`)
 
 
-![Content Creator Use Case](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_11_content_creator.jpg)
+![Content Creator Use Case](screenshots/scene_11_content_creator.jpg)
 
 
-![Developer Use Case](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_12_developer.jpg)
+![Developer Use Case](screenshots/scene_12_developer.jpg)
 
 
-![Product Demo Use Case](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_13_product_demo.jpg)
+![Product Demo Use Case](screenshots/scene_13_product_demo.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा (Verbatim):**
@@ -264,13 +264,13 @@ flowchart LR
 ### Step 9: Cross-Platform Support, Download & Install Guide (`00:37–00:43`)
 
 
-![Recordly App Logo](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_14_recordly_logo.jpg)
+![Recordly App Logo](screenshots/scene_14_recordly_logo.jpg)
 
 
-![Recordly Cross-Platform Mac Windows Linux](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_15_platforms.jpg)
+![Recordly Cross-Platform Mac Windows Linux](screenshots/scene_15_platforms.jpg)
 
 
-![Recordly Free Download Open Source](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_16_free_open_source.jpg)
+![Recordly Free Download Open Source](screenshots/scene_16_free_open_source.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा (Verbatim):**
@@ -315,7 +315,7 @@ npm run build:linux
 ### Step 10: Direct Links & CTA Bypass (`00:43–00:46`)
 
 
-![Comment RECORD CTA](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/recordly_free_screen_recorder_guide/screenshots/scene_17_cta_comment.jpg)
+![Comment RECORD CTA](screenshots/scene_17_cta_comment.jpg)
 
 
 - 🗣️ **Speaker ने क्या कहा (Verbatim):**

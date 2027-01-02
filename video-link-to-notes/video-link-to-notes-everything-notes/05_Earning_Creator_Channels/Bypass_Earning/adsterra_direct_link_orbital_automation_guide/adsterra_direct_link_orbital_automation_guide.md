@@ -80,10 +80,10 @@ flowchart LR
 ### 🚀 Intro & Orbital Overview (`00:00` – `00:36`)
 
 
-![Orbital App Free Isolated Multi-Tab Browser Intro](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_01_orbital_browser_intro.jpg)
+![Orbital App Free Isolated Multi-Tab Browser Intro](screenshots/scene_01_orbital_browser_intro.jpg)
 
 
-![Orbital Dashboard Overview & Free APK Telegram Channel](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_02_orbital_overview_tabs.jpg)
+![Orbital Dashboard Overview & Free APK Telegram Channel](screenshots/scene_02_orbital_overview_tabs.jpg)
 
 
 - 👀 **Orbital App क्या है:** यह **100% Free multi-tab isolated anti-detect automation browser** है जिसमें Adsterra, AdSense और किसी भी website के लिए workflows पहले से preset हैं।
@@ -95,7 +95,7 @@ flowchart LR
 ### 🛡️ Step 01: Shizuku Non-Root Isolation & Free Proxy Warning (`01:03`)
 
 
-![Shizuku Non-Root & Avoid Free Public Proxies Warning](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_03_shizuku_proxy_warning.jpg)
+![Shizuku Non-Root & Avoid Free Public Proxies Warning](screenshots/scene_03_shizuku_proxy_warning.jpg)
 
 
 - 🛠️ Orbital open करके **Profile** tab में जाएँ — वहाँ **Shizuku (`Live`)** के ज़रिए Non-Root Mode पहले से ready मिलेगा।
@@ -106,7 +106,7 @@ flowchart LR
 ### 🌍 Step 02: Free `1 GB` Residential Proxy (`FusionProxy` Method — `01:41`)
 
 
-![FusionProxy Dashboard & Australia Endpoint Generator](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_04_fusionproxy_endpoint_gen.jpg)
+![FusionProxy Dashboard & Australia Endpoint Generator](screenshots/scene_04_fusionproxy_endpoint_gen.jpg)
 
 
 - 🛠️ **Steps (`FusionProxy`):**
@@ -120,7 +120,7 @@ flowchart LR
 ### ⚙️ Step 03: Orbital Proxy Profile + Session Username Template (`02:23`)
 
 
-![Edit Proxy Profile & Session Username Template Format](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_05_orbital_proxy_template.jpg)
+![Edit Proxy Profile & Session Username Template Format](screenshots/scene_05_orbital_proxy_template.jpg)
 
 
 - 🛠️ Orbital में **Add / Edit Proxy Profile** खोलें और generated endpoint के details डालें:
@@ -144,7 +144,7 @@ flowchart LR
 ### 💵 Step 04: Adsterra Smartlink & High-CPM Countries (`03:03`)
 
 
-![Adsterra Smartlink & Top Recommended CPM GEOs](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_06_adsterra_smartlink_countries.jpg)
+![Adsterra Smartlink & Top Recommended CPM GEOs](screenshots/scene_06_adsterra_smartlink_countries.jpg)
 
 
 - 🛠️ [`beta.publishers.adsterra.com`](https://beta.publishers.adsterra.com) में **Smartlinks → Add New Smartlink** पर click करें।
@@ -156,7 +156,7 @@ flowchart LR
 ### 🔗 Step 05: URL Shortener Rule (`quickshortlink.xyz` — `03:31`)
 
 
-![URL Shortener Rule - quickshortlink.xyz](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_07_url_shortener_quickshortlink.jpg)
+![URL Shortener Rule - quickshortlink.xyz](screenshots/scene_07_url_shortener_quickshortlink.jpg)
 
 
 > 🚨 **CAUTION:** 
@@ -169,10 +169,10 @@ flowchart LR
 ### ⚙️ Step 06 & 07: Workflow, Auto All Proxies, `2 Tabs` Limit & Human Timing (`03:54` – `04:40`)
 
 
-![New Automation Direct Link 20-Step Workflow](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_08_new_automation_workflow.jpg)
+![New Automation Direct Link 20-Step Workflow](screenshots/scene_08_new_automation_workflow.jpg)
 
 
-![VPN & Safety Toggles - Keep Tabs 2, Device Spoofing & Timing](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_09_tabs_limit_device_spoof.jpg)
+![VPN & Safety Toggles - Keep Tabs 2, Device Spoofing & Timing](screenshots/scene_09_tabs_limit_device_spoof.jpg)
 
 
 - 🛠️ Orbital Home → **New Automation** → shortened Target URL paste करें।
@@ -187,7 +187,7 @@ flowchart LR
 ### 🧪 Step 08: Update `3600s` Session Template & Connection Test (`05:01`)
 
 
-![Update 3600s Session Template & HTTP CONNECT OK Test](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_10_session_3600s_connection_test.jpg)
+![Update 3600s Session Template & HTTP CONNECT OK Test](screenshots/scene_10_session_3600s_connection_test.jpg)
 
 
 - 🛠️ पहले से बनी proxy अगर 1 hour बाद expire हो गई हो, तो Proxy Profile edit करके exact `3600` seconds (`1 hour`) session template डालें:
@@ -203,10 +203,10 @@ flowchart LR
 ### 🚦 Live Run, Mobile Mode Warning, 20-Step Loop & CPM Proof (`05:24` – `07:50`)
 
 
-![Staggered 2-Tab Launch & Verified AU Exit IP](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_11_live_2tab_au_exit_ip.jpg)
+![Staggered 2-Tab Launch & Verified AU Exit IP](screenshots/scene_11_live_2tab_au_exit_ip.jpg)
 
 
-![CRITICAL WARNING - Always Select Mobile Mode Never Desktop](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_12_warning_mobile_mode_only.jpg)
+![CRITICAL WARNING - Always Select Mobile Mode Never Desktop](screenshots/scene_12_warning_mobile_mode_only.jpg)
 
 
 - 👀 **Staggered Launch (`Waiting for creation slot` → `Verify Exit IP`):** जब तक Tab 1 को verified Australian IP (`Perth, AU` / `Melbourne, AU`) नहीं मिलता, Tab 2 start नहीं होता। IP verify होते ही दोनों tabs random delay से AU domain खोलते हैं।
@@ -216,13 +216,13 @@ flowchart LR
 > Video demo में गलती से `Desktop` select दिखता है, लेकिन creator ने साफ चेतावनी दी है कि **FusionProxy की residential proxies के network/TCP signatures Mobile/Android से match करते हैं** — Desktop mode में signature mismatch हो सकता है।
 
 
-![Live 20-Step Flow & Auto Cookie/Storage Wipe Loop](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_13_20step_flow_cookie_wipe.jpg)
+![Live 20-Step Flow & Auto Cookie/Storage Wipe Loop](screenshots/scene_13_20step_flow_cookie_wipe.jpg)
 
 
 - 🔄 **Self-Cleaning Loop (`Tab Wiped & Closed`):** हर tab में `20` random human-like steps (`15–50s` wait, scroll, AliExpress/landing links open & back) चलते हैं। Tab पूरा होते ही **`Workflow complete · Tab wiped & closed`** लिखकर cookies, cache और storage auto-wipe होते हैं और कुछ seconds बाद नया tab fresh IP के साथ अपने-आप खुल जाता है।
 
 
-![Live Adsterra Proof - 6 Impressions & $1.667 CPM](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_14_live_adsterra_cpm_proof.jpg)
+![Live Adsterra Proof - 6 Impressions & $1.667 CPM](screenshots/scene_14_live_adsterra_cpm_proof.jpg)
 
 
 - 💰 **Live Adsterra Stats:** `beta.publishers.adsterra.com` पर page refresh करते ही सिर्फ **6 impressions** पर **`$1.667` CPM** और `$0.01` (`Balance: $0.02`) तुरंत count होकर दिखा।
@@ -232,7 +232,7 @@ flowchart LR
 ### 🆓 Method 02 (NO CARD!): Webshare `1 GB` + `10` Free Proxies Trick (`07:52`)
 
 
-![Webshare.io No Card 1 GB + 10 Free Proxies Method](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_15_webshare_1gb_free_proxies.jpg)
+![Webshare.io No Card 1 GB + 10 Free Proxies Method](screenshots/scene_15_webshare_1gb_free_proxies.jpg)
 
 
 - 🛠️ **बिना किसी Debit/Credit Card के तरीका:**
@@ -244,7 +244,7 @@ flowchart LR
 ### 🎯 Bonus Deep Dive: AdSense / Website `"Ads Wala"` Workflow (`08:42`)
 
 
-![Bonus AdSense & Website Ads Wala Workflow Steps](https://raw.githubusercontent.com/Satyenderparihar/projects-manager/main/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/adsterra_direct_link_orbital_automation_guide/screenshots/scene_16_adsense_ads_wala_workflow.jpg)
+![Bonus AdSense & Website Ads Wala Workflow Steps](screenshots/scene_16_adsense_ads_wala_workflow.jpg)
 
 
 - 👀 AdSense/website setup में landing page + ads की ज़रूरत होती है (जिसपर creator अलग detailed video लाएंगे)। **`Ads wala (19 steps)`** preset के अंदर ये anti-bot steps built-in हैं:
