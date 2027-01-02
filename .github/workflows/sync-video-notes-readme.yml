@@ -254,8 +254,7 @@ jobs:
 
           root = pathlib.Path("video-link-to-notes/video-link-to-notes-everything-notes")
           root.mkdir(parents=True, exist_ok=True)
-          for cdir in DEDICATED_CREATORS:
-              (root / cdir).mkdir(parents=True, exist_ok=True)
+          # Never auto-create empty creator folders with zombie README.md
 
           # Subfolder layout for Dipeshkyd so resource hub stays #1 at top & all video notes live together
           CREATOR_NOTES_SUBDIR = {
@@ -320,7 +319,9 @@ jobs:
               croot = root / cdir
               nsub = CREATOR_NOTES_SUBDIR.get(cdir, "")
               scan_root = (croot / nsub) if nsub else croot
-              scan_root.mkdir(parents=True, exist_ok=True)
+              if not scan_root.exists():
+                  creator_counts[cdir] = 0
+                  continue
               skip_names = {"Library", "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools", "02_dipeshkyd_video_notes"}
               parsed = []
               for p in sorted(scan_root.iterdir()):
@@ -397,6 +398,11 @@ jobs:
                   )
               table_lines.append("")
               clines.extend(table_lines)
+              if not parsed and not (cdir in CREATOR_RESOURCE_HUB and (croot / CREATOR_RESOURCE_HUB[cdir]).exists()):
+                  readme_p = croot / "README.md"
+                  if readme_p.exists():
+                      readme_p.unlink()
+                  continue
               (croot / "README.md").write_text("\n".join(clines), encoding="utf-8")
 
               if nsub:
