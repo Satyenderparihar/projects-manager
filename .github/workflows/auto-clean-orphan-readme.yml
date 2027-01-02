@@ -1,0 +1,97 @@
+name: Auto Clean Orphan README
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-clean-orphan-readme
+  cancel-in-progress: false
+
+jobs:
+  clean-orphan-readme:
+    if: "!startsWith(github.event.head_commit.message, 'chore(auto-clean):')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Delete orphaned README.md files when main files are deleted
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, subprocess
+
+          before = os.environ.get("BEFORE_SHA", "").strip()
+          after = os.environ.get("AFTER_SHA", "").strip()
+          if not before or not after or set(before) == {"0"}:
+              print("No previous commit range to compare; skipping.")
+              raise SystemExit(0)
+
+          r = subprocess.run(
+              ["git", "diff", "--name-only", "--diff-filter=D", f"{before}..{after}"],
+              capture_output=True, text=True, check=False,
+          )
+          if r.returncode != 0:
+              print("Could not diff commit range; skipping.")
+              raise SystemExit(0)
+
+          deleted = [line.strip() for line in r.stdout.splitlines() if line.strip()]
+          if not deleted:
+              print("No deleted files in this push.")
+              raise SystemExit(0)
+
+          print("Deleted files:", deleted)
+
+          candidates = set()
+          for rel in deleted:
+              p = pathlib.PurePosixPath(rel)
+              if p.name.lower() == "readme.md":
+                  continue
+              if not p.parts or p.parts[0] in {".github", ".git"}:
+                  continue
+              cur = p.parent
+              while str(cur) not in {".", ""}:
+                  if cur.parts[0] not in {".github", ".git"}:
+                      candidates.add(cur.as_posix())
+                  cur = cur.parent
+
+          if not candidates:
+              print("No non-README deletions in subfolders.")
+              raise SystemExit(0)
+
+          removed = []
+          for d_str in sorted(candidates, key=lambda s: s.count("/"), reverse=True):
+              d = pathlib.Path(d_str)
+              if not d.exists() or not d.is_dir():
+                  continue
+              files = [f for f in d.rglob("*") if f.is_file() and ".git" not in f.parts]
+              non_readme = [f for f in files if f.name.lower() != "readme.md"]
+              readmes = [f for f in files if f.name.lower() == "readme.md"]
+              if not non_readme and readmes:
+                  for rm in readmes:
+                      subprocess.run(["git", "rm", "-f", rm.as_posix()], check=True)
+                      removed.append(rm.as_posix())
+
+          print(f"Removed {len(removed)} orphaned README.md file(s):", removed)
+          PY
+
+      - name: Commit & push cleanup
+        run: |
+          if git diff --cached --quiet; then
+            echo "No orphaned README.md files to remove."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(auto-clean): remove orphaned README.md after file deletion"
+          git pull --rebase origin main
+          git push
