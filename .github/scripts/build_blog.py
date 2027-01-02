@@ -13,7 +13,7 @@ PAGES_BASE = "/projects-manager"
 NOTES_SUBDIR = "video-link-to-notes/video-link-to-notes-everything-notes"
 
 DEDICATED_META = {
-    "05_Earning_Creator_Channels/Dipeshkyd": {
+    "Dipeshkyd": {
         "title": "🎬 Dipeshkyd — AI Automation & Documentary Series",
         "desc": "Step-by-step Android & AI automation tutorials by @Dipeshkyd",
         "badge": "📺 YouTube Series",
@@ -814,7 +814,7 @@ def render_prompts_library(src_root: pathlib.Path, site_root: pathlib.Path) -> s
 def render_dipeshkyd_resource_hub(src_root: pathlib.Path, site_root: pathlib.Path) -> str:
     """Copy Dipeshkyd/01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools assets, build HTML pages for every .md doc, and return pinned top Blog HTML."""
     hub_dir = "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools"
-    dip_rel = "05_Earning_Creator_Channels/Dipeshkyd"
+    dip_rel = "Dipeshkyd"
     kit_src = src_root / dip_rel / hub_dir
     if not kit_src.exists():
         return ""
@@ -947,7 +947,7 @@ def main() -> None:
     folder_items: dict[str, list[dict]] = {k: [] for k in DEDICATED_META}
     other_items: list[dict] = []
 
-    notes_sub = {"05_Earning_Creator_Channels/Dipeshkyd": "02_dipeshkyd_video_notes"}
+    notes_sub = {"Dipeshkyd": "02_dipeshkyd_video_notes"}
     skip_dirs = {"Library", "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools"}
     for cdir in DEDICATED_META:
         cpath = src_root / cdir
@@ -987,7 +987,7 @@ def main() -> None:
         extra_html = (
             prompts_extra_html
             if cdir == "Prompts"
-            else (dipeshkyd_extra_html if cdir == "05_Earning_Creator_Channels/Dipeshkyd" else "")
+            else (dipeshkyd_extra_html if cdir == "Dipeshkyd" else "")
         )
         render_index_page(
             site_root / NOTES_SUBDIR / cdir / "index.html",

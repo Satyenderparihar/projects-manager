@@ -1085,7 +1085,7 @@ def _gh_api_json(endpoint: str, method: str = "GET", payload: Optional[dict[str,
 
 
 DEDICATED_CREATORS: dict[str, dict[str, Any]] = {
-    "05_Earning_Creator_Channels/Dipeshkyd": {
+    "Dipeshkyd": {
         "title": "🎬 Dipeshkyd — AI Automation & Documentary Series",
         "channel_link": "[Dipeshkyd](https://www.youtube.com/@Dipeshkyd)",
         "handle": "`@Dipeshkyd`",
@@ -1211,10 +1211,10 @@ def _extract_upload_date(md_text: str) -> tuple[str, str]:
 
 
 CREATOR_NOTES_SUBDIR: dict[str, str] = {
-    "05_Earning_Creator_Channels/Dipeshkyd": "02_dipeshkyd_video_notes",
+    "Dipeshkyd": "02_dipeshkyd_video_notes",
 }
 CREATOR_RESOURCE_HUB: dict[str, str] = {
-    "05_Earning_Creator_Channels/Dipeshkyd": "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools",
+    "Dipeshkyd": "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools",
 }
 
 
@@ -1462,7 +1462,7 @@ def _build_creator_readme_text(
         "",
         f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index]({'/' .join(['..'] * (creator_dir.count('/') + 1))}/README.md)",
     ]
-    if creator_dir == "05_Earning_Creator_Channels/Dipeshkyd":
+    if creator_dir == "Dipeshkyd":
         hub = CREATOR_RESOURCE_HUB[creator_dir]
         nsub = CREATOR_NOTES_SUBDIR[creator_dir]
         kit_blog = _github_pages_guide_url(f"{GITHUB_ASSETS_SUBDIR}/{creator_dir}/{hub}" if GITHUB_ASSETS_SUBDIR else f"{creator_dir}/{hub}")
@@ -2391,7 +2391,7 @@ WATCHED_YT_CHANNELS: dict[str, dict[str, Any]] = {
         "name": "Dipeshkyd",
         "handle": "@Dipeshkyd",
         "url": "https://www.youtube.com/@Dipeshkyd",
-        "folder": "05_Earning_Creator_Channels/Dipeshkyd",
+        "folder": "Dipeshkyd",
         "seed_ids": {
             "lTsAdEYRyd8",
             "JzkQYCSm070",

@@ -34,7 +34,7 @@ jobs:
           from datetime import datetime
 
           DEDICATED_CREATORS = {
-              "05_Earning_Creator_Channels/Dipeshkyd": {
+              "Dipeshkyd": {
                   "title": "🎬 Dipeshkyd — AI Automation & Documentary Series",
                   "channel_link": "[Dipeshkyd](https://www.youtube.com/@Dipeshkyd)",
                   "handle": "`@Dipeshkyd`",
@@ -277,10 +277,10 @@ jobs:
 
           # Subfolder layout for Dipeshkyd so resource hub stays #1 at top & all video notes live together
           CREATOR_NOTES_SUBDIR = {
-              "05_Earning_Creator_Channels/Dipeshkyd": "02_dipeshkyd_video_notes",
+              "Dipeshkyd": "02_dipeshkyd_video_notes",
           }
           CREATOR_RESOURCE_HUB = {
-              "05_Earning_Creator_Channels/Dipeshkyd": "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools",
+              "Dipeshkyd": "01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools",
           }
 
           def _rewrite_guide_urls(folder_path: pathlib.Path, old_rel: str, new_rel: str) -> None:
@@ -365,7 +365,7 @@ jobs:
                   "",
                   f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index]({'/' .join(['..'] * (cdir.count('/') + 1))}/README.md)",
               ]
-              if cdir == "05_Earning_Creator_Channels/Dipeshkyd":
+              if cdir == "Dipeshkyd":
                   hub = CREATOR_RESOURCE_HUB[cdir]
                   kit_blog = f"https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/{cdir}/{hub}/"
                   clines.extend([
