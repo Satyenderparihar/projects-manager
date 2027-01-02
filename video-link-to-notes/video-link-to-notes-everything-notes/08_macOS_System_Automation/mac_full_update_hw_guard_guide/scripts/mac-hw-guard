@@ -1,0 +1,400 @@
+#!/usr/bin/env python3
+"""
+Mac Hardware Guard for MacBookPro11,4 (macOS 12+)
+- Disables internal Apple keyboard ONLY (leaves external USB/BT keyboards & internal trackpad working).
+- Disables hardware volume/mute keys and sets startup volume (default: 50%).
+- User-level LaunchAgent handles volume 50% + volume/media/modifier/F-key locks without sudo.
+- Root-level LaunchDaemon (/Library/LaunchDaemons/com.user.internal-kb-off.plist + /usr/local/bin/internal-kb-guard)
+  disables ALL 241 internal keyboard keys (including A-Z, 0-9, punctuation, arrows) permanently across reboots & updates.
+"""
+
+import json
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+CONFIG_DIR = Path.home() / ".config" / "mac-hw-guard"
+KB_FLAG = CONFIG_DIR / "internal_keyboard_disabled"
+VOL_KEYS_FLAG = CONFIG_DIR / "volume_keys_disabled"
+VOL_LEVEL_FILE = CONFIG_DIR / "volume_level"
+
+ROOT_DAEMON_PLIST = Path("/Library/LaunchDaemons/com.user.internal-kb-off.plist")
+ROOT_SCRIPT = Path("/usr/local/bin/internal-kb-guard")
+ROOT_STATE_DIR = Path("/Library/Application Support/mac-hw-guard")
+ROOT_KB_FLAG = ROOT_STATE_DIR / "internal_keyboard_disabled"
+
+INTERNAL_KB_MATCH = {
+    "VendorID": 1452,
+    "ProductID": 628,
+    "PrimaryUsagePage": 1,
+    "PrimaryUsage": 6,
+}
+
+VOLUME_KEY_CODES = [
+    0xC000000E2,  # Consumer Mute
+    0xC000000E9,  # Consumer Volume Increment
+    0xC000000EA,  # Consumer Volume Decrement
+    0x70000007F,  # Keyboard Mute
+    0x700000080,  # Keyboard Volume Up
+    0x700000081,  # Keyboard Volume Down
+]
+
+NON_ROOT_INTERNAL_CODES = VOLUME_KEY_CODES + [
+    0xC0000006F,  # Brightness Up
+    0xC00000070,  # Brightness Down
+    0xC000000B5,  # Next Track
+    0xC000000B6,  # Previous Track
+    0xC000000B8,  # Eject
+    0xC000000CD,  # Play/Pause
+    0xFF00000003, # Apple Fn / Globe
+    0x700000028,  # Return
+    0x70000002C,  # Space
+    0x700000039,  # Caps Lock
+] + list(range(0x70000003A, 0x700000046)) + list(range(0x7000000E0, 0x7000000E8))
+
+ROOT_SCRIPT_CONTENT = '''#!/usr/bin/env python3
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+STATE_DIR = Path("/Library/Application Support/mac-hw-guard")
+KB_FLAG = STATE_DIR / "internal_keyboard_disabled"
+
+INTERNAL_KB_MATCH = {
+    "VendorID": 1452,
+    "ProductID": 628,
+    "PrimaryUsagePage": 1,
+    "PrimaryUsage": 6,
+}
+
+VOLUME_KEY_CODES = [
+    0xC000000E2, 0xC000000E9, 0xC000000EA,
+    0x70000007F, 0x700000080, 0x700000081,
+]
+
+EXTRA_CODES = [
+    0xC0000006F, 0xC00000070, 0xC000000B5,
+    0xC000000B6, 0xC000000B8, 0xC000000CD,
+    0xFF00000003,
+]
+
+
+def full_mapping():
+    mapping = []
+    seen = set()
+    for usage in range(0x04, 0xE8):
+        code = 0x700000000 | usage
+        mapping.append({"HIDKeyboardModifierMappingSrc": code, "HIDKeyboardModifierMappingDst": 0})
+        seen.add(code)
+    for code in VOLUME_KEY_CODES + EXTRA_CODES:
+        if code not in seen:
+            mapping.append({"HIDKeyboardModifierMappingSrc": code, "HIDKeyboardModifierMappingDst": 0})
+            seen.add(code)
+    return mapping
+
+
+def volume_only_mapping():
+    return [{"HIDKeyboardModifierMappingSrc": c, "HIDKeyboardModifierMappingDst": 0} for c in VOLUME_KEY_CODES]
+
+
+def apply():
+    match_json = json.dumps(INTERNAL_KB_MATCH)
+    if KB_FLAG.exists():
+        m = full_mapping()
+        p = subprocess.run(
+            ["/usr/bin/hidutil", "property", "--matching", match_json, "--set", json.dumps({"UserKeyMapping": m})],
+            capture_output=True, text=True,
+        )
+        if p.returncode != 0:
+            print(f"ERROR: {p.stdout.strip()} {p.stderr.strip()}", file=sys.stderr)
+            sys.exit(1)
+        print(f"Internal Keyboard: FULL OFF ({len(m)} keys disabled)")
+    else:
+        subprocess.run(
+            ["/usr/bin/hidutil", "property", "--matching", match_json, "--set", json.dumps({"UserKeyMapping": volume_only_mapping()})],
+            capture_output=True, text=True,
+        )
+        print("Internal Keyboard: ON")
+
+
+def main():
+    STATE_DIR.mkdir(parents=True, exist_ok=True)
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "apply"
+    if cmd == "apply":
+        apply()
+    elif cmd == "off":
+        KB_FLAG.write_text("disabled\\n")
+        apply()
+    elif cmd == "on":
+        if KB_FLAG.exists():
+            KB_FLAG.unlink()
+        apply()
+    else:
+        print("Usage: internal-kb-guard {apply|off|on}")
+        sys.exit(2)
+
+
+if __name__ == "__main__":
+    main()
+'''
+
+ROOT_PLIST_CONTENT = '''<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.user.internal-kb-off</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/usr/local/bin/internal-kb-guard</string>
+        <string>apply</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+</dict>
+</plist>
+'''
+
+
+def run(cmd):
+    return subprocess.run(cmd, capture_output=True, text=True)
+
+
+def ensure_config_dir():
+    CONFIG_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def get_volume_level():
+    if VOL_LEVEL_FILE.exists():
+        try:
+            val = int(VOL_LEVEL_FILE.read_text().strip())
+            if 0 <= val <= 100:
+                return val
+        except ValueError:
+            pass
+    return 50
+
+
+def unique_mapping(codes):
+    seen = set()
+    out = []
+    for c in codes:
+        if c not in seen:
+            out.append({"HIDKeyboardModifierMappingSrc": c, "HIDKeyboardModifierMappingDst": 0})
+            seen.add(c)
+    return out
+
+
+def build_full_internal_mapping():
+    return unique_mapping([0x700000000 | u for u in range(0x04, 0xE8)] + VOLUME_KEY_CODES + [
+        0xC0000006F, 0xC00000070, 0xC000000B5, 0xC000000B6, 0xC000000B8, 0xC000000CD, 0xFF00000003
+    ])
+
+
+def get_live_count(match_dict):
+    p = run(["/usr/bin/hidutil", "property", "--matching", json.dumps(match_dict), "--get", "UserKeyMapping"])
+    return p.stdout.count("HIDKeyboardModifierMappingSrc")
+
+
+def list_external_keyboards():
+    """Return matching dicts for keyboard services that are NOT the internal Apple keyboard."""
+    p = run(["/usr/bin/hidutil", "list", "--matching", json.dumps({"DeviceUsagePage": 1, "DeviceUsage": 6})])
+    devices = []
+    in_services = False
+    for line in p.stdout.splitlines():
+        if line.strip().startswith("Services:"):
+            in_services = True
+            continue
+        if line.strip().startswith("Devices:"):
+            break
+        if not in_services:
+            continue
+        parts = line.split()
+        if len(parts) < 5 or not parts[0].startswith("0x"):
+            continue
+        try:
+            vid = int(parts[0], 16)
+            pid = int(parts[1], 16)
+        except ValueError:
+            continue
+        if vid == 1452 and pid == 628:
+            continue
+        devices.append({"VendorID": vid, "ProductID": pid, "PrimaryUsagePage": 1, "PrimaryUsage": 6})
+    return devices
+
+
+def apply_settings(set_volume=True):
+    ensure_config_dir()
+    kb_off = KB_FLAG.exists()
+    vol_keys_off = VOL_KEYS_FLAG.exists()
+    vol_level = get_volume_level()
+    is_root = (os.geteuid() == 0)
+    existing_int = get_live_count(INTERNAL_KB_MATCH)
+    preserve_root_lock = (kb_off and not is_root and existing_int > 40)
+
+    # 1. Volume/mute keys only (keeps external keyboard typing 100% normal)
+    global_map = unique_mapping(VOLUME_KEY_CODES) if vol_keys_off else []
+    if preserve_root_lock:
+        # Never run global --set when root daemon lock is active on internal KB,
+        # because global --set would overwrite the internal KB's full 235-key map.
+        for dev_match in list_external_keyboards():
+            p1 = run([
+                "/usr/bin/hidutil", "property",
+                "--matching", json.dumps(dev_match),
+                "--set", json.dumps({"UserKeyMapping": global_map}),
+            ])
+            if p1.returncode != 0:
+                print(f"WARN: External hidutil failed for {dev_match}: {(p1.stdout or p1.stderr).strip()}", file=sys.stderr)
+    else:
+        p1 = run(["/usr/bin/hidutil", "property", "--set", json.dumps({"UserKeyMapping": global_map})])
+        if p1.returncode != 0:
+            msg = (p1.stdout or p1.stderr).strip()
+            print(f"WARN: Global hidutil failed: {msg}", file=sys.stderr)
+
+    # 2. Internal Apple Keyboard mapping
+    if kb_off:
+        if is_root:
+            int_map = build_full_internal_mapping()
+            p2 = run([
+                "/usr/bin/hidutil", "property",
+                "--matching", json.dumps(INTERNAL_KB_MATCH),
+                "--set", json.dumps({"UserKeyMapping": int_map}),
+            ])
+            if p2.returncode != 0:
+                print(f"WARN: Full internal KB lock failed: {(p2.stdout or p2.stderr).strip()}", file=sys.stderr)
+            else:
+                print(f"Internal Keyboard : FULL OFF ({len(int_map)} keys disabled)")
+        elif preserve_root_lock:
+            print(f"Internal Keyboard : FULL OFF preserved ({existing_int} keys disabled)")
+        else:
+            int_map = unique_mapping(NON_ROOT_INTERNAL_CODES)
+            p2 = run([
+                "/usr/bin/hidutil", "property",
+                "--matching", json.dumps(INTERNAL_KB_MATCH),
+                "--set", json.dumps({"UserKeyMapping": int_map}),
+            ])
+            if p2.returncode != 0:
+                print(f"WARN: Partial internal KB lock failed: {(p2.stdout or p2.stderr).strip()}", file=sys.stderr)
+            else:
+                print(f"Internal Keyboard : PARTIAL OFF ({len(int_map)} keys disabled — run daemon install with sudo for FULL 235-key lock)")
+    else:
+        if ROOT_KB_FLAG.exists() and not is_root:
+            print("Internal Keyboard : NOTE — root daemon flag still active; run 'sudo /usr/local/bin/internal-kb-guard on'")
+        else:
+            run([
+                "/usr/bin/hidutil", "property",
+                "--matching", json.dumps(INTERNAL_KB_MATCH),
+                "--set", json.dumps({"UserKeyMapping": global_map}),
+            ])
+            print("Internal Keyboard : ENABLED")
+
+    # 3. Set startup/default volume level when volume lock flag is active (and not running headless as root)
+    if set_volume and vol_keys_off and not is_root:
+        p3 = run([
+            "/usr/bin/osascript",
+            "-e", "set volume output muted false",
+            "-e", f"set volume output volume {vol_level}",
+        ])
+        if p3.returncode != 0:
+            print(f"WARN: Could not set volume: {p3.stderr.strip()}", file=sys.stderr)
+
+    print(f"Volume Keys       : {'DISABLED' if vol_keys_off else 'ENABLED'}")
+    if set_volume and vol_keys_off and not is_root:
+        print(f"Volume Set To     : {vol_level}%")
+
+
+def install_daemon():
+    if os.geteuid() != 0:
+        print("Run with sudo: sudo ~/.local/bin/mac-hw-guard install-daemon", file=sys.stderr)
+        sys.exit(1)
+
+    ROOT_STATE_DIR.mkdir(parents=True, exist_ok=True)
+    os.chmod(ROOT_STATE_DIR, 0o755)
+    ROOT_KB_FLAG.write_text("disabled\n")
+    os.chmod(ROOT_KB_FLAG, 0o644)
+
+    ROOT_SCRIPT.parent.mkdir(parents=True, exist_ok=True)
+    ROOT_SCRIPT.write_text(ROOT_SCRIPT_CONTENT)
+    os.chmod(ROOT_SCRIPT, 0o755)
+    os.chown(ROOT_SCRIPT, 0, 0)
+
+    ROOT_DAEMON_PLIST.write_text(ROOT_PLIST_CONTENT)
+    os.chmod(ROOT_DAEMON_PLIST, 0o644)
+    os.chown(ROOT_DAEMON_PLIST, 0, 0)
+
+    run(["/bin/launchctl", "unload", str(ROOT_DAEMON_PLIST)])
+    p = run(["/bin/launchctl", "load", "-w", str(ROOT_DAEMON_PLIST)])
+    if p.returncode != 0:
+        print(f"WARN: launchctl load returned {p.returncode}: {p.stderr.strip()}", file=sys.stderr)
+
+    p_run = run(["/usr/bin/python3", str(ROOT_SCRIPT), "apply"])
+    print(p_run.stdout.strip())
+    if p_run.returncode != 0:
+        print(p_run.stderr.strip(), file=sys.stderr)
+        sys.exit(p_run.returncode)
+    print("Root LaunchDaemon installed: /Library/LaunchDaemons/com.user.internal-kb-off.plist")
+
+
+def show_status():
+    kb_off = KB_FLAG.exists()
+    vol_keys_off = VOL_KEYS_FLAG.exists()
+    vol_level = get_volume_level()
+
+    int_entries = get_live_count(INTERNAL_KB_MATCH)
+    ext_entries = get_live_count({"VendorID": 7247, "ProductID": 2, "PrimaryUsagePage": 1, "PrimaryUsage": 6})
+    vol_out = run(["/usr/bin/osascript", "-e", "get volume settings"]).stdout.strip()
+    agent_plist = Path.home() / "Library" / "LaunchAgents" / "com.user.mac-hw-guard.plist"
+
+    print("=== Mac Hardware Guard Status ===")
+    print(f"Saved Internal KB : {'DISABLED' if kb_off else 'ENABLED'} (live mapped keys: {int_entries})")
+    print(f"Root Full-KB Lock : {'INSTALLED' if ROOT_DAEMON_PLIST.exists() else 'NOT INSTALLED'} (flag: {'OFF' if ROOT_KB_FLAG.exists() else 'ON/NONE'})")
+    print(f"External USB KB   : ACTIVE (live mapped keys: {ext_entries})")
+    print(f"Saved Volume Keys : {'DISABLED' if vol_keys_off else 'ENABLED'} (default level: {vol_level}%)")
+    print(f"Current Volume    : {vol_out}")
+    print(f"User LaunchAgent  : {'INSTALLED' if agent_plist.exists() else 'MISSING'}")
+
+
+def main():
+    ensure_config_dir()
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "apply"
+
+    if cmd == "apply":
+        apply_settings(set_volume=True)
+    elif cmd == "apply-keys-only":
+        apply_settings(set_volume=False)
+    elif cmd == "kb-off":
+        KB_FLAG.write_text("disabled\n")
+        apply_settings()
+    elif cmd == "kb-on":
+        if KB_FLAG.exists():
+            KB_FLAG.unlink()
+        apply_settings()
+    elif cmd == "vol-lock":
+        level = 50
+        if len(sys.argv) > 2:
+            try:
+                level = max(0, min(100, int(sys.argv[2])))
+            except ValueError:
+                print("Usage: mac-hw-guard vol-lock [0-100]", file=sys.stderr)
+                sys.exit(2)
+        VOL_KEYS_FLAG.write_text("disabled\n")
+        VOL_LEVEL_FILE.write_text(f"{level}\n")
+        apply_settings()
+    elif cmd == "vol-unlock":
+        if VOL_KEYS_FLAG.exists():
+            VOL_KEYS_FLAG.unlink()
+        apply_settings()
+    elif cmd == "install-daemon":
+        install_daemon()
+    elif cmd == "status":
+        show_status()
+    else:
+        print("Usage: mac-hw-guard {apply|status|kb-off|kb-on|vol-lock [0-100]|vol-unlock|install-daemon}")
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
