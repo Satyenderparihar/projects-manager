@@ -2,7 +2,7 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `19` · **Dipeshkyd:** `18` · **Bypass_Earning:** `0` · **Prompts:** `0` · **Voice_Studio:** `0` · **Others:** `1`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `25` · **Dipeshkyd:** `18` · **Bypass_Earning:** `0` · **Prompts:** `0` · **Voice_Studio:** `6` · **Others:** `1`
 
 ## 🎬 Dedicated Creator Folders
 
@@ -11,7 +11,7 @@ All guides published by **Genius Trading Wallah** via [@videolinktonoteseverythi
 | 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `18` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Dipeshkyd/) · [📄 Index](Dipeshkyd/README.md) |
 | 📁 `Bypass_Earning/` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | `0` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Bypass_Earning/) · [📄 Index](Bypass_Earning/README.md) |
 | 📁 `Prompts/` | ✨ Prompt Library | `Multi-Creator` | `0` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Prompts/) · [📄 Index](Prompts/README.md) |
-| 📁 `Voice_Studio/` | 🎙️ Voice Studio | `Multi-Creator` | `0` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/) · [📄 Index](Voice_Studio/README.md) |
+| 📁 `Voice_Studio/` | 🎙️ Voice Studio | `Multi-Creator` | `6` | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/Voice_Studio/) · [📄 Index](Voice_Studio/README.md) |
 
 ## 📱 Other Creators & Tech Guides
 
