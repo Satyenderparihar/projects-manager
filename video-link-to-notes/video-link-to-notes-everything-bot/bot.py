@@ -1091,20 +1091,6 @@ DEDICATED_CREATORS: dict[str, dict[str, Any]] = {
         "handle": "`@Dipeshkyd`",
         "keywords": ("dipeshkyd",),
     },
-    "Prompts": {
-        "title": "✨ Prompts — AI Video, Image & Flow Command Libraries",
-        "channel_link": "✨ Prompt Library",
-        "handle": "`Multi-Creator`",
-        "keywords": (
-            "docs.google.com/document",
-            "viral_shop_reveal",
-            "flow_video_commands",
-            "prompt_pack",
-            "prompt_library",
-            "prompts_guide",
-            "mj_techmind",
-        ),
-    },
     "Voice_Studio": {
         "title": "🎙️ Voice Studio — Voice Cloning, Dubbing & AI Audio Tools",
         "channel_link": "🎙️ Voice Studio",

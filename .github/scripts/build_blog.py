@@ -18,11 +18,6 @@ DEDICATED_META = {
         "desc": "Step-by-step Android & AI automation tutorials by @Dipeshkyd",
         "badge": "📺 YouTube Series",
     },
-    "Prompts": {
-        "title": "✨ Prompts — AI Video, Image & Flow Command Libraries",
-        "desc": "Google Flow, shop reveal & AI video/automation prompt packs",
-        "badge": "✨ Prompt Library",
-    },
     "Voice_Studio": {
         "title": "🎙️ Voice Studio — Voice Cloning, Dubbing & AI Audio Tools",
         "desc": "VoiceStudio, VoxCPM, voice cloning, TTS, dubbing & ElevenLabs free alternatives",
