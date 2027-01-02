@@ -33,11 +33,6 @@ DEDICATED_META = {
         "desc": "VoiceStudio, VoxCPM, voice cloning, TTS, dubbing & ElevenLabs free alternatives",
         "badge": "🎙️ Voice Studio",
     },
-    "Instagram_Automation": {
-        "title": "📸 Instagram Automation — LinkDM, Comment-to-DM & Growth Flows",
-        "desc": "LinkDM Auto-DM, @gtwdecode keyword triggers, DM templates & self-hosted OpenReply guides",
-        "badge": "📸 IG Automation",
-    },
 }
 
 COMMON_CSS = """

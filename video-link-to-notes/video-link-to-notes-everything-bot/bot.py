@@ -1137,24 +1137,6 @@ DEDICATED_CREATORS: dict[str, dict[str, Any]] = {
             "voiceover",
         ),
     },
-    "Instagram_Automation": {
-        "title": "📸 Instagram Automation — LinkDM, Comment-to-DM & Growth Flows",
-        "channel_link": "[@gtwdecode](https://www.instagram.com/gtwdecode/)",
-        "handle": "`@gtwdecode`",
-        "keywords": (
-            "linkdm",
-            "openreply",
-            "manychat",
-            "comment-to-dm",
-            "comment_to_dm",
-            "auto-dm",
-            "auto_dm",
-            "instagram_automation",
-            "instagram automation",
-            "instagram dm automation",
-            "gtwdecode",
-        ),
-    },
 }
 
 

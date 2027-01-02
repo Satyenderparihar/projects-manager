@@ -58,12 +58,6 @@ jobs:
                   "handle": "`Multi-Creator`",
                   "keywords": ("voice_studio", "voice studio", "voicestudio", "voicebox", "voxcpm", "audio_edits", "audio edits", "voice_cloning", "voice cloning", "elevenlabs", "video_dubbing", "audio_edit", "tts_voice", "voiceover"),
               },
-              "Instagram_Automation": {
-                  "title": "📸 Instagram Automation — LinkDM, Comment-to-DM & Growth Flows",
-                  "channel_link": "[@gtwdecode](https://www.instagram.com/gtwdecode/)",
-                  "handle": "`@gtwdecode`",
-                  "keywords": ("linkdm", "openreply", "manychat", "comment-to-dm", "comment_to_dm", "auto-dm", "auto_dm", "instagram_automation", "instagram automation", "instagram dm automation", "gtwdecode"),
-              },
           }
 
           def detect_creator_dir(slug: str, md_text: str) -> str:
