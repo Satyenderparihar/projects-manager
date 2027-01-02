@@ -2,7 +2,7 @@
 
 # 🎬 Dipeshkyd — AI Automation & Documentary Series
 
-Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `18` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../../README.md)
+Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `18` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)
 
 ## 📂 Clean Folder Layout
 

@@ -2,7 +2,7 @@
 
 # 🎬 [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) — All Video Notes
 
-**Total Videos:** `18` · **Order:** Latest → Oldest · [⬅️ Back to 05_Earning_Creator_Channels/Dipeshkyd Hub](../README.md) · [⚡ Open Resource Hub](../01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/README.md)
+**Total Videos:** `18` · **Order:** Latest → Oldest · [⬅️ Back to Dipeshkyd Hub](../README.md) · [⚡ Open Resource Hub](../01_dipeshkyd_youtube_editing_audio_sfx_courses_ai_tools/README.md)
 
 | # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |
 | :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |
