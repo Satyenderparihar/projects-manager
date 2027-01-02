@@ -832,8 +832,11 @@ def publish_md_to_github(md_path: Path, guide_slug: str) -> Optional[str]:
     try:
         safe_slug = re.sub(r"[^A-Za-z0-9._-]", "_", guide_slug)
         safe_name = re.sub(r"[^A-Za-z0-9._-]", "_", md_path.name)
-        repo_path = f"{_assets_repo_prefix(safe_slug)}/{safe_name}"
-        b64_content = base64.b64encode(md_path.read_bytes()).decode("ascii")
+        repo_prefix = _assets_repo_prefix(safe_slug)
+        repo_path = f"{repo_prefix}/{safe_name}"
+        gh_raw_base = f"https://raw.githubusercontent.com/{GITHUB_ASSETS_REPO}/{GITHUB_ASSETS_BRANCH}/{repo_prefix}/screenshots/"
+        gh_md_text = md_path.read_text(encoding="utf-8").replace(f"]({gh_raw_base}", "](screenshots/")
+        b64_content = base64.b64encode(gh_md_text.encode("utf-8")).decode("ascii")
 
         sha: Optional[str] = None
         chk = subprocess.run(
@@ -2251,8 +2254,9 @@ def build_self_contained_md(
     # Try blazing-fast 1-commit git push first!
     published_url: Optional[str] = None
     if GITHUB_ASSETS_REPO:
+        github_md = updated_fast.replace(f"]({raw_base}/", "](screenshots/")
         ok, pushed_url = fast_publish_bundle_to_github(
-            safe_slug, safe_md, img_map, updated_fast, creator_dir=creator_dir
+            safe_slug, safe_md, img_map, github_md, creator_dir=creator_dir
         )
         if ok:
             published_url = pushed_url
