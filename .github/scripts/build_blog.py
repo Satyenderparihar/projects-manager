@@ -18,11 +18,6 @@ DEDICATED_META = {
         "desc": "Step-by-step Android & AI automation tutorials by @Dipeshkyd",
         "badge": "📺 YouTube Series",
     },
-    "Bypass_Earning": {
-        "title": "💰 Bypass Earning — Ads & App Automation Series",
-        "desc": "Unity Ads & app automation guides by @BypassEranig-f3k",
-        "badge": "📺 YouTube Series",
-    },
     "Prompts": {
         "title": "✨ Prompts — AI Video, Image & Flow Command Libraries",
         "desc": "Google Flow, shop reveal & AI video/automation prompt packs",

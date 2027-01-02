@@ -1091,17 +1091,6 @@ DEDICATED_CREATORS: dict[str, dict[str, Any]] = {
         "handle": "`@Dipeshkyd`",
         "keywords": ("dipeshkyd",),
     },
-    "Bypass_Earning": {
-        "title": "💰 Bypass Earning — Ads & App Automation Series",
-        "channel_link": "[Bypass Earning](https://www.youtube.com/@BypassEranig-f3k)",
-        "handle": "`@BypassEranig-f3k`",
-        "keywords": (
-            "bypass earning",
-            "bypass_earning",
-            "bypasseranig",
-            "bypass eranig",
-        ),
-    },
     "Prompts": {
         "title": "✨ Prompts — AI Video, Image & Flow Command Libraries",
         "channel_link": "✨ Prompt Library",
