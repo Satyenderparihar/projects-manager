@@ -1,11 +1,11 @@
 # 💻 macOS Full Auto-Update Shortcut + Broken Internal Keyboard OFF & Volume 50% Lock
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View:** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/08_macOS_System_Automation/mac_full_update_hw_guard_guide/mac_full_update_hw_guard_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View:** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/projects-manager/blob/main/video-link-to-notes/video-link-to-notes-everything-notes/macOS_System_Automation/mac_full_update_hw_guard_guide/mac_full_update_hw_guard_guide.md)
 
 | Metadata | Details |
 | :--- | :--- |
 | **📌 Guide Title** | Non-Interactive Full Mac Update Shortcut + Permanent Internal Keyboard OFF & Volume 50% Lock |
-| **📂 Category** | `08_macOS_System_Automation` |
+| **📂 Category** | `macOS_System_Automation` |
 | **🖥️ Tested Hardware & OS** | `MacBookPro11,4` (Intel `x86_64`) • macOS `12.7.6` Monterey (`SIP: enabled`) |
 | **📅 Date Created** | `2027-01-02` |
 | **⚡ Difficulty & Setup Time** | **Intermediate** • ~2 Minutes (1-time `sudo` for full 238-key lock) |

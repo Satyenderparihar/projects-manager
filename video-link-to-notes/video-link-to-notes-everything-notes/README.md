@@ -17,4 +17,4 @@ All guides published by **Genius Trading Wallah** via [@videolinktonoteseverythi
 
 | # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |
 | :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |
-| 1 | `08_macOS_System_Automation` | `—` | 🎬 Video | — | — | — | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/08_macOS_System_Automation/) · [📄 MD](08_macOS_System_Automation/README.md) |
+| 1 | `macOS_System_Automation` | `—` | 🎬 Video | — | — | — | [🌐 Blog](https://satyenderparihar.github.io/projects-manager/video-link-to-notes/video-link-to-notes-everything-notes/macOS_System_Automation/) · [📄 MD](macOS_System_Automation/README.md) |
